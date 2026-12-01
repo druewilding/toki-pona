@@ -1,57 +1,68 @@
 name: Deploy please
 
-# Puts the latest release of the site on GitHub Pages.
-#
-# Only releases go live. Merging to main doesn't deploy anything until
-# release please makes a release of it.
-
+# Deploys a release to GitHub Pages. Release please runs this whenever it
+# publishes a release. You can also run it by hand (Actions → Deploy please →
+# Run workflow): it deploys the latest release unless you name another one,
+# e.g. v1.0.0 to roll back. Unreleased changes on main are never deployed.
 on:
-  release:
-    types: [created]
-  workflow_dispatch: # deploys the latest release again
+  workflow_dispatch:
+    inputs:
+      version:
+        type: string
+        description: Release to deploy (leave empty for the latest)
+        required: false
 
 permissions:
   contents: read
   pages: write
   id-token: write
 
-# One deployment at a time, and never cut one off halfway
 concurrency:
   group: pages
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - id: release
+        name: Choose the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ inputs.version }}
+        run: |
+          tag="${VERSION:-$(gh release view --repo "$GITHUB_REPOSITORY" --json tagName --jq .tagName)}"
+          echo "Deploying $tag"
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ steps.release.outputs.tag }}
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: npm install
+      - run: npm run lint:check
+      - run: npm test
+      # The build checks the course; js/data/course.js is committed, so it must match.
+      - name: Check the course
+        run: |
+          npm run build
+          git diff --exit-code js/data/course.js
+      # No build step beyond that: the site is served as it is, minus the course source, tools and tests.
+      - name: Gather the site
+        run: |
+          mkdir _site
+          cp -R *.html css js fonts _site/
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
   deploy:
+    needs: build
     runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
-
     steps:
-      # A release deploys itself. Running it by hand deploys the latest
-      # release again, never what's on main.
-      - name: Find the latest release
-        id: latest
-        if: github.event_name != 'release'
-        run: echo "tag=$(gh release view --json tagName --jq .tagName)" >> "$GITHUB_OUTPUT"
-        env:
-          GH_TOKEN: ${{ github.token }}
-          GH_REPO: ${{ github.repository }}
-
-      - name: Check out the release
-        uses: actions/checkout@v7
-        with:
-          ref: ${{ github.event.release.tag_name || steps.latest.outputs.tag }}
-
-      # The site is served as it is: js/data/course.js is committed, built from course/.
-      - name: Set up Pages
-        uses: actions/configure-pages@v5
-
-      - name: Upload the site
-        uses: actions/upload-pages-artifact@v4
-        with:
-          path: .
-
-      - name: Deploy
-        id: deployment
-        uses: actions/deploy-pages@v4
+      - id: deployment
+        uses: actions/deploy-pages@v5
