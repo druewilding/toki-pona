@@ -1,5 +1,5 @@
 // Flashcards for a unit's words or its sentences. Tap the card (or press space) to turn it over; arrow keys move.
-import { el, render, segmented, shuffle, tp, unitFromUrl } from "../site.js";
+import { el, render, segmented, shuffle, tp, unitFromUrl, unitName } from "../site.js";
 
 const FRONT_KEY = "toki-pona.cards.front";
 const params = new URLSearchParams(location.search);
@@ -8,8 +8,8 @@ const deck = params.get("deck") === "sentences" ? "sentences" : "words";
 
 if (!unit) location.replace("./");
 else {
-  const name = deck === "words" ? "Word cards" : "Sentence cards";
-  document.title = `${name} · ${unit.title} · Learn Toki Pona`;
+  const name = deck === "words" ? "Practise words" : "Practise sentences";
+  document.title = `${name} · ${unitName(unit)} · Learn Toki Pona`;
 
   const cards =
     deck === "words"
@@ -87,14 +87,14 @@ else {
   });
 
   render(
-    [["Units", "./"], [`Unit ${unit.number}`, `unit.html?unit=${unit.number}`], [name]],
+    [["Units", "./"], [`Unit ${unit.number}`, `unit?unit=${unit.number}`], [name]],
     el(
       "section",
       { class: "klods-stack klods-stack--gap-5" },
       el(
         "div",
         { class: "klods-stack klods-stack--gap-3 klods-text-center" },
-        el("h1", {}, unit.title),
+        el("h1", {}, unitName(unit)),
         el(
           "div",
           { class: "klods-cluster", style: "justify-content: center" },

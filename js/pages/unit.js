@@ -1,9 +1,9 @@
-import { course, el, plural, render, tp, unitFromUrl } from "../site.js";
+import { course, el, plural, render, tp, unitFromUrl, unitName } from "../site.js";
 
 const unit = unitFromUrl();
 if (!unit) location.replace("./");
 else {
-  document.title = `${unit.title} · Learn Toki Pona`;
+  document.title = `${unitName(unit)} · Learn Toki Pona`;
   const previous = course.units.find((u) => u.number === unit.number - 1);
   const next = course.units.find((u) => u.number === unit.number + 1);
 
@@ -12,21 +12,20 @@ else {
     el(
       "section",
       { class: "klods-stack klods-stack--gap-3" },
-      el("p", { class: "klods-muted" }, `Unit ${unit.number}`),
-      el("h1", {}, unit.title),
+      el("h1", {}, unitName(unit)),
       unit.about ? el("p", { class: "klods-lead" }, unit.about) : null,
       el(
         "div",
         { class: "klods-cluster" },
         el(
           "a",
-          { class: "klods-button klods-button--primary", href: `cards.html?unit=${unit.number}&deck=words` },
-          `Word cards (${unit.words.length})`
+          { class: "klods-button klods-button--primary", href: `cards?unit=${unit.number}&deck=words` },
+          `Practise words (${unit.words.length})`
         ),
         el(
           "a",
-          { class: "klods-button", href: `cards.html?unit=${unit.number}&deck=sentences` },
-          `Sentence cards (${unit.sentences.length})`
+          { class: "klods-button", href: `cards?unit=${unit.number}&deck=sentences` },
+          `Practise sentences (${unit.sentences.length})`
         )
       )
     ),
@@ -98,15 +97,15 @@ else {
       previous
         ? el(
             "a",
-            { class: "klods-button klods-button--ghost", href: `unit.html?unit=${previous.number}` },
-            `← ${previous.title}`
+            { class: "klods-button klods-button--ghost", href: `unit?unit=${previous.number}` },
+            `← ${unitName(previous)}`
           )
         : el("span"),
       next
         ? el(
             "a",
-            { class: "klods-button klods-button--ghost", href: `unit.html?unit=${next.number}` },
-            `${next.title} →`
+            { class: "klods-button klods-button--ghost", href: `unit?unit=${next.number}` },
+            `${unitName(next)} →`
           )
         : null
     )

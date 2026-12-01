@@ -14,11 +14,7 @@ function tile(entry) {
     tp(entry.word, { size: "lg" }),
     el("span", { class: "word-tile__gloss klods-muted" }, entry.gloss),
     entry.unit
-      ? el(
-          "a",
-          { class: "klods-badge klods-badge--success", href: `unit.html?unit=${entry.unit}` },
-          `Unit ${entry.unit}`
-        )
+      ? el("a", { class: "klods-badge klods-badge--success", href: `unit?unit=${entry.unit}` }, `Unit ${entry.unit}`)
       : el("span", { class: "klods-badge" }, "coming")
   );
 }

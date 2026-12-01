@@ -84,7 +84,7 @@ export function topRow(crumbs = []) {
   return el("div", { class: "top-row" }, crumbs.length ? breadcrumb(crumbs) : el("span"), writingControl());
 }
 
-/** [["Units", "./"], ["Unit 1", "unit.html?unit=1"], ["Word cards"]]: the last one is where you are. */
+/** [["Units", "./"], ["Unit 1", "unit?unit=1"], ["Word cards"]]: the last one is where you are. */
 export function breadcrumb(crumbs) {
   return el(
     "nav",
@@ -110,6 +110,9 @@ export function unitFromUrl() {
   const number = Number(new URLSearchParams(location.search).get("unit"));
   return course.units.find((unit) => unit.number === number) ?? null;
 }
+
+/** "Unit 1: First sentences" */
+export const unitName = (unit) => `Unit ${unit.number}: ${unit.title}`;
 
 export const plural = (count, one, many = `${one}s`) => `${count} ${count === 1 ? one : many}`;
 

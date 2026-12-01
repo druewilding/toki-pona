@@ -1,4 +1,4 @@
-import { course, el, plural, render, tp } from "../site.js";
+import { course, el, plural, render, tp, unitName } from "../site.js";
 
 const taught = course.dictionary.filter((entry) => entry.unit).length;
 const toCome = course.dictionary.length - taught;
@@ -6,16 +6,11 @@ const toCome = course.dictionary.length - taught;
 function unitCard(unit) {
   return el(
     "a",
-    { class: "klods-card unit-card", href: `unit.html?unit=${unit.number}` },
+    { class: "klods-card unit-card", href: `unit?unit=${unit.number}` },
     el(
       "div",
       { class: "klods-card__body klods-stack klods-stack--gap-3" },
-      el(
-        "div",
-        {},
-        el("p", { class: "klods-muted" }, `Unit ${unit.number}`),
-        el("h2", { class: "klods-card__title" }, unit.title)
-      ),
+      el("h2", { class: "klods-card__title" }, unitName(unit)),
       el(
         "div",
         { class: "word-row" },
