@@ -1,0 +1,166 @@
+title: Two verbs in a row
+about: Wanting, being able, starting and stopping, with a word before the verb.
+
+words: [ken, kama, awen, alasa, open, pini]
+
+patterns:
+  preverb:
+    name: A verb before another verb
+    about: "wile, sona, ken, awen, alasa, open, pini and kama can go before another verb: mi wile moku (I want eat), I want to eat; ona li ken lape, they can sleep. li comes before the first of them."
+  kama:
+    name: "kama: coming, and becoming"
+    about: "kama is to come or arrive. Before another word it's becoming or managing to: mi kama sona (I come know), I'm learning; mi kama jo e telo, I got the water."
+    after: [preverb]
+
+sentences:
+  - id: mi-wile-moku
+    sentence: mi wile moku
+    natural: I want to eat.
+    literal: [I, want, eat]
+    gap: { word: wile, options: [wile, ken, pini] }
+    wrong: [mi moku wile]
+    patterns: [preverb]
+
+  - id: ona-li-wile-jo-e-ilo
+    sentence: ona li wile jo e ilo
+    natural: They want to have a tool.
+    literal: [they, want, have, tool]
+    gap: { word: wile, options: [wile, ken, pini] }
+    wrong: [ona li jo wile e ilo]
+    patterns: [preverb]
+
+  - id: mi-wile-lukin-e-ma
+    sentence: mi wile lukin e ma
+    natural: I want to see the land.
+    literal: [I, want, see, land]
+    gap: { word: lukin, options: [lukin, moku, pali] }
+    wrong: [mi lukin wile e ma]
+    patterns: [preverb]
+
+  - id: sina-wile-ala-wile-moku
+    sentence: sina wile ala wile moku?
+    natural: Do you want to eat?
+    literal: [you, want, not, want, eat]
+    gap: { word: wile, at: 3, options: [wile, ken, sona] }
+    wrong: [sina wile wile ala moku?]
+    patterns: [ala-question, preverb]
+
+  - id: mi-ken-lape
+    sentence: mi ken lape
+    natural: I can sleep.
+    literal: [I, can, sleep]
+    gap: { word: ken, options: [ken, wile, pini] }
+    wrong: [mi lape ken]
+    patterns: [preverb]
+
+  - id: sina-ken-ala-ken-kama
+    sentence: sina ken ala ken kama?
+    natural: Can you come?
+    literal: [you, can, not, can, come]
+    gap: { word: ken, at: 3, options: [ken, wile, awen] }
+    wrong: [sina ken ken ala kama?]
+    patterns: [ala-question, preverb]
+
+  - id: jan-lili-li-ken-ala-moku-e-telo-nasa
+    sentence: jan lili li ken ala moku e telo nasa
+    natural: Children can't drink alcohol.
+    literal: [person small, can, not, drink, water strange]
+    gap: { word: ken, options: [ken, wile, sona] }
+    wrong: [jan lili li ala ken moku e telo nasa]
+    patterns: [preverb, ala]
+
+  - id: jan-li-kama
+    sentence: jan li kama
+    natural: The person is coming.
+    literal: [person, come]
+    gap: { word: kama, options: [kama, lape, toki] }
+    wrong: [jan kama]
+    patterns: [li]
+
+  - id: mi-kama-sona-e-toki-pona
+    sentence: mi kama sona e toki pona
+    natural: I'm learning Toki Pona.
+    literal: [I, come, know, language good]
+    gap: { word: kama, options: [kama, ken, awen] }
+    wrong: [mi sona kama e toki pona]
+    patterns: [kama]
+
+  - id: mi-kama-jo-e-telo
+    sentence: mi kama jo e telo
+    natural: I got the water.
+    literal: [I, come, have, water]
+    gap: { word: kama, options: [kama, wile, awen] }
+    wrong: [mi kama jo telo]
+    patterns: [kama]
+
+  - id: mi-awen
+    sentence: mi awen
+    natural: I'm staying.
+    literal: [I, stay]
+    gap: { word: awen, options: [awen, lape, kama] }
+    wrong: [mi li awen]
+    patterns: [mi-sina]
+
+  - id: ona-li-awen-pali
+    sentence: ona li awen pali
+    natural: They keep working.
+    literal: [they, keep, work]
+    gap: { word: awen, options: [awen, ken, kama] }
+    wrong: [ona awen pali]
+    patterns: [preverb]
+
+  - id: mi-alasa-e-moku
+    sentence: mi alasa e moku
+    natural: I'm searching for food.
+    literal: [I, search, food]
+    gap: { word: alasa, options: [alasa, lukin, jo] }
+    wrong: [mi alasa moku]
+    patterns: [e]
+
+  - id: mi-alasa-pali-e-tomo
+    sentence: mi alasa pali e tomo
+    natural: I'm trying to build a house.
+    literal: [I, try, build, house]
+    gap: { word: alasa, options: [alasa, wile, ken] }
+    wrong: [mi pali alasa e tomo]
+    patterns: [preverb]
+
+  - id: mi-open-pali
+    sentence: mi open pali
+    natural: I'm starting work.
+    literal: [I, start, work]
+    gap: { word: open, options: [open, pini, awen] }
+    wrong: [mi pali open]
+    patterns: [preverb]
+
+  - id: ona-li-open-e-tomo
+    sentence: ona li open e tomo
+    natural: They're opening the house.
+    literal: [they, open, house]
+    gap: { word: open, options: [open, pini, pakala] }
+    wrong: [ona li open tomo]
+    patterns: [e]
+
+  - id: mi-pini-moku
+    sentence: mi pini moku
+    natural: I've finished eating.
+    literal: [I, finish, eat]
+    gap: { word: pini, options: [pini, open, awen] }
+    wrong: [mi li pini moku]
+    patterns: [preverb]
+
+  - id: pali-li-pini
+    sentence: pali li pini
+    natural: The work is finished.
+    literal: [work, finished]
+    gap: { word: pini, options: [pini, open, pona] }
+    wrong: [pali pini]
+    patterns: [li]
+
+  - id: mi-sona-pali-e-tomo
+    sentence: mi sona pali e tomo
+    natural: I know how to build a house.
+    literal: [I, know, build, house]
+    gap: { word: sona, options: [sona, wile, open] }
+    wrong: [mi pali sona e tomo]
+    patterns: [preverb]

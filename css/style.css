@@ -1,28 +1,275 @@
-.face {
+/* The flashcard site's own styles, on top of klods-css. Unlayered, so they win over klods's layers. */
+
+/* ── sitelen pona: nasin nanpa turns each word in Latin letters into its glyph ─────────────── */
+@font-face {
+  font-family: "nasin nanpa";
+  src: url("../fonts/nasin-nanpa-4.0.2.woff2") format("woff2");
+  font-display: block;
+}
+
+.sitelen-pona {
+  font-family: "nasin nanpa";
+  font-feature-settings:
+    "liga" 1,
+    "clig" 1,
+    "calt" 1;
+  font-variant-ligatures: common-ligatures contextual;
+}
+
+/* ── Toki Pona text: sitelen pona, Latin letters, or both ─────────────────────────────────── */
+.tp {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--klods-space-1);
+  line-height: 1.2;
+}
+
+.tp--start {
+  align-items: flex-start;
+}
+
+.tp__pona {
+  font-size: 1.75em;
+  line-height: 1;
+}
+
+[data-writing="both"] .tp__lasina {
+  color: var(--klods-color-muted);
+  font-size: 0.85em;
+}
+
+[data-writing="lasina"] .tp__pona {
+  display: none;
+}
+
+/* sitelen pona alone: the Latin letters are still read out by screen readers */
+[data-writing="pona"] .tp__lasina {
   position: absolute;
-  width: 100%;
-  height: 100%;
-  backface-visibility: hidden;
-  transition: transform 0.2s;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 
-.front {
-  background-color: white;
+.tp--lg {
+  font-size: var(--klods-font-size-xl);
 }
 
-.back {
-  transform: rotateY(180deg);
+.tp--xl {
+  font-size: var(--klods-font-size-2xl);
 }
 
-#card {
-  perspective: 1000px;
+.tp--hero {
+  font-size: var(--klods-font-size-3xl);
+}
+
+/* ── Page chrome ───────────────────────────────────────────────────────────────────────────── */
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--klods-space-2);
+  font-size: var(--klods-font-size-lg);
+}
+
+.brand .sitelen-pona {
+  font-size: 1.6em;
+  line-height: 1;
+}
+
+.klods-nav__link[aria-current="page"] {
+  color: var(--klods-color-accent);
+  font-weight: 600;
+}
+
+.top-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--klods-space-3);
+}
+
+/* ── Home ──────────────────────────────────────────────────────────────────────────────────── */
+.hero {
+  text-align: center;
+  padding-block: var(--klods-space-5);
+}
+
+a.unit-card {
+  color: inherit;
+  text-decoration: none;
+  transition:
+    transform var(--klods-transition),
+    border-color var(--klods-transition);
+}
+
+a.unit-card:hover,
+a.unit-card:focus-visible {
+  transform: translateY(-2px);
+  border-color: var(--klods-color-accent);
+}
+
+.unit-card--soon {
+  border-style: dashed;
+}
+
+.word-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--klods-space-3);
+}
+
+/* ── Home: the unit cards, two to a row on a wide screen ───────────────────────────────────── */
+.unit-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 28rem), 1fr));
+  gap: var(--klods-space-4);
+}
+
+/* ── Tiles: a word or a sentence, with its English ─────────────────────────────────────────── */
+.tile-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(var(--tile-min), 1fr));
+  gap: var(--klods-space-3);
+}
+
+.tile-grid--words {
+  --tile-min: 8.5rem;
+}
+
+.tile-grid--sentences {
+  --tile-min: 17rem;
+}
+
+.tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--klods-space-2);
+  padding: var(--klods-space-5) var(--klods-space-3) var(--klods-space-4);
+  border: 1px solid var(--klods-color-border);
+  border-radius: var(--klods-radius-md);
+  background: var(--klods-color-surface);
+  text-align: center;
+}
+
+a.tile {
+  color: inherit;
+  text-decoration: none;
+  transition:
+    transform var(--klods-transition),
+    border-color var(--klods-transition);
+}
+
+a.tile:hover,
+a.tile:focus-visible {
+  transform: translateY(-2px);
+  border-color: var(--klods-color-accent);
+}
+
+.tile__english {
+  font-size: var(--klods-font-size-sm);
+}
+
+/* ── Flashcards ────────────────────────────────────────────────────────────────────────────── */
+.flashcard {
+  display: block;
   position: relative;
+  width: min(100%, 26rem);
+  aspect-ratio: 4 / 3;
+  margin-inline: auto;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  perspective: 1200px;
 }
 
-#card.flipped .front {
+.flashcard__face {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--klods-space-3);
+  padding: var(--klods-space-5);
+  border: 1px solid var(--klods-color-border);
+  border-radius: var(--klods-radius-lg);
+  background: var(--klods-color-surface);
+  box-shadow: 0 6px 24px rgb(0 0 0 / 0.12);
+  backface-visibility: hidden;
+  transition: transform 0.35s ease;
+}
+
+.flashcard__face--back {
   transform: rotateY(180deg);
 }
 
-#card.flipped .back {
+.flashcard[aria-pressed="true"] .flashcard__face--front {
+  transform: rotateY(180deg);
+}
+
+.flashcard[aria-pressed="true"] .flashcard__face--back {
   transform: rotateY(360deg);
+}
+
+.flashcard:focus-visible .flashcard__face {
+  outline: 2px solid var(--klods-color-accent);
+  outline-offset: 4px;
+}
+
+.flashcard__english {
+  font-size: var(--klods-font-size-xl);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .flashcard__face {
+    transition: none;
+  }
+}
+
+.deck-controls {
+  justify-content: center;
+}
+
+/* ── Writing ────────────────────────────────────────────────────────────────────────────────── */
+.write {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: var(--klods-space-4);
+}
+
+.write textarea,
+.write__output {
+  min-height: 12rem;
+  font-size: var(--klods-font-size-xl);
+}
+
+.write__output {
+  padding: var(--klods-space-3);
+  border: 1px dashed var(--klods-color-border);
+  border-radius: var(--klods-radius-md);
+  font-size: var(--klods-font-size-3xl);
+  line-height: 1.3;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+/* A section's heading with its button on the right; the button wraps under it on a narrow screen. */
+.section-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--klods-space-3);
+}
+
+/* ── Footer ────────────────────────────────────────────────────────────────────────────────── */
+.footer-credits {
+  font-size: var(--klods-font-size-sm);
 }

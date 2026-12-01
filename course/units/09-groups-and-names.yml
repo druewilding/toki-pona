@@ -1,0 +1,159 @@
+title: Groups and names
+about: Describing with a group of words, with pi, and saying names.
+
+words: [pi, kulupu, nimi, lipu, sitelen, nasin, ante]
+
+patterns:
+  pi:
+    name: "pi: describing with a group of words"
+    about: "pi joins the words after it into one description: tomo pi telo nasa (house of water strange), a bar. Without pi, each word describes the first on its own: tomo telo nasa is a strange bathroom."
+    after: [describe-after]
+  names:
+    name: Names
+    about: "A name is a describing word with a capital, after the kind of thing it is: jan Sonja (person Sonja), ma Kanata (Canada), toki Inli (English). Names from other languages are said the Toki Pona way."
+    after: [describe-after]
+
+sentences:
+  - id: tomo-pi-telo-nasa-li-suli
+    sentence: tomo pi telo nasa li suli
+    natural: The bar is big.
+    literal: [house, of, water strange, big]
+    gap: { word: pi, options: [pi, li, e] }
+    wrong: [tomo telo nasa li suli]
+    patterns: [pi]
+
+  - id: jan-pi-toki-pona-li-pona
+    sentence: jan pi toki pona li pona
+    natural: Toki Pona speakers are good.
+    literal: [person, of, language good, good]
+    gap: { word: pi, options: [pi, li, e] }
+    wrong: [jan toki pona li pona]
+    patterns: [pi]
+
+  - id: jan-sonja-li-mama-pi-toki-pona
+    sentence: jan Sonja li mama pi toki pona
+    natural: Sonja is the parent of Toki Pona.
+    literal: [person Sonja, parent, of, language good]
+    gap: { word: pi, options: [pi, e, li] }
+    wrong: [jan Sonja li mama toki pona]
+    patterns: [pi, names]
+
+  - id: mi-jan-sonja
+    sentence: mi jan Sonja
+    natural: I'm Sonja.
+    literal: [I, person Sonja]
+    gap: { word: jan, options: [jan, ma, toki] }
+    wrong: [mi li jan Sonja]
+    patterns: [names, mi-sina]
+
+  - id: nimi-mi-li-sonja
+    sentence: nimi mi li Sonja
+    natural: My name is Sonja.
+    literal: [name my, Sonja]
+    gap: { word: nimi, options: [nimi, toki, lipu] }
+    wrong: [mi nimi li Sonja]
+    patterns: [names, describe-after]
+
+  - id: nimi-sina-li-seme
+    sentence: nimi sina li seme?
+    natural: What's your name?
+    literal: [name your, what]
+    gap: { word: nimi, options: [nimi, lipu, sitelen] }
+    wrong: [seme li nimi sina?]
+    patterns: [seme]
+
+  - id: kulupu-mi-li-suli
+    sentence: kulupu mi li suli
+    natural: My group is big.
+    literal: [group my, big]
+    gap: { word: kulupu, options: [kulupu, nimi, lipu] }
+    wrong: [mi kulupu li suli]
+    patterns: [describe-after]
+
+  - id: kulupu-pi-toki-pona-li-pona
+    sentence: kulupu pi toki pona li pona
+    natural: The Toki Pona group is good.
+    literal: [group, of, language good, good]
+    gap: { word: kulupu, options: [kulupu, nasin, sitelen] }
+    wrong: [toki pona kulupu li pona]
+    patterns: [pi]
+
+  - id: mi-lukin-e-lipu
+    sentence: mi lukin e lipu
+    natural: I'm reading a book.
+    literal: [I, read, book]
+    gap: { word: lipu, options: [lipu, nimi, kiwen] }
+    wrong: [mi lukin lipu]
+    patterns: [e]
+
+  - id: lipu-ni-li-pona-tawa-mi
+    sentence: lipu ni li pona tawa mi
+    natural: I like this book.
+    literal: [book this, good, to, me]
+    gap: { word: lipu, options: [lipu, nasin, kulupu] }
+    wrong: [ni lipu li pona tawa mi]
+    patterns: [tawa-feel, ni]
+
+  - id: mi-sitelen-e-nimi-mi
+    sentence: mi sitelen e nimi mi
+    natural: I'm writing my name.
+    literal: [I, write, name my]
+    gap: { word: sitelen, options: [sitelen, toki, lukin] }
+    wrong: [mi sitelen nimi mi]
+    patterns: [e]
+
+  - id: sitelen-pona-li-pona-lukin
+    sentence: sitelen pona li pona lukin
+    natural: sitelen pona is pretty.
+    literal: [writing good, good, to look at]
+    gap: { word: sitelen, options: [sitelen, nimi, lipu] }
+    wrong: [pona sitelen li pona lukin]
+    patterns: [describe-after]
+
+  - id: nasin-ni-li-pona
+    sentence: nasin ni li pona
+    natural: This way is good.
+    literal: [way this, good]
+    gap: { word: nasin, options: [nasin, nimi, lipu] }
+    wrong: [ni nasin li pona]
+    patterns: [ni]
+
+  - id: mi-sona-e-nasin
+    sentence: mi sona e nasin
+    natural: I know the way.
+    literal: [I, know, way]
+    gap: { word: nasin, options: [nasin, nimi, lipu] }
+    wrong: [mi sona nasin]
+    patterns: [e]
+
+  - id: ona-li-jan-ante
+    sentence: ona li jan ante
+    natural: They're a different person.
+    literal: [they, person different]
+    gap: { word: ante, options: [ante, sama, pona] }
+    wrong: [ona li ante jan]
+    patterns: [describe-after]
+
+  - id: mi-ante-e-nasin-mi
+    sentence: mi ante e nasin mi
+    natural: I'm changing my ways.
+    literal: [I, change, way my]
+    gap: { word: ante, options: [ante, pona, pini] }
+    wrong: [mi ante nasin mi]
+    patterns: [make-it]
+
+  - id: toki-inli-li-ante
+    sentence: toki Inli li ante
+    natural: English is different.
+    literal: [language English, different]
+    gap: { word: ante, options: [ante, sama, nasa] }
+    wrong: [Inli toki li ante]
+    patterns: [names]
+
+  - id: mi-tawa-ma-kanata
+    sentence: mi tawa ma Kanata
+    natural: I'm going to Canada.
+    literal: [I, go, land Canada]
+    gap: { word: ma, options: [ma, tomo, jan] }
+    wrong: [mi tawa Kanata ma]
+    patterns: [names]

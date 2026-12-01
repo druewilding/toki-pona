@@ -1,0 +1,175 @@
+title: This, that and people
+about: Pointing at things with ni, and talking about people.
+
+words: [ni, mama, meli, mije, tonsi, len, nasa, seli, toki]
+
+patterns:
+  ni:
+    name: "ni: this and that"
+    about: "ni points at something. After a word it means this or that: jan ni, this person. On its own it's this or that: ni li pona, this is good."
+    after: [describe-after]
+  people:
+    name: Women, men and everyone
+    about: "jan is any person. meli, mije and tonsi describe a person: jan meli, a woman; jan mije, a man; jan tonsi, a nonbinary person. mama is a parent of any gender."
+    after: [describe-after]
+
+sentences:
+  - id: ni-li-pona
+    sentence: ni li pona
+    natural: This is good.
+    literal: [this, good]
+    gap: { word: ni, options: [ni, ona, jan] }
+    wrong: [ni pona]
+    patterns: [ni, li]
+
+  - id: jan-ni-li-pona
+    sentence: jan ni li pona
+    natural: This person is good.
+    literal: [person this, good]
+    gap: { word: ni, options: [ni, mute, lili] }
+    wrong: [ni jan li pona]
+    patterns: [ni]
+
+  - id: jan-li-lukin-e-ijo-ni
+    sentence: jan li lukin e ijo ni
+    natural: The person sees this thing.
+    literal: [person, see, thing this]
+    gap: { word: ni, options: [ni, lili, ike] }
+    wrong: [jan li lukin e ni ijo]
+    patterns: [ni]
+
+  - id: mama-mi-li-pona
+    sentence: mama mi li pona
+    natural: My parent is good.
+    literal: [parent my, good]
+    gap: { word: mama, options: [mama, jan, tomo] }
+    wrong: [mi mama li pona]
+    patterns: [describe-after]
+
+  - id: mama-li-jo-e-jan-lili
+    sentence: mama li jo e jan lili
+    natural: The parent has a child.
+    literal: [parent, have, person small]
+    gap: { word: mama, options: [mama, ma, ilo] }
+    wrong: [mama li jo jan lili]
+    patterns: [e]
+
+  - id: jan-meli-li-toki
+    sentence: jan meli li toki
+    natural: The woman is talking.
+    literal: [person female, talk]
+    gap: { word: meli, options: [meli, mije, tonsi] }
+    wrong: [meli jan li toki]
+    patterns: [people]
+
+  - id: meli-ni-li-mama-mi
+    sentence: meli ni li mama mi
+    natural: This woman is my parent.
+    literal: [woman this, parent my]
+    gap: { word: meli, options: [meli, mije, tonsi] }
+    wrong: [ni meli li mama mi]
+    patterns: [ni, people]
+
+  - id: jan-mije-li-suli
+    sentence: jan mije li suli
+    natural: The man is big.
+    literal: [person male, big]
+    gap: { word: mije, options: [mije, meli, tonsi] }
+    wrong: [mije jan li suli]
+    patterns: [people]
+
+  - id: mije-ni-li-lawa
+    sentence: mije ni li lawa
+    natural: This man leads.
+    literal: [man this, lead]
+    gap: { word: mije, options: [mije, meli, ijo] }
+    wrong: [mije ni lawa]
+    patterns: [ni, people]
+
+  - id: jan-tonsi-li-pona
+    sentence: jan tonsi li pona
+    natural: The nonbinary person is good.
+    literal: [person nonbinary, good]
+    gap: { word: tonsi, options: [tonsi, meli, mije] }
+    wrong: [tonsi jan li pona]
+    patterns: [people]
+
+  - id: mi-tonsi
+    sentence: mi tonsi
+    natural: I'm nonbinary.
+    literal: [I, nonbinary]
+    gap: { word: tonsi, options: [tonsi, mije, meli] }
+    wrong: [mi li tonsi]
+    patterns: [mi-sina, people]
+
+  - id: sina-jo-e-len-nasa
+    sentence: sina jo e len nasa
+    natural: You have strange clothes.
+    literal: [you, have, clothes strange]
+    gap: { word: len, options: [len, ilo, tomo] }
+    wrong: [sina jo e nasa len]
+    patterns: [describe-after]
+
+  - id: len-mi-li-jaki
+    sentence: len mi li jaki
+    natural: My clothes are dirty.
+    literal: [clothes my, dirty]
+    gap: { word: len, options: [len, tomo, ma] }
+    wrong: [mi len li jaki]
+    patterns: [describe-after]
+
+  - id: jan-ni-li-nasa
+    sentence: jan ni li nasa
+    natural: This person is strange.
+    literal: [person this, strange]
+    gap: { word: nasa, options: [nasa, pona, lili] }
+    wrong: [jan ni nasa]
+    patterns: [li]
+
+  - id: mi-mute-li-moku-e-telo-nasa
+    sentence: mi mute li moku e telo nasa
+    natural: We're drinking alcohol.
+    literal: [we, drink, water strange]
+    gap: { word: nasa, options: [nasa, jaki, pona] }
+    wrong: [mi mute li moku e nasa telo]
+    patterns: [describe-after]
+
+  - id: suno-li-seli-e-ma
+    sentence: suno li seli e ma
+    natural: The sun heats the land.
+    literal: [sun, make hot, land]
+    gap: { word: seli, options: [seli, pona, lukin] }
+    wrong: [suno li seli ma]
+    patterns: [make-it]
+
+  - id: telo-li-seli
+    sentence: telo li seli
+    natural: The water is hot.
+    literal: [water, hot]
+    gap: { word: seli, options: [seli, lili, suli] }
+    wrong: [telo seli]
+    patterns: [li]
+
+  - id: mi-toki
+    sentence: mi toki
+    natural: I'm talking.
+    literal: [I, talk]
+    gap: { word: toki, options: [toki, moku, lukin] }
+    wrong: [mi li toki]
+    patterns: [mi-sina]
+
+  - id: toki-pona-li-pona
+    sentence: toki pona li pona
+    natural: Toki Pona is good.
+    literal: [language good, good]
+    gap: { word: toki, options: [toki, ma, tomo] }
+    wrong: [pona toki li pona]
+    patterns: [describe-after]
+
+  - id: ona-mute-li-toki-utala
+    sentence: ona mute li toki utala
+    natural: They're arguing.
+    literal: [they, talk, fighting]
+    gap: { word: toki, options: [toki, moku, lukin] }
+    wrong: [ona mute toki utala]
+    patterns: [mute-many, how]
