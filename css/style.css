@@ -121,14 +121,35 @@ a.unit-card:focus-visible {
   gap: var(--klods-space-3);
 }
 
-/* ── Words ─────────────────────────────────────────────────────────────────────────────────── */
-.word-grid {
+/* ── Unit page: words and sentences side by side when there's room ─────────────────────────── */
+.unit-columns {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr));
+  gap: var(--klods-space-6);
+  align-items: start;
+}
+
+@media (min-width: 960px) {
+  .unit-columns {
+    grid-template-columns: 2fr 3fr;
+  }
+}
+
+/* ── Tiles: a word or a sentence, with its English ─────────────────────────────────────────── */
+.tile-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(var(--tile-min), 1fr));
   gap: var(--klods-space-3);
 }
 
-.word-tile {
+.tile-grid--words {
+  --tile-min: 8.5rem;
+}
+
+.tile-grid--sentences {
+  --tile-min: 12rem;
+}
+
+.tile {
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -140,11 +161,11 @@ a.unit-card:focus-visible {
   text-align: center;
 }
 
-.word-tile--later {
+.tile--later {
   opacity: 0.6;
 }
 
-.word-tile__gloss {
+.tile__english {
   font-size: var(--klods-font-size-sm);
 }
 

@@ -4,15 +4,15 @@ import { course, el, render, segmented, tp } from "../site.js";
 let show = "all";
 let search = "";
 
-const grid = el("div", { class: "word-grid" });
+const grid = el("div", { class: "tile-grid tile-grid--words" });
 const count = el("p", { class: "klods-muted", "aria-live": "polite" });
 
 function tile(entry) {
   return el(
     "div",
-    { class: `word-tile${entry.unit ? "" : " word-tile--later"}` },
+    { class: `tile${entry.unit ? "" : " tile--later"}` },
     tp(entry.word, { size: "lg" }),
-    el("span", { class: "word-tile__gloss klods-muted" }, entry.gloss),
+    el("span", { class: "tile__english klods-muted" }, entry.gloss),
     entry.unit
       ? el("a", { class: "klods-badge klods-badge--success", href: `unit?unit=${entry.unit}` }, `Unit ${entry.unit}`)
       : el("span", { class: "klods-badge" }, "coming")

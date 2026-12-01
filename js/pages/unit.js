@@ -30,24 +30,6 @@ else {
       )
     ),
 
-    el(
-      "section",
-      { class: "klods-stack klods-stack--gap-4" },
-      el("h2", {}, plural(unit.words.length, "new word")),
-      el(
-        "div",
-        { class: "word-grid" },
-        unit.words.map(({ word, gloss }) =>
-          el(
-            "div",
-            { class: "word-tile" },
-            tp(word, { size: "lg" }),
-            el("span", { class: "word-tile__gloss klods-muted" }, gloss)
-          )
-        )
-      )
-    ),
-
     unit.patterns.length
       ? el(
           "section",
@@ -69,22 +51,39 @@ else {
       : null,
 
     el(
-      "section",
-      { class: "klods-stack klods-stack--gap-4" },
-      el("h2", {}, "Sentences"),
+      "div",
+      { class: "unit-columns" },
       el(
-        "ul",
-        { class: "klods-list" },
-        unit.sentences.map((sentence) =>
-          el(
-            "li",
-            { class: "klods-list__item" },
+        "section",
+        { class: "klods-stack klods-stack--gap-4" },
+        el("h2", {}, plural(unit.words.length, "new word")),
+        el(
+          "div",
+          { class: "tile-grid tile-grid--words" },
+          unit.words.map(({ word, gloss }) =>
             el(
               "div",
-              { class: "klods-list__content klods-stack klods-stack--gap-1" },
-              tp(sentence.sentence, { align: "start" }),
+              { class: "tile" },
+              tp(word, { size: "lg" }),
+              el("span", { class: "tile__english klods-muted" }, gloss)
+            )
+          )
+        )
+      ),
+      el(
+        "section",
+        { class: "klods-stack klods-stack--gap-4" },
+        el("h2", {}, plural(unit.sentences.length, "sentence")),
+        el(
+          "div",
+          { class: "tile-grid tile-grid--sentences" },
+          unit.sentences.map((sentence) =>
+            el(
+              "div",
+              { class: "tile" },
+              tp(sentence.sentence, { size: "lg" }),
               el("span", {}, sentence.natural),
-              el("span", { class: "klods-muted" }, sentence.literal.join(" · "))
+              el("span", { class: "tile__english klods-muted" }, sentence.literal.join(" · "))
             )
           )
         )
