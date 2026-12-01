@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.1](https://github.com/druewilding/toki-pona/compare/v1.1.0...v1.1.1) (2026-12-01)
+
+
+### Continuous Integration
+
+* Deploy releases by building the site first and then deploying it ([#12](https://github.com/druewilding/toki-pona/issues/12)) ([7ad0888](https://github.com/druewilding/toki-pona/commit/7ad08881f2a7c6028506596490be3139c96f1d30))
+
 ## [1.1.0](https://github.com/druewilding/toki-pona/compare/v1.0.0...v1.1.0) (2026-12-01)
 
 
