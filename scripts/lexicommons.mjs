@@ -5,8 +5,7 @@
 //
 // Needs a personal token in .env as LEXICOMMONS_TOKEN (Lexicommons: AI → Connection → Personal tokens).
 import { existsSync } from "node:fs";
-import { canonical, checkCourse, fromLexicommons, lexicommonsPack, samePattern } from "./course.mjs";
-import { loadCourse } from "./course.mjs";
+import { checkCourse, lexicommonsPack, loadCourse, sameItem, samePattern } from "./course.mjs";
 
 const BATCH = 100;
 const envFile = new URL("../.env", import.meta.url).pathname;
@@ -83,12 +82,16 @@ async function tool(name, args) {
 
 // ── What's there now ─────────────────────────────────────────────────────────────────────────────
 async function remotePack(packId) {
-  const { yours } = await tool("list_packs", {});
-  if (!yours.some((pack) => pack.id === packId)) return null;
+  const listed = await tool("list_packs", {});
+  if (!Array.isArray(listed?.yours))
+    throw new Error(`list_packs answered in a shape this script doesn't know: ${JSON.stringify(listed).slice(0, 200)}`);
+  if (!listed.yours.some((pack) => pack.id === packId)) return null;
   let first = null;
   const items = [];
   for (let offset = 0; ; offset += 200) {
     const page = await tool("get_pack", { pack_id: packId, offset, limit: 200 });
+    if (!Array.isArray(page?.items))
+      throw new Error(`get_pack answered in a shape this script doesn't know: ${JSON.stringify(page).slice(0, 200)}`);
     first ??= page;
     items.push(...page.items);
     if (page.items.length < 200) break;
@@ -138,10 +141,10 @@ async function push(pack, remote, { dryRun }) {
     return;
   }
 
-  const theirs = new Map(remote.items.map((item) => [item.id, fromLexicommons(item, pack.pack_id)]));
+  const theirs = new Map(remote.items.map((item) => [item.id, item]));
   const added = pack.items.filter((item) => !theirs.has(item.id));
   const changed = pack.items.filter(
-    (item) => theirs.has(item.id) && JSON.stringify(canonical(item)) !== JSON.stringify(theirs.get(item.id))
+    (item) => theirs.has(item.id) && !sameItem(item, theirs.get(item.id), pack.pack_id)
   );
   const ours = new Set(pack.items.map((item) => item.id));
   const onlyTheirs = remote.items.filter((item) => !ours.has(item.id)).map((item) => item.id);
@@ -191,10 +194,10 @@ if (problems.length) {
   process.exit(1);
 }
 const pack = lexicommonsPack(course);
-await connect();
-const remote = await remotePack(pack.pack_id);
 
 try {
+  await connect();
+  const remote = await remotePack(pack.pack_id);
   if (command === "check") await check(pack, remote);
   else if (command === "push") await push(pack, remote, { dryRun: flags.includes("--dry-run") });
   else throw new Error("Use check or push.");

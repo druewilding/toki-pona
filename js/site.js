@@ -3,6 +3,25 @@ import course from "./data/course.js";
 
 export { course };
 
+// ── Remembered choices: a browser that blocks storage throws, so the page carries on without them ──
+/** The stored value of key if it's one of allowed, else fallback. */
+export function stored(key, allowed, fallback) {
+  try {
+    const value = localStorage.getItem(key);
+    return allowed.includes(value) ? value : fallback;
+  } catch {
+    return fallback;
+  }
+}
+
+export function store(key, value) {
+  try {
+    localStorage.setItem(key, value);
+  } catch {
+    // Not remembered, but the choice still applies on this page.
+  }
+}
+
 // ── Writing: sitelen pona, Latin letters (sitelen Lasina), or both ──────────────────────────────
 const WRITING_KEY = "toki-pona.writing";
 const WRITINGS = [
@@ -12,8 +31,11 @@ const WRITINGS = [
 ];
 
 export function writing() {
-  const chosen = localStorage.getItem(WRITING_KEY);
-  return WRITINGS.some((w) => w.value === chosen) ? chosen : "both";
+  return stored(
+    WRITING_KEY,
+    WRITINGS.map((w) => w.value),
+    "both"
+  );
 }
 document.documentElement.dataset.writing = writing();
 
@@ -73,7 +95,7 @@ export function writingControl() {
     options: WRITINGS,
     value: writing(),
     onChange: (value) => {
-      localStorage.setItem(WRITING_KEY, value);
+      store(WRITING_KEY, value);
       document.documentElement.dataset.writing = value;
     },
   });

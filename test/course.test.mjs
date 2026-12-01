@@ -7,6 +7,7 @@ import {
   gapAsWritten,
   lexicommonsItem,
   lexicommonsPack,
+  sameItem,
   loadCourse,
   wordsOf,
 } from "../scripts/course.mjs";
@@ -181,4 +182,20 @@ test("a gap word with a comma carries it into every option, and the sentence's l
   ]);
   assert.deepEqual(gapAsWritten("pona a!", { word: "a", options: ["a", "o"] }).options, ["a", "o"]);
   assert.deepEqual(gapAsWritten("mi moku", { word: "mi", options: ["mi", "sina"] }).options, ["mi", "sina"]);
+});
+
+test("a mark standing on its own isn't counted when the gap says at", () => {
+  // The build counts "mi — mi moku" as mi, mi, moku: at 1 is the second mi, which has no punctuation.
+  assert.deepEqual(gapAsWritten("mi — mi moku", { word: "mi", at: 1, options: ["mi", "jan"] }).options, ["mi", "jan"]);
+  assert.deepEqual(gapAsWritten("mi — mi, moku", { word: "mi", at: 1, options: ["mi", "jan"] }).options, [
+    "mi,",
+    "jan,",
+  ]);
+});
+
+test("a sentence is the same when Lexicommons adds fields of its own", () => {
+  const ours = lexicommonsPack(course).items.find((item) => item.id === "mi-moku");
+  const theirs = { ...ours, english: null, patterns: ["toki-pona.mi-sina"], added: "2026-12-01", copyOf: null };
+  assert.ok(sameItem(ours, theirs, "toki-pona"));
+  assert.ok(!sameItem(ours, { ...theirs, natural: "I eat food." }, "toki-pona"));
 });

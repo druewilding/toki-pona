@@ -166,7 +166,11 @@ export function lexicommonsItem(item) {
  * in "jan Sonja o, toki!" the options are "o," "li," "la,". The mark that ends the sentence doesn't count.
  */
 export function gapAsWritten(sentence, gap) {
-  const tokens = sentence.trim().split(/\s+/);
+  // The sentence's words as written, counted as wordsOf counts them: a mark standing on its own ("—") isn't a word.
+  const tokens = sentence
+    .trim()
+    .split(/\s+/)
+    .filter((token) => /\p{L}/u.test(token));
   const bare = tokens.map((token) => token.replace(/^[^\p{L}]+|[^\p{L}]+$/gu, ""));
   const index = gap.at ?? bare.indexOf(gap.word);
   const token = tokens[index];
@@ -219,6 +223,14 @@ export function fromLexicommons(item, packId) {
   const prefix = `${packId}.`;
   const strip = (id) => (id.startsWith(prefix) ? id.slice(prefix.length) : id);
   return canonical({ ...item, patterns: item.patterns?.map(strip) });
+}
+
+/** Whether Lexicommons' copy of a sentence (as get_pack gives it) says what ours does, field by field of ours. */
+export function sameItem(ours, theirs, packId) {
+  const t = fromLexicommons(theirs, packId);
+  const fields = Object.keys(ours).filter((key) => ours[key] !== undefined);
+  const pick = (item) => Object.fromEntries(fields.map((key) => [key, item[key]]));
+  return JSON.stringify(canonical(pick(ours))) === JSON.stringify(canonical(pick(t)));
 }
 
 export function samePattern(a, b) {

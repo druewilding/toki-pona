@@ -34,7 +34,7 @@ else.
 npm install
 npm run build              # check the course and write the site's data (js/data/course.js)
 npm test                   # the course's checks, each with a planted mistake
-npm start                  # the site at http://localhost:8080
+npm run dev                # the site at http://localhost:8480, as GitHub Pages serves it
 
 npm run lexicommons:check                 # Lexicommons checks every sentence, and keeps nothing
 npm run lexicommons:push -- --dry-run     # what a push would send
