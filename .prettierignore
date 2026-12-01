@@ -1,4 +1,6 @@
-node_modules
-js/data/course.js
+.github/.release-please-manifest.json
+CHANGELOG.md
 fonts
+js/data/course.js
+node_modules
 package-lock.json
