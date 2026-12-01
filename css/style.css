@@ -111,11 +111,6 @@ a.unit-card:focus-visible {
   border-color: var(--klods-color-accent);
 }
 
-.unit-card__emoji {
-  font-size: var(--klods-font-size-2xl);
-  line-height: 1;
-}
-
 .unit-card--soon {
   border-style: dashed;
 }
@@ -205,11 +200,6 @@ a.unit-card:focus-visible {
 
 .flashcard__english {
   font-size: var(--klods-font-size-xl);
-}
-
-.flashcard__emoji {
-  font-size: var(--klods-font-size-2xl);
-  line-height: 1;
 }
 
 @media (prefers-reduced-motion: reduce) {

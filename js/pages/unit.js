@@ -1,4 +1,4 @@
-import { course, el, emoji, plural, render, tp, unitFromUrl } from "../site.js";
+import { course, el, plural, render, tp, unitFromUrl } from "../site.js";
 
 const unit = unitFromUrl();
 if (!unit) location.replace("./");
@@ -12,7 +12,7 @@ else {
     el(
       "section",
       { class: "klods-stack klods-stack--gap-3" },
-      el("p", { class: "klods-muted" }, `${unit.emoji} Unit ${unit.number}`),
+      el("p", { class: "klods-muted" }, `Unit ${unit.number}`),
       el("h1", {}, unit.title),
       unit.about ? el("p", { class: "klods-lead" }, unit.about) : null,
       el(
@@ -43,7 +43,6 @@ else {
             "div",
             { class: "word-tile" },
             tp(word, { size: "lg" }),
-            emoji(word) ? el("span", { "aria-hidden": "true" }, emoji(word)) : null,
             el("span", { class: "word-tile__gloss klods-muted" }, gloss)
           )
         )

@@ -1,5 +1,5 @@
 // Every word of the course: the ones its units teach so far, and the ones still to come.
-import { course, el, emoji, render, segmented, tp } from "../site.js";
+import { course, el, render, segmented, tp } from "../site.js";
 
 let show = "all";
 let search = "";
@@ -12,7 +12,6 @@ function tile(entry) {
     "div",
     { class: `word-tile${entry.unit ? "" : " word-tile--later"}` },
     tp(entry.word, { size: "lg" }),
-    emoji(entry.word) ? el("span", { "aria-hidden": "true" }, emoji(entry.word)) : null,
     el("span", { class: "word-tile__gloss klods-muted" }, entry.gloss),
     entry.unit
       ? el(

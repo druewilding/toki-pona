@@ -100,6 +100,9 @@ export function checkCourse({ pack, units }) {
       if (wrong.some((w) => w.toLowerCase() === item.sentence.toLowerCase()))
         problems.push(`${where}: a wrong version is the sentence itself`);
       if (new Set(wrong).size !== wrong.length) problems.push(`${where}: the wrong versions must all differ`);
+      // Toki Pona is written here without a full stop at the end (the English keeps its own).
+      if ([item.sentence, ...wrong].some((text) => text.trimEnd().endsWith(".")))
+        problems.push(`${where}: no full stop at the end of a sentence or a wrong version`);
 
       for (const id of item.patterns ?? []) {
         if (!patterns.has(id))
@@ -120,7 +123,6 @@ export function siteData({ pack, units }) {
     units: units.map((unit) => ({
       number: unit.number,
       title: unit.title,
-      emoji: unit.emoji ?? "",
       about: unit.about ?? "",
       words: (unit.words ?? []).map((word) => ({ word, gloss: pack.words[word] })),
       patterns: Object.entries(unit.patterns ?? {}).map(([id, { name, about }]) => ({ id, name, about })),

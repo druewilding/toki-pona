@@ -1,5 +1,5 @@
 // Flashcards for a unit's words or its sentences. Tap the card (or press space) to turn it over; arrow keys move.
-import { el, emoji, render, segmented, shuffle, tp, unitFromUrl } from "../site.js";
+import { el, render, segmented, shuffle, tp, unitFromUrl } from "../site.js";
 
 const FRONT_KEY = "toki-pona.cards.front";
 const params = new URLSearchParams(location.search);
@@ -13,7 +13,7 @@ else {
 
   const cards =
     deck === "words"
-      ? unit.words.map(({ word, gloss }) => ({ tokiPona: word, english: gloss, emoji: emoji(word) }))
+      ? unit.words.map(({ word, gloss }) => ({ tokiPona: word, english: gloss }))
       : unit.sentences.map((s) => ({ tokiPona: s.sentence, english: s.natural, literal: s.literal.join(" · ") }));
 
   let order = shuffle(cards);
@@ -40,7 +40,6 @@ else {
 
   function englishFace(c) {
     return [
-      c.emoji ? el("span", { class: "flashcard__emoji", "aria-hidden": "true" }, c.emoji) : null,
       el("span", { class: "flashcard__english" }, c.english),
       c.literal ? el("span", { class: "klods-muted" }, c.literal) : null,
     ];
@@ -95,7 +94,7 @@ else {
       el(
         "div",
         { class: "klods-stack klods-stack--gap-3 klods-text-center" },
-        el("h1", {}, `${unit.emoji} ${unit.title}`),
+        el("h1", {}, unit.title),
         el(
           "div",
           { class: "klods-cluster", style: "justify-content: center" },

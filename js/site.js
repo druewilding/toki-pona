@@ -1,6 +1,5 @@
 // What every page shares: the course, how Toki Pona is written on the page, and small DOM helpers.
 import course from "./data/course.js";
-import { emojiMap } from "./emoji.js";
 
 export { course };
 
@@ -42,8 +41,6 @@ export function tp(text, { size, align } = {}) {
     el("span", { class: "tp__lasina" }, text)
   );
 }
-
-export const emoji = (word) => emojiMap[word] ?? "";
 
 /** A klods segmented control. onChange gets the chosen value. */
 export function segmented({ name, label, options, value, onChange }) {

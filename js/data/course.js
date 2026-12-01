@@ -5,7 +5,6 @@ export default {
     {
       "number": 1,
       "title": "First sentences",
-      "emoji": "👈",
       "about": "Saying what something is or does. There's no word for is: li sits between the subject and what's said about it.",
       "words": [
         {
@@ -69,7 +68,7 @@ export default {
       "sentences": [
         {
           "id": "mi-moku",
-          "sentence": "mi moku.",
+          "sentence": "mi moku",
           "natural": "I eat.",
           "literal": [
             "I",
@@ -78,7 +77,7 @@ export default {
         },
         {
           "id": "mi-pona",
-          "sentence": "mi pona.",
+          "sentence": "mi pona",
           "natural": "I'm fine.",
           "literal": [
             "I",
@@ -87,7 +86,7 @@ export default {
         },
         {
           "id": "mi-suli",
-          "sentence": "mi suli.",
+          "sentence": "mi suli",
           "natural": "I'm important.",
           "literal": [
             "I",
@@ -96,7 +95,7 @@ export default {
         },
         {
           "id": "sina-pona",
-          "sentence": "sina pona.",
+          "sentence": "sina pona",
           "natural": "You're good.",
           "literal": [
             "you",
@@ -105,7 +104,7 @@ export default {
         },
         {
           "id": "sina-suli",
-          "sentence": "sina suli.",
+          "sentence": "sina suli",
           "natural": "You're tall.",
           "literal": [
             "you",
@@ -114,7 +113,7 @@ export default {
         },
         {
           "id": "sina-moku",
-          "sentence": "sina moku.",
+          "sentence": "sina moku",
           "natural": "You eat.",
           "literal": [
             "you",
@@ -123,7 +122,7 @@ export default {
         },
         {
           "id": "moku-li-pona",
-          "sentence": "moku li pona.",
+          "sentence": "moku li pona",
           "natural": "The food is good.",
           "literal": [
             "food",
@@ -132,7 +131,7 @@ export default {
         },
         {
           "id": "jan-li-pona",
-          "sentence": "jan li pona.",
+          "sentence": "jan li pona",
           "natural": "People are good.",
           "literal": [
             "person",
@@ -141,7 +140,7 @@ export default {
         },
         {
           "id": "telo-li-pona",
-          "sentence": "telo li pona.",
+          "sentence": "telo li pona",
           "natural": "Water is good.",
           "literal": [
             "water",
@@ -150,7 +149,7 @@ export default {
         },
         {
           "id": "telo-li-suli",
-          "sentence": "telo li suli.",
+          "sentence": "telo li suli",
           "natural": "The lake is big.",
           "literal": [
             "water",
@@ -159,7 +158,7 @@ export default {
         },
         {
           "id": "suno-li-suli",
-          "sentence": "suno li suli.",
+          "sentence": "suno li suli",
           "natural": "The sun is big.",
           "literal": [
             "sun",
@@ -168,7 +167,7 @@ export default {
         },
         {
           "id": "suno-li-suno",
-          "sentence": "suno li suno.",
+          "sentence": "suno li suno",
           "natural": "The sun is shining.",
           "literal": [
             "sun",
@@ -177,7 +176,7 @@ export default {
         },
         {
           "id": "ona-li-moku",
-          "sentence": "ona li moku.",
+          "sentence": "ona li moku",
           "natural": "They eat.",
           "literal": [
             "they",
@@ -186,7 +185,7 @@ export default {
         },
         {
           "id": "ona-li-pona",
-          "sentence": "ona li pona.",
+          "sentence": "ona li pona",
           "natural": "He's nice.",
           "literal": [
             "they",
@@ -195,7 +194,7 @@ export default {
         },
         {
           "id": "ona-li-suli",
-          "sentence": "ona li suli.",
+          "sentence": "ona li suli",
           "natural": "She's tall.",
           "literal": [
             "they",
@@ -204,7 +203,7 @@ export default {
         },
         {
           "id": "jan-li-moku",
-          "sentence": "jan li moku.",
+          "sentence": "jan li moku",
           "natural": "Somebody is eating.",
           "literal": [
             "person",
@@ -213,7 +212,7 @@ export default {
         },
         {
           "id": "jan-li-suli",
-          "sentence": "jan li suli.",
+          "sentence": "jan li suli",
           "natural": "The person is an adult.",
           "literal": [
             "person",
@@ -222,7 +221,7 @@ export default {
         },
         {
           "id": "suno-li-pona",
-          "sentence": "suno li pona.",
+          "sentence": "suno li pona",
           "natural": "The light is good.",
           "literal": [
             "sun",

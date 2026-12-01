@@ -26,11 +26,11 @@ function tiny(sentence = {}) {
         sentences: [
           {
             id: "jan-li-moku",
-            sentence: "jan li moku.",
+            sentence: "jan li moku",
             natural: "Someone eats.",
             literal: ["person", "eat"],
             gap: { word: "jan", options: ["jan", "mi"] },
-            wrong: ["jan moku."],
+            wrong: ["jan moku"],
             patterns: ["li"],
             ...sentence,
           },
@@ -76,7 +76,7 @@ test("a tiny course with nothing wrong passes", () => {
 });
 
 test("a word not taught yet is caught", () => {
-  const problems = checkCourse(tiny({ sentence: "jan li pona.", wrong: ["jan pona."] }));
+  const problems = checkCourse(tiny({ sentence: "jan li pona", wrong: ["jan pona"] }));
   assert.ok(
     problems.some((p) => p.includes('"pona" isn\'t taught yet')),
     problems.join("\n")
@@ -85,11 +85,11 @@ test("a word not taught yet is caught", () => {
 
 test("a word outside the 137 is caught, and a name isn't", () => {
   assert.ok(
-    checkCourse(tiny({ sentence: "jan li moku kepeken.", wrong: ["jan moku."] })).some((p) =>
+    checkCourse(tiny({ sentence: "jan li moku kepeken", wrong: ["jan moku"] })).some((p) =>
       p.includes('"kepeken" isn\'t one of the 137')
     )
   );
-  assert.deepEqual(checkCourse(tiny({ sentence: "jan Sonja li moku.", wrong: ["jan Sonja moku."] })), []);
+  assert.deepEqual(checkCourse(tiny({ sentence: "jan Sonja li moku", wrong: ["jan Sonja moku"] })), []);
 });
 
 test("the gap is checked", () => {
@@ -100,18 +100,18 @@ test("the gap is checked", () => {
     checkCourse(tiny({ gap: { word: "jan", options: ["mi", "moku"] } })).some((p) => p.includes("must include"))
   );
   assert.ok(
-    checkCourse(tiny({ sentence: "jan li jan.", gap: { word: "jan", options: ["jan", "mi"] } })).some((p) =>
+    checkCourse(tiny({ sentence: "jan li jan", gap: { word: "jan", options: ["jan", "mi"] } })).some((p) =>
       p.includes("needs at")
     )
   );
   assert.deepEqual(
-    checkCourse(tiny({ sentence: "jan li jan.", gap: { word: "jan", at: 2, options: ["jan", "mi"] } })),
+    checkCourse(tiny({ sentence: "jan li jan", gap: { word: "jan", at: 2, options: ["jan", "mi"] } })),
     []
   );
 });
 
 test("a wrong version that's the sentence itself is caught", () => {
-  assert.ok(checkCourse(tiny({ wrong: ["Jan li moku."] })).some((p) => p.includes("the sentence itself")));
+  assert.ok(checkCourse(tiny({ wrong: ["Jan li moku"] })).some((p) => p.includes("the sentence itself")));
 });
 
 test("a pattern no unit declares is caught", () => {
@@ -122,6 +122,11 @@ test("a word taught twice is caught", () => {
   const twice = tiny();
   twice.units.push({ number: 2, file: "02-test.yml", title: "Again", words: ["mi"], sentences: [] });
   assert.ok(checkCourse(twice).some((p) => p.includes("already taught in unit 1")));
+});
+
+test("a full stop at the end is caught", () => {
+  assert.ok(checkCourse(tiny({ sentence: "jan li moku." })).some((p) => p.includes("no full stop")));
+  assert.ok(checkCourse(tiny({ wrong: ["jan moku."] })).some((p) => p.includes("no full stop")));
 });
 
 test("words lose the punctuation around them", () => {
@@ -137,7 +142,7 @@ test("words lose the punctuation around them", () => {
 });
 
 test("each word is its own dictionary form, and a name has none", () => {
-  assert.deepEqual(lexicommonsItem({ id: "x", sentence: "jan Sonja li pona." }).lemmas, {
+  assert.deepEqual(lexicommonsItem({ id: "x", sentence: "jan Sonja li pona" }).lemmas, {
     jan: "jan",
     li: "li",
     pona: "pona",
@@ -154,12 +159,12 @@ test("a sentence as Lexicommons gives it back is the same as ours", () => {
   // As get_pack returned mi-moku on 1 Dec 2026.
   const theirs = {
     id: "mi-moku",
-    sentence: "mi moku.",
+    sentence: "mi moku",
     lemmas: { mi: "mi", moku: "moku" },
     literal: ["I", "eat"],
     english: null,
     natural: "I eat.",
-    wrong: ["mi li moku."],
+    wrong: ["mi li moku"],
     gap: { word: "mi", options: ["mi", "sina", "ona"] },
     patterns: ["toki-pona.mi-sina"],
   };

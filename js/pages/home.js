@@ -10,7 +10,6 @@ function unitCard(unit) {
     el(
       "div",
       { class: "klods-card__body klods-stack klods-stack--gap-3" },
-      el("div", { class: "unit-card__emoji", "aria-hidden": "true" }, unit.emoji),
       el(
         "div",
         {},
@@ -37,7 +36,6 @@ const soon = el(
   el(
     "div",
     { class: "klods-card__body klods-stack klods-stack--gap-3" },
-    el("div", { class: "unit-card__emoji", "aria-hidden": "true" }, "🌱"),
     el("h2", { class: "klods-card__title" }, "More to come"),
     el("p", { class: "klods-muted" }, `${plural(toCome, "word")} still to learn, a unit at a time.`)
   )
