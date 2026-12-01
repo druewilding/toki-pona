@@ -44,6 +44,10 @@ export function checkCourse({ pack, units }) {
     if (word !== word.toLowerCase()) problems.push(`pack.yml words.${word}: a word is written in small letters`);
     if (!gloss) problems.push(`pack.yml words.${word}: needs a meaning`);
     else if (String(gloss).length > 80) problems.push(`pack.yml words.${word}: a meaning is 80 characters at most`);
+    else if (!shownMeaning(gloss))
+      problems.push(
+        `pack.yml words.${word}: Lexicommons would show this meaning blank (it hides brackets): start with words outside them`
+      );
   }
 
   for (const unit of units) {
@@ -238,4 +242,12 @@ export function samePattern(a, b) {
     JSON.stringify(canonical({ name: a.name, about: a.about, after: a.after?.length ? a.after : undefined })) ===
     JSON.stringify(canonical({ name: b.name, about: b.about, after: b.after?.length ? b.after : undefined }))
   );
+}
+
+/** A word's meaning as Lexicommons shows it in its games: without anything in brackets, up to the first semicolon. */
+export function shownMeaning(gloss) {
+  return String(gloss)
+    .replace(/\s*\([^)]*\)/g, "")
+    .split(";")[0]
+    .trim();
 }

@@ -8,6 +8,7 @@ import {
   lexicommonsItem,
   lexicommonsPack,
   sameItem,
+  shownMeaning,
   loadCourse,
   wordsOf,
 } from "../scripts/course.mjs";
@@ -17,7 +18,7 @@ const course = loadCourse();
 /** A small course of its own, with one unit, for planting mistakes in. */
 function tiny(sentence = {}) {
   return {
-    pack: { words: { mi: "I", moku: "eat", li: "(li)", jan: "person", pona: "good" } },
+    pack: { words: { mi: "I", moku: "eat", li: "marks what the subject does", jan: "person", pona: "good" } },
     units: [
       {
         number: 1,
@@ -198,4 +199,11 @@ test("a sentence is the same when Lexicommons adds fields of its own", () => {
   const theirs = { ...ours, english: null, patterns: ["toki-pona.mi-sina"], added: "2026-12-01", copyOf: null };
   assert.ok(sameItem(ours, theirs, "toki-pona"));
   assert.ok(!sameItem(ours, { ...theirs, natural: "I eat food." }, "toki-pona"));
+});
+
+test("a meaning that Lexicommons would show blank is caught", () => {
+  const blank = tiny();
+  blank.pack.words.li = "(between the subject and what's said about it)";
+  assert.ok(checkCourse(blank).some((p) => p.includes("words.li") && p.includes("blank")));
+  assert.equal(shownMeaning("hey; should (calls someone)"), "hey");
 });

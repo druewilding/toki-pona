@@ -45,7 +45,7 @@ export default {
         },
         {
           "word": "li",
-          "gloss": "(goes between the subject and what's said about it)"
+          "gloss": "says what the subject is or does (goes between them)"
         }
       ],
       "patterns": [
@@ -237,7 +237,7 @@ export default {
       "words": [
         {
           "word": "e",
-          "gloss": "(marks what the action is done to)"
+          "gloss": "marks the object (what the action is done to)"
         },
         {
           "word": "ijo",
@@ -2255,7 +2255,7 @@ export default {
       "words": [
         {
           "word": "la",
-          "gloss": "(marks what comes before it as the context)"
+          "gloss": "sets the scene (marks what comes before it as the context)"
         },
         {
           "word": "tenpo",
@@ -2476,7 +2476,7 @@ export default {
       "words": [
         {
           "word": "o",
-          "gloss": "(calls someone, or says what should happen)"
+          "gloss": "hey; should (calls someone, or says what should happen)"
         },
         {
           "word": "a",
@@ -2912,7 +2912,7 @@ export default {
         },
         {
           "word": "mu",
-          "gloss": "(any animal noise)"
+          "gloss": "moo, woof, tweet (any animal noise)"
         }
       ],
       "patterns": [
@@ -3828,11 +3828,11 @@ export default {
         },
         {
           "word": "pu",
-          "gloss": "(about the book Toki Pona, The Language of Good)"
+          "gloss": "the first Toki Pona book (Toki Pona, The Language of Good)"
         },
         {
           "word": "ku",
-          "gloss": "(about the book Toki Pona Dictionary)"
+          "gloss": "the Toki Pona Dictionary (the book)"
         }
       ],
       "patterns": [
@@ -4048,7 +4048,7 @@ export default {
     },
     {
       "word": "e",
-      "gloss": "(marks what the action is done to)",
+      "gloss": "marks the object (what the action is done to)",
       "unit": 2
     },
     {
@@ -4183,7 +4183,7 @@ export default {
     },
     {
       "word": "ku",
-      "gloss": "(about the book Toki Pona Dictionary)",
+      "gloss": "the Toki Pona Dictionary (the book)",
       "unit": 17
     },
     {
@@ -4203,7 +4203,7 @@ export default {
     },
     {
       "word": "la",
-      "gloss": "(marks what comes before it as the context)",
+      "gloss": "sets the scene (marks what comes before it as the context)",
       "unit": 10
     },
     {
@@ -4243,7 +4243,7 @@ export default {
     },
     {
       "word": "li",
-      "gloss": "(goes between the subject and what's said about it)",
+      "gloss": "says what the subject is or does (goes between them)",
       "unit": 1
     },
     {
@@ -4348,7 +4348,7 @@ export default {
     },
     {
       "word": "mu",
-      "gloss": "(any animal noise)",
+      "gloss": "moo, woof, tweet (any animal noise)",
       "unit": 13
     },
     {
@@ -4413,7 +4413,7 @@ export default {
     },
     {
       "word": "o",
-      "gloss": "(calls someone, or says what should happen)",
+      "gloss": "hey; should (calls someone, or says what should happen)",
       "unit": 11
     },
     {
@@ -4503,7 +4503,7 @@ export default {
     },
     {
       "word": "pu",
-      "gloss": "(about the book Toki Pona, The Language of Good)",
+      "gloss": "the first Toki Pona book (Toki Pona, The Language of Good)",
       "unit": 17
     },
     {
