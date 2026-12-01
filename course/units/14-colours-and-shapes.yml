@@ -1,0 +1,171 @@
+title: Colours and shapes
+about: The five colours, and round, square, long and stringy things.
+
+words: [kule, loje, jelo, laso, walo, pimeja, sike, leko, palisa, linja]
+
+patterns:
+  colours:
+    name: Five colours
+    about: "kule is colour. There are five colour words: loje (red), jelo (yellow), laso (blue or green), walo (white) and pimeja (black or dark). Mix them for the rest: loje walo (red white) is pink."
+    after: [describe-after]
+
+sentences:
+  - id: kule-ni-li-pona-tawa-mi
+    sentence: kule ni li pona tawa mi
+    natural: I like this colour.
+    literal: [colour this, good, to, me]
+    gap: { word: kule, options: [kule, nimi, kasi] }
+    wrong: [ni kule li pona tawa mi]
+    patterns: [tawa-feel]
+
+  - id: sina-wile-e-kule-seme
+    sentence: sina wile e kule seme?
+    natural: Which colour do you want?
+    literal: [you, want, colour what]
+    gap: { word: kule, options: [kule, nimi, lipu] }
+    wrong: [sina wile e seme kule?]
+    patterns: [seme]
+
+  - id: kili-ni-li-loje
+    sentence: kili ni li loje
+    natural: This fruit is red.
+    literal: [fruit this, red]
+    gap: { word: loje, options: [loje, jelo, laso] }
+    wrong: [kili ni loje]
+    patterns: [colours]
+
+  - id: mi-jo-e-len-loje
+    sentence: mi jo e len loje
+    natural: I have red clothes.
+    literal: [I, have, clothes red]
+    gap: { word: loje, options: [loje, walo, laso] }
+    wrong: [mi jo e loje len]
+    patterns: [colours, describe-after]
+
+  - id: suno-li-jelo
+    sentence: suno li jelo
+    natural: The sun is yellow.
+    literal: [sun, yellow]
+    gap: { word: jelo, options: [jelo, loje, walo] }
+    wrong: [suno jelo]
+    patterns: [colours]
+
+  - id: mi-moku-e-kili-jelo
+    sentence: mi moku e kili jelo
+    natural: I'm eating a yellow fruit.
+    literal: [I, eat, fruit yellow]
+    gap: { word: jelo, options: [jelo, laso, pimeja] }
+    wrong: [mi moku e jelo kili]
+    patterns: [colours]
+
+  - id: sewi-li-laso
+    sentence: sewi li laso
+    natural: The sky is blue.
+    literal: [sky, blue]
+    gap: { word: laso, options: [laso, jelo, loje] }
+    wrong: [sewi laso]
+    patterns: [colours]
+
+  - id: kasi-li-laso
+    sentence: kasi li laso
+    natural: Plants are green.
+    literal: [plant, green]
+    gap: { word: laso, options: [laso, walo, loje] }
+    wrong: [kasi laso]
+    patterns: [colours]
+
+  - id: mun-li-walo
+    sentence: mun li walo
+    natural: The moon is white.
+    literal: [moon, white]
+    gap: { word: walo, options: [walo, pimeja, jelo] }
+    wrong: [mun walo]
+    patterns: [colours]
+
+  - id: len-mi-li-loje-walo
+    sentence: len mi li loje walo
+    natural: My clothes are pink.
+    literal: [clothes my, red white]
+    gap: { word: walo, options: [walo, laso, jelo] }
+    wrong: [len mi loje walo]
+    patterns: [colours]
+
+  - id: tenpo-pimeja-la-mi-lape
+    sentence: tenpo pimeja la mi lape
+    natural: At night I sleep.
+    literal: [time dark, I, sleep]
+    gap: { word: pimeja, options: [pimeja, walo, sin] }
+    wrong: [tenpo pimeja mi lape]
+    patterns: [la, colours]
+
+  - id: soweli-mi-li-pimeja
+    sentence: soweli mi li pimeja
+    natural: My pet is black.
+    literal: [animal my, black]
+    gap: { word: pimeja, options: [pimeja, walo, jelo] }
+    wrong: [mi soweli li pimeja]
+    patterns: [colours]
+
+  - id: sike-li-tawa
+    sentence: sike li tawa
+    natural: The ball is rolling.
+    literal: [ball, move]
+    gap: { word: sike, options: [sike, leko, palisa] }
+    wrong: [sike tawa]
+    patterns: [li]
+
+  - id: suno-li-sike
+    sentence: suno li sike
+    natural: The sun is round.
+    literal: [sun, round]
+    gap: { word: sike, options: [sike, leko, linja] }
+    wrong: [suno sike]
+    patterns: [li]
+
+  - id: tomo-ni-li-leko
+    sentence: tomo ni li leko
+    natural: This building is square.
+    literal: [building this, square]
+    gap: { word: leko, options: [leko, sike, palisa] }
+    wrong: [tomo ni leko]
+    patterns: [li]
+
+  - id: mi-tawa-sewi-lon-leko
+    sentence: mi tawa sewi lon leko
+    natural: I'm going up the stairs.
+    literal: [I, go, up, on, stairs]
+    gap: { word: leko, options: [leko, nasin, lupa] }
+    wrong: [mi tawa sewi e leko]
+    patterns: [prepositions]
+
+  - id: mi-jo-e-palisa-suli
+    sentence: mi jo e palisa suli
+    natural: I have a big stick.
+    literal: [I, have, stick big]
+    gap: { word: palisa, options: [palisa, linja, leko] }
+    wrong: [mi jo e suli palisa]
+    patterns: [describe-after]
+
+  - id: soweli-li-moku-e-palisa
+    sentence: soweli li moku e palisa
+    natural: The dog is chewing a stick.
+    literal: [animal, eat, stick]
+    gap: { word: palisa, options: [palisa, sike, kiwen] }
+    wrong: [soweli li moku palisa]
+    patterns: [e]
+
+  - id: linja-lawa-mi-li-jelo
+    sentence: linja lawa mi li jelo
+    natural: My hair is blond.
+    literal: [string head my, yellow]
+    gap: { word: linja, options: [linja, len, palisa] }
+    wrong: [lawa linja mi li jelo]
+    patterns: [describe-after, colours]
+
+  - id: mi-jo-e-linja-laso
+    sentence: mi jo e linja laso
+    natural: I have a blue string.
+    literal: [I, have, string blue]
+    gap: { word: linja, options: [linja, palisa, len] }
+    wrong: [mi jo e laso linja]
+    patterns: [describe-after]

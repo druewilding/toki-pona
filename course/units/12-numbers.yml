@@ -1,0 +1,119 @@
+title: Numbers
+about: Counting, putting things in order, and cutting things up.
+
+words: [wan, tu, luka, ale, nanpa, kipisi]
+
+patterns:
+  numbers:
+    name: Counting
+    about: "A number comes after what it counts: jan tu, two people. Numbers add up, biggest first: tu wan (2 + 1) is three, luka tu (5 + 2) is seven. mute is twenty, and ale a hundred, or everything."
+    after: [describe-after]
+  nanpa:
+    name: "nanpa: first, second"
+    about: "nanpa before a number puts things in order: jan nanpa wan (person number one), the first person; tomo nanpa tu, the second house."
+    after: [numbers]
+
+sentences:
+  - id: mi-jo-e-kili-wan
+    sentence: mi jo e kili wan
+    natural: I have one fruit.
+    literal: [I, have, fruit one]
+    gap: { word: wan, options: [wan, tu, luka] }
+    wrong: [mi jo e wan kili]
+    patterns: [numbers]
+
+  - id: jan-wan-li-kama
+    sentence: jan wan li kama
+    natural: One person is coming.
+    literal: [person one, come]
+    gap: { word: wan, options: [wan, tu, ale] }
+    wrong: [wan jan li kama]
+    patterns: [numbers]
+
+  - id: mi-jo-e-mama-tu
+    sentence: mi jo e mama tu
+    natural: I have two parents.
+    literal: [I, have, parent two]
+    gap: { word: tu, options: [tu, wan, luka] }
+    wrong: [mi jo e tu mama]
+    patterns: [numbers]
+
+  - id: jan-tu-wan-li-lon-tomo
+    sentence: jan tu wan li lon tomo
+    natural: Three people are in the house.
+    literal: [person two one, in, house]
+    gap: { word: tu, options: [tu, luka, wan] }
+    wrong: [jan tu wan lon tomo]
+    patterns: [numbers]
+
+  - id: luka-mi-li-lili
+    sentence: luka mi li lili
+    natural: My hands are small.
+    literal: [hand my, small]
+    gap: { word: luka, options: [luka, noka, sinpin] }
+    wrong: [mi luka li lili]
+    patterns: [describe-after]
+
+  - id: mi-jo-e-kili-luka
+    sentence: mi jo e kili luka
+    natural: I have five fruits.
+    literal: [I, have, fruit five]
+    gap: { word: luka, options: [luka, tu, wan] }
+    wrong: [mi jo e luka kili]
+    patterns: [numbers]
+
+  - id: jan-luka-tu-li-toki
+    sentence: jan luka tu li toki
+    natural: Seven people are talking.
+    literal: [person five two, talk]
+    gap: { word: luka, options: [luka, tu, wan] }
+    wrong: [jan tu luka li toki]
+    patterns: [numbers]
+
+  - id: ale-li-pona
+    sentence: ale li pona
+    natural: Everything's fine.
+    literal: [everything, good]
+    gap: { word: ale, options: [ale, ala, ni] }
+    wrong: [ale pona]
+    patterns: [li]
+
+  - id: ma-ale-li-pona-tawa-mi
+    sentence: ma ale li pona tawa mi
+    natural: I like every country.
+    literal: [country all, good, to, me]
+    gap: { word: ale, options: [ale, ala, mute] }
+    wrong: [ale ma li pona tawa mi]
+    patterns: [tawa-feel]
+
+  - id: mi-jan-nanpa-wan
+    sentence: mi jan nanpa wan
+    natural: I'm first.
+    literal: [I, person, number one]
+    gap: { word: nanpa, options: [nanpa, ale, pi] }
+    wrong: [mi jan wan nanpa]
+    patterns: [nanpa]
+
+  - id: tomo-nanpa-tu-li-suli
+    sentence: tomo nanpa tu li suli
+    natural: The second house is big.
+    literal: [house, number two, big]
+    gap: { word: nanpa, options: [nanpa, pi, ale] }
+    wrong: [tomo tu nanpa li suli]
+    patterns: [nanpa]
+
+  - id: mi-kipisi-e-kili
+    sentence: mi kipisi e kili
+    natural: I'm cutting the fruit.
+    literal: [I, cut, fruit]
+    gap: { word: kipisi, options: [kipisi, moku, pakala] }
+    wrong: [mi kipisi kili]
+    patterns: [e]
+
+  - id: ona-li-kipisi-e-kiwen
+    sentence: ona li kipisi e kiwen
+    natural: She's cutting the stone.
+    literal: [she, cut, stone]
+    gap: { word: kipisi, options: [kipisi, pana, jo] }
+    wrong: [ona li kiwen e kipisi]
+    patterns: [e]

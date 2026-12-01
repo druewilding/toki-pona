@@ -1,0 +1,155 @@
+title: Animals and plants
+about: Land animals, birds, fish, bugs and reptiles, plants and mushrooms.
+
+words: [soweli, waso, kala, pipi, akesi, kasi, soko, kijetesantakalu, mu]
+
+patterns:
+  kinds:
+    name: A few words for every animal
+    about: "Toki Pona has a few broad animal words and describes the rest: soweli is any land mammal, so soweli lili may be a mouse and soweli suli a bear. waso flies, kala swims, akesi is a reptile or a frog, and pipi a bug."
+    after: [describe-after]
+
+sentences:
+  - id: soweli-li-moku-e-kasi
+    sentence: soweli li moku e kasi
+    natural: The animal eats plants.
+    literal: [animal, eat, plant]
+    gap: { word: soweli, options: [soweli, waso, kala] }
+    wrong: [soweli li moku kasi]
+    patterns: [e, kinds]
+
+  - id: soweli-mi-li-lape
+    sentence: soweli mi li lape
+    natural: My pet is sleeping.
+    literal: [animal my, sleep]
+    gap: { word: soweli, options: [soweli, pipi, kala] }
+    wrong: [mi soweli li lape]
+    patterns: [describe-after]
+
+  - id: waso-li-tawa-lon-sewi
+    sentence: waso li tawa lon sewi
+    natural: The bird flies in the sky.
+    literal: [bird, move, at, top]
+    gap: { word: waso, options: [waso, kala, soweli] }
+    wrong: [waso li tawa e sewi]
+    patterns: [prepositions, kinds]
+
+  - id: waso-lili-li-pona-lukin
+    sentence: waso lili li pona lukin
+    natural: The little bird is pretty.
+    literal: [bird small, good, to look at]
+    gap: { word: waso, options: [waso, pipi, akesi] }
+    wrong: [lili waso li pona lukin]
+    patterns: [describe-after]
+
+  - id: kala-li-lon-telo
+    sentence: kala li lon telo
+    natural: The fish are in the water.
+    literal: [fish, in, water]
+    gap: { word: kala, options: [kala, waso, soweli] }
+    wrong: [kala li lon e telo]
+    patterns: [prep-verb, kinds]
+
+  - id: mi-moku-e-kala
+    sentence: mi moku e kala
+    natural: I'm eating fish.
+    literal: [I, eat, fish]
+    gap: { word: kala, options: [kala, kasi, soko] }
+    wrong: [mi moku kala]
+    patterns: [e]
+
+  - id: pipi-li-ike-mute-tawa-mi
+    sentence: pipi li ike mute tawa mi
+    natural: I really don't like bugs.
+    literal: [bug, bad, very, to, me]
+    gap: { word: pipi, options: [pipi, kala, waso] }
+    wrong: [mi ike mute tawa pipi]
+    patterns: [tawa-feel]
+
+  - id: pipi-li-lon-poka-mi
+    sentence: pipi li lon poka mi
+    natural: There's a bug next to me.
+    literal: [bug, at, side, of me]
+    gap: { word: pipi, options: [pipi, akesi, kala] }
+    wrong: [pipi li lon mi poka]
+    patterns: [position]
+
+  - id: akesi-li-lon-kiwen
+    sentence: akesi li lon kiwen
+    natural: The lizard is on the rock.
+    literal: [reptile, on, rock]
+    gap: { word: akesi, options: [akesi, pipi, waso] }
+    wrong: [akesi li lon e kiwen]
+    patterns: [prep-verb, kinds]
+
+  - id: akesi-li-lete
+    sentence: akesi li lete
+    natural: The reptile is cold.
+    literal: [reptile, cold]
+    gap: { word: akesi, options: [akesi, soweli, kala] }
+    wrong: [akesi lete]
+    patterns: [li]
+
+  - id: kasi-li-wile-e-telo
+    sentence: kasi li wile e telo
+    natural: Plants need water.
+    literal: [plant, need, water]
+    gap: { word: kasi, options: [kasi, soko, kili] }
+    wrong: [kasi li wile telo]
+    patterns: [e]
+
+  - id: mi-lukin-e-kasi-suli
+    sentence: mi lukin e kasi suli
+    natural: I can see a tree.
+    literal: [I, see, plant big]
+    gap: { word: kasi, options: [kasi, kiwen, soko] }
+    wrong: [mi lukin e suli kasi]
+    patterns: [describe-after]
+
+  - id: soko-li-lon-anpa-kasi
+    sentence: soko li lon anpa kasi
+    natural: There are mushrooms under the tree.
+    literal: [mushroom, at, bottom, of plant]
+    gap: { word: soko, options: [soko, kili, kasi] }
+    wrong: [soko li lon kasi anpa]
+    patterns: [position]
+
+  - id: soko-ni-li-ike-tawa-moku
+    sentence: soko ni li ike tawa moku
+    natural: This mushroom isn't good to eat.
+    literal: [mushroom this, bad, for, eating]
+    gap: { word: soko, options: [soko, kili, kala] }
+    wrong: [ni soko li ike tawa moku]
+    patterns: [ni, tawa-feel]
+
+  - id: kijetesantakalu-li-alasa-e-moku
+    sentence: kijetesantakalu li alasa e moku
+    natural: The raccoon is looking for food.
+    literal: [raccoon, search, food]
+    gap: { word: kijetesantakalu, options: [kijetesantakalu, soweli, waso] }
+    wrong: [kijetesantakalu li alasa moku]
+    patterns: [e]
+
+  - id: kijetesantakalu-li-lon-tomo-mi
+    sentence: kijetesantakalu li lon tomo mi
+    natural: There's a raccoon in my house.
+    literal: [raccoon, in, house my]
+    gap: { word: kijetesantakalu, options: [kijetesantakalu, akesi, kala] }
+    wrong: [kijetesantakalu li lon mi tomo]
+    patterns: [prep-verb, describe-after]
+
+  - id: soweli-li-mu
+    sentence: soweli li mu
+    natural: The animal is mooing.
+    literal: [animal, moo]
+    gap: { word: mu, options: [mu, toki, moku] }
+    wrong: [soweli mu]
+    patterns: [li]
+
+  - id: waso-li-mu
+    sentence: waso li mu
+    natural: The bird is calling.
+    literal: [bird, tweet]
+    gap: { word: mu, options: [mu, lape, moku] }
+    wrong: [mu li waso]
+    patterns: [li]

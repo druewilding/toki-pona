@@ -157,7 +157,25 @@ export function lexicommonsItem(item) {
   for (const word of wordsOf(item.sentence)) if (!isName(word)) lemmas[word] = word;
   const out = { lemmas };
   for (const field of ITEM_FIELDS) if (item[field] !== undefined) out[field] = item[field];
+  if (item.gap) out.gap = gapAsWritten(item.sentence, item.gap);
   return out;
+}
+
+/**
+ * Lexicommons wants every gap option written as the sentence writes the word there, punctuation and all:
+ * in "jan Sonja o, toki!" the options are "o," "li," "la,". The mark that ends the sentence doesn't count.
+ */
+export function gapAsWritten(sentence, gap) {
+  const tokens = sentence.trim().split(/\s+/);
+  const bare = tokens.map((token) => token.replace(/^[^\p{L}]+|[^\p{L}]+$/gu, ""));
+  const index = gap.at ?? bare.indexOf(gap.word);
+  const token = tokens[index];
+  if (token === undefined) return gap;
+  const isLast = index === tokens.length - 1;
+  const before = token.match(/^[^\p{L}]*/u)[0];
+  const after = token.match(/[^\p{L}]*$/u)[0].replace(isLast ? /[.?!…]+$/u : /$^/u, "");
+  if (!before && !after) return gap;
+  return { ...gap, options: gap.options.map((option) => `${before}${option}${after}`) };
 }
 
 /** The whole pack as Lexicommons takes it: only the words units teach, and every unit's patterns. */

@@ -1,0 +1,187 @@
+title: Doing things to things
+about: Saying what an action is done to, with e.
+
+words: [e, ijo, ilo, jo, kili, lukin, ma, pakala, wile]
+
+patterns:
+  e:
+    name: "e: what the action is done to"
+    about: "e comes before the object, the thing the action is done to: mi moku e kili (I eat e fruit), I eat fruit. After mi and sina there's still no li, but e stays: sina lukin e ma."
+    after: [li]
+  e-each:
+    name: Every object gets its own e
+    about: "Two objects each get their own e: mi moku e kili e telo, I eat fruit and water. Without the second e, kili telo would be one thing: fruit water."
+    after: [e]
+  make-it:
+    name: Making something that way
+    about: "A describing word with e means making something that way: mi pona e ilo (I good e tool), I fix the tool; suno li seli e ma, the sun warms the land."
+    after: [e]
+
+sentences:
+  - id: ona-li-moku-e-kili
+    sentence: ona li moku e kili
+    natural: She's eating fruit.
+    literal: [she, eat, fruit]
+    gap: { word: e, options: [e, li] }
+    wrong: [ona li moku kili]
+    patterns: [e]
+
+  - id: mi-lukin-e-ma
+    sentence: mi lukin e ma
+    natural: I'm looking at the land.
+    literal: [I, look at, land]
+    gap: { word: e, options: [e, li] }
+    wrong: [mi lukin ma, mi li lukin e ma]
+    patterns: [e]
+
+  - id: mi-jo-e-ijo
+    sentence: mi jo e ijo
+    natural: I have something.
+    literal: [I, have, something]
+    gap: { word: ijo, options: [ijo, ilo, kili] }
+    wrong: [mi jo ijo]
+    patterns: [e]
+
+  - id: ijo-li-lukin-e-mi
+    sentence: ijo li lukin e mi
+    natural: Something is watching me.
+    literal: [something, watch, me]
+    gap: { word: ijo, options: [ijo, jan, ilo] }
+    wrong: [ijo lukin e mi]
+    patterns: [e]
+
+  - id: mi-jo-e-ilo
+    sentence: mi jo e ilo
+    natural: I have a tool.
+    literal: [I, have, tool]
+    gap: { word: ilo, options: [ilo, kili, ma] }
+    wrong: [mi jo ilo]
+    patterns: [e]
+
+  - id: ona-li-pona-e-ilo
+    sentence: ona li pona e ilo
+    natural: She's fixing the machine.
+    literal: [she, make good, machine]
+    gap: { word: ilo, options: [ilo, ijo, telo] }
+    wrong: [ona pona e ilo]
+    patterns: [make-it]
+
+  - id: jan-li-jo-e-telo
+    sentence: jan li jo e telo
+    natural: Somebody has water.
+    literal: [somebody, have, water]
+    gap: { word: jo, options: [jo, moku, lukin] }
+    wrong: [jan li jo telo]
+    patterns: [e]
+
+  - id: sina-jo-e-kili
+    sentence: sina jo e kili
+    natural: You have fruit.
+    literal: [you, have, fruit]
+    gap: { word: jo, options: [jo, lukin, wile] }
+    wrong: [sina li jo e kili]
+    patterns: [e, mi-sina]
+
+  - id: mi-moku-e-kili
+    sentence: mi moku e kili
+    natural: I eat fruit.
+    literal: [I, eat, fruit]
+    gap: { word: kili, options: [kili, ma, ilo] }
+    wrong: [mi moku kili]
+    patterns: [e]
+
+  - id: kili-li-pona
+    sentence: kili li pona
+    natural: Fruit is good.
+    literal: [fruit, good]
+    gap: { word: kili, options: [kili, ijo, ma] }
+    wrong: [kili pona]
+    patterns: [li]
+
+  - id: mi-lukin-e-suno
+    sentence: mi lukin e suno
+    natural: I look at the sun.
+    literal: [I, look at, sun]
+    gap: { word: lukin, options: [lukin, moku, jo] }
+    wrong: [mi lukin suno]
+    patterns: [e]
+
+  - id: jan-li-lukin-e-sina
+    sentence: jan li lukin e sina
+    natural: Somebody is looking at you.
+    literal: [somebody, look at, you]
+    gap: { word: lukin, options: [lukin, wile, moku] }
+    wrong: [jan li lukin sina]
+    patterns: [e]
+
+  - id: ma-li-suli
+    sentence: ma li suli
+    natural: The land is big.
+    literal: [land, big]
+    gap: { word: ma, options: [ma, telo, ilo] }
+    wrong: [ma suli]
+    patterns: [li]
+
+  - id: mi-lukin-e-ma-e-suno
+    sentence: mi lukin e ma e suno
+    natural: I see the land and the sun.
+    literal: [I, see, land, sun]
+    gap: { word: ma, options: [ma, kili, ilo] }
+    wrong: [mi lukin e ma suno]
+    patterns: [e-each]
+
+  - id: ilo-li-pakala
+    sentence: ilo li pakala
+    natural: The tool is broken.
+    literal: [tool, broken]
+    gap: { word: pakala, options: [pakala, pona, suli] }
+    wrong: [ilo pakala]
+    patterns: [li]
+
+  - id: jan-li-pakala-e-ilo
+    sentence: jan li pakala e ilo
+    natural: Somebody broke the machine.
+    literal: [somebody, break, machine]
+    gap: { word: pakala, options: [pakala, pona, jo] }
+    wrong: [jan li pakala ilo]
+    patterns: [e, word-roles]
+
+  - id: mi-wile-e-kili
+    sentence: mi wile e kili
+    natural: I want fruit.
+    literal: [I, want, fruit]
+    gap: { word: wile, options: [wile, jo, lukin] }
+    wrong: [mi wile kili]
+    patterns: [e]
+
+  - id: mi-wile-e-ijo
+    sentence: mi wile e ijo
+    natural: I want something.
+    literal: [I, want, something]
+    gap: { word: wile, options: [wile, moku, jo] }
+    wrong: [mi li wile e ijo]
+    patterns: [e]
+
+  - id: mi-moku-e-kili-e-telo
+    sentence: mi moku e kili e telo
+    natural: I'm having fruit and water.
+    literal: [I, eat, fruit, water]
+    gap: { word: e, at: 4, options: [e, li] }
+    wrong: [mi moku e kili telo]
+    patterns: [e-each]
+
+  - id: mi-pona-e-ijo
+    sentence: mi pona e ijo
+    natural: I'm making something better.
+    literal: [I, make good, something]
+    gap: { word: e, options: [e, li] }
+    wrong: [mi pona ijo]
+    patterns: [make-it]
+
+  - id: mi-telo-e-mi
+    sentence: mi telo e mi
+    natural: I'm washing myself.
+    literal: [I, wash, me]
+    gap: { word: e, options: [e, li] }
+    wrong: [mi telo mi]
+    patterns: [e, word-roles]

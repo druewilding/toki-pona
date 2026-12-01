@@ -1,0 +1,139 @@
+title: Newer words
+about: Words the community added after the first book, and the books themselves.
+
+words: [monsuta, epiku, jasima, meso, lanpan, kokosila, pu, ku]
+
+patterns:
+  newer-words:
+    name: Words from the community
+    about: "Words like epiku, monsuta and kokosila came into use after the first book, pu, and are in the dictionary, ku. They work just like every other word: as a thing, an action or a description."
+    after: [word-roles]
+
+sentences:
+  - id: mi-monsuta-e-pipi
+    sentence: mi monsuta e pipi
+    natural: I'm scared of bugs.
+    literal: [I, fear, bug]
+    gap: { word: monsuta, options: [monsuta, olin, lukin] }
+    wrong: [mi monsuta pipi]
+    patterns: [e, newer-words]
+
+  - id: tenpo-pimeja-li-monsuta
+    sentence: tenpo pimeja li monsuta
+    natural: The night is scary.
+    literal: [time dark, scary]
+    gap: { word: monsuta, options: [monsuta, epiku, suwi] }
+    wrong: [tenpo pimeja monsuta]
+    patterns: [li, newer-words]
+
+  - id: ni-li-epiku
+    sentence: ni li epiku!
+    natural: This is awesome!
+    literal: [this, awesome]
+    gap: { word: epiku, options: [epiku, monsuta, meso] }
+    wrong: [ni epiku!]
+    patterns: [li, newer-words]
+
+  - id: musi-ni-li-epiku
+    sentence: musi ni li epiku
+    natural: This game is epic.
+    literal: [game this, epic]
+    gap: { word: epiku, options: [epiku, meso, jaki] }
+    wrong: [ni musi li epiku]
+    patterns: [ni]
+
+  - id: mi-lukin-e-mi-lon-jasima
+    sentence: mi lukin e mi lon jasima
+    natural: I'm looking at myself in the mirror.
+    literal: [I, look at, me, in, mirror]
+    gap: { word: jasima, options: [jasima, lupa, sinpin] }
+    wrong: [mi lukin e mi lon e jasima]
+    patterns: [prepositions]
+
+  - id: telo-li-jasima-e-mun
+    sentence: telo li jasima e mun
+    natural: The water reflects the moon.
+    literal: [water, reflect, moon]
+    gap: { word: jasima, options: [jasima, lukin, pana] }
+    wrong: [telo li jasima mun]
+    patterns: [e]
+
+  - id: moku-ni-li-meso
+    sentence: moku ni li meso
+    natural: This food is so-so.
+    literal: [food this, so-so]
+    gap: { word: meso, options: [meso, epiku, suwi] }
+    wrong: [moku ni meso]
+    patterns: [li]
+
+  - id: mi-pilin-meso
+    sentence: mi pilin meso
+    natural: I feel so-so.
+    literal: [I, feel, so-so]
+    gap: { word: meso, options: [meso, monsuta, epiku] }
+    wrong: [mi li pilin meso]
+    patterns: [mi-sina]
+
+  - id: soweli-li-lanpan-e-moku-mi
+    sentence: soweli li lanpan e moku mi
+    natural: The animal took my food.
+    literal: [animal, take, food my]
+    gap: { word: lanpan, options: [lanpan, lukin, pana] }
+    wrong: [soweli li lanpan moku mi]
+    patterns: [e]
+
+  - id: jan-ike-li-lanpan-e-mani
+    sentence: jan ike li lanpan e mani
+    natural: The thief took the money.
+    literal: [person bad, take, money]
+    gap: { word: lanpan, options: [lanpan, pana, olin] }
+    wrong: [jan ike li lanpan mani]
+    patterns: [e]
+
+  - id: o-kokosila-ala
+    sentence: o kokosila ala!
+    natural: Don't speak other languages here!
+    literal: [speak another language, not]
+    gap: { word: kokosila, options: [kokosila, toki, musi] }
+    wrong: [o ala kokosila!]
+    patterns: [o-command, ala]
+
+  - id: jan-li-kokosila-lon-kulupu-ni
+    sentence: jan li kokosila lon kulupu ni
+    natural: People are speaking other languages in this group.
+    literal: [person, speak another language, in, group this]
+    gap: { word: kokosila, options: [kokosila, lape, musi] }
+    wrong: [jan li kokosila e lon kulupu ni]
+    patterns: [prepositions, newer-words]
+
+  - id: lipu-pu-li-pona
+    sentence: lipu pu li pona
+    natural: The book pu is good.
+    literal: [book pu, good]
+    gap: { word: pu, options: [pu, ku, nimi] }
+    wrong: [pu lipu li pona]
+    patterns: [describe-after]
+
+  - id: mi-pu
+    sentence: mi pu
+    natural: I'm studying pu.
+    literal: [I, use pu]
+    gap: { word: pu, options: [pu, ku, lipu] }
+    wrong: [mi li pu]
+    patterns: [mi-sina, word-roles]
+
+  - id: lipu-ku-li-jo-e-nimi-mute
+    sentence: lipu ku li jo e nimi mute
+    natural: The book ku has lots of words.
+    literal: [book ku, have, word many]
+    gap: { word: ku, options: [ku, pu, sin] }
+    wrong: [lipu ku li jo nimi mute]
+    patterns: [e]
+
+  - id: mi-ku
+    sentence: mi ku
+    natural: I'm using the dictionary ku.
+    literal: [I, use ku]
+    gap: { word: ku, options: [ku, pu, lipu] }
+    wrong: [mi li ku]
+    patterns: [mi-sina, word-roles]

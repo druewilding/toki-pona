@@ -1,0 +1,187 @@
+title: Where to, with what
+about: At, to, from, using and like, with lon, tawa, tan, kepeken and sama.
+
+words: [lon, tawa, tan, kepeken, sama, kiwen, poki, kon, pana]
+
+patterns:
+  prepositions:
+    name: "lon, tawa, tan, kepeken, sama"
+    about: "These come after the verb, with no e: mi moku lon tomo (I eat at house), I eat at home; mi moku kepeken ilo (I eat using tool). lon is at or in, tawa to or for, tan from or because of, kepeken using, and sama like."
+    after: [e]
+  prep-verb:
+    name: As the verb itself
+    about: "lon, tawa and the rest can be the verb: mi lon tomo (I at house), I'm at home; ona li tawa ma, she's going to the country. As a verb, tawa is to go."
+    after: [prepositions]
+  tawa-feel:
+    name: "pona tawa mi: I like it"
+    about: "Good to me is how you like something: kili li pona tawa mi (fruit good to me), I like fruit. ike tawa mi says what you don't like."
+    after: [prepositions]
+
+sentences:
+  - id: mi-lon-tomo
+    sentence: mi lon tomo
+    natural: I'm at home.
+    literal: [I, at, house]
+    gap: { word: lon, options: [lon, tawa, tan] }
+    wrong: [mi lon e tomo]
+    patterns: [prep-verb]
+
+  - id: kili-li-lon-poki
+    sentence: kili li lon poki
+    natural: The fruit is in the basket.
+    literal: [fruit, in, basket]
+    gap: { word: lon, options: [lon, tan, sama] }
+    wrong: [kili li lon e poki]
+    patterns: [prep-verb]
+
+  - id: mi-moku-lon-tomo
+    sentence: mi moku lon tomo
+    natural: I eat at home.
+    literal: [I, eat, at, house]
+    gap: { word: lon, options: [lon, tawa, tan] }
+    wrong: [mi moku e lon tomo]
+    patterns: [prepositions]
+
+  - id: mi-tawa-tomo-mi
+    sentence: mi tawa tomo mi
+    natural: I'm going home.
+    literal: [I, go, house my]
+    gap: { word: tawa, options: [tawa, lon, tan] }
+    wrong: [mi tawa e tomo mi]
+    patterns: [prep-verb]
+
+  - id: ona-li-kama-tawa-tomo-mi
+    sentence: ona li kama tawa tomo mi
+    natural: He came to my house.
+    literal: [he, come, to, house my]
+    gap: { word: tawa, options: [tawa, lon, sama] }
+    wrong: [ona li kama e tomo mi]
+    patterns: [prepositions]
+
+  - id: kili-li-pona-tawa-mi
+    sentence: kili li pona tawa mi
+    natural: I like fruit.
+    literal: [fruit, good, to, me]
+    gap: { word: tawa, options: [tawa, lon, tan] }
+    wrong: [mi pona tawa kili]
+    patterns: [tawa-feel]
+
+  - id: utala-li-ike-tawa-mi
+    sentence: utala li ike tawa mi
+    natural: I don't like fighting.
+    literal: [fighting, bad, to, me]
+    gap: { word: ike, options: [ike, pona, suli] }
+    wrong: [mi ike tawa utala]
+    patterns: [tawa-feel]
+
+  - id: mi-pana-e-moku-tawa-sina
+    sentence: mi pana e moku tawa sina
+    natural: I'm giving you food.
+    literal: [I, give, food, to, you]
+    gap: { word: pana, options: [pana, jo, lukin] }
+    wrong: [mi pana e sina tawa moku]
+    patterns: [prepositions]
+
+  - id: mi-mute-li-pana-e-moku-tawa-ona-mute
+    sentence: mi mute li pana e moku tawa ona mute
+    natural: We gave them food.
+    literal: [we, give, food, to, them]
+    gap: { word: pana, options: [pana, wile, moku] }
+    wrong: [mi mute li pana tawa ona mute e moku]
+    patterns: [prepositions]
+
+  - id: mi-kama-tan-ma-suli
+    sentence: mi kama tan ma suli
+    natural: I come from a big country.
+    literal: [I, come, from, country big]
+    gap: { word: tan, options: [tan, tawa, lon] }
+    wrong: [mi kama e tan ma suli]
+    patterns: [prepositions]
+
+  - id: mi-lape-tan-ni
+    sentence: mi lape tan ni
+    natural: That's why I'm sleeping.
+    literal: [I, sleep, because of, this]
+    gap: { word: tan, options: [tan, tawa, lon] }
+    wrong: [mi lape e tan ni]
+    patterns: [prepositions]
+
+  - id: mi-moku-kepeken-ilo-moku
+    sentence: mi moku kepeken ilo moku
+    natural: I eat with a fork.
+    literal: [I, eat, using, tool eat]
+    gap: { word: kepeken, options: [kepeken, lon, tawa] }
+    wrong: [mi moku kepeken e ilo moku]
+    patterns: [prepositions]
+
+  - id: mi-kepeken-ilo
+    sentence: mi kepeken ilo
+    natural: I'm using a tool.
+    literal: [I, use, tool]
+    gap: { word: kepeken, options: [kepeken, lon, tan] }
+    wrong: [mi kepeken e ilo]
+    patterns: [prep-verb]
+
+  - id: jan-ni-li-sama-mi
+    sentence: jan ni li sama mi
+    natural: That person is like me.
+    literal: [person this, like, me]
+    gap: { word: sama, options: [sama, tawa, lon] }
+    wrong: [jan ni li sama e mi]
+    patterns: [prep-verb]
+
+  - id: ona-li-toki-sama-mama-ona
+    sentence: ona li toki sama mama ona
+    natural: She talks like her mother.
+    literal: [she, talk, like, parent her]
+    gap: { word: sama, options: [sama, tan, lon] }
+    wrong: [ona li toki e sama mama ona]
+    patterns: [prepositions]
+
+  - id: kiwen-li-suli
+    sentence: kiwen li suli
+    natural: The rock is big.
+    literal: [rock, big]
+    gap: { word: kiwen, options: [kiwen, poki, kon] }
+    wrong: [kiwen suli]
+    patterns: [li]
+
+  - id: ona-li-tawa-kiwen
+    sentence: ona li tawa kiwen
+    natural: She's going to the rock.
+    literal: [she, go, rock]
+    gap: { word: kiwen, options: [kiwen, tomo, ma] }
+    wrong: [ona li tawa e kiwen]
+    patterns: [prep-verb]
+
+  - id: mi-kepeken-poki-ni
+    sentence: mi kepeken poki ni
+    natural: I'm using this cup.
+    literal: [I, use, cup this]
+    gap: { word: poki, options: [poki, ilo, kiwen] }
+    wrong: [mi kepeken ni poki]
+    patterns: [prep-verb, ni]
+
+  - id: ilo-li-lon-poki
+    sentence: ilo li lon poki
+    natural: The tools are in the box.
+    literal: [tool, in, box]
+    gap: { word: poki, options: [poki, tomo, ma] }
+    wrong: [poki li lon ilo]
+    patterns: [prep-verb]
+
+  - id: kon-li-seli
+    sentence: kon li seli
+    natural: The air is warm.
+    literal: [air, warm]
+    gap: { word: kon, options: [kon, telo, kiwen] }
+    wrong: [kon seli]
+    patterns: [li]
+
+  - id: mi-wile-e-kon
+    sentence: mi wile e kon
+    natural: I need air.
+    literal: [I, need, air]
+    gap: { word: kon, options: [kon, telo, moku] }
+    wrong: [mi wile kon]
+    patterns: [e]

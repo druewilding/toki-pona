@@ -1,0 +1,177 @@
+title: Not, and asking
+about: Saying no with ala, and asking questions.
+
+words: [ala, seme, sona, lape, pali, musi, wawa]
+
+patterns:
+  ala:
+    name: "ala: not"
+    about: "ala goes right after the word it denies: mi lape ala (I sleep not), I'm not sleeping; jan ala, nobody. On its own, ala means no."
+  ala-question:
+    name: "Asking yes or no: X ala X"
+    about: "Say the verb, ala, and the verb again: ona li pali ala pali? (she works not works), is she working? Answer with the verb for yes (pali), or the verb and ala for no (pali ala)."
+    after: [ala]
+  seme:
+    name: "seme: asking for what's missing"
+    about: "Put seme where the answer would go, and keep the order: sina lukin e seme? (you see what), what do you see? jan seme li toki? who's talking?"
+
+sentences:
+  - id: mi-lape-ala
+    sentence: mi lape ala
+    natural: I'm not sleeping.
+    literal: [I, sleep, not]
+    gap: { word: ala, options: [ala, mute, lili] }
+    wrong: [mi ala lape]
+    patterns: [ala]
+
+  - id: jan-ala-li-toki
+    sentence: jan ala li toki
+    natural: Nobody is talking.
+    literal: [person no, talk]
+    gap: { word: ala, options: [ala, mute, ni] }
+    wrong: [ala jan li toki]
+    patterns: [ala]
+
+  - id: mi-wile-ala-e-ni
+    sentence: mi wile ala e ni
+    natural: I don't want this.
+    literal: [I, want, not, this]
+    gap: { word: ala, options: [ala, mute, lili] }
+    wrong: [mi ala wile e ni]
+    patterns: [ala]
+
+  - id: sina-wile-ala-wile-e-moku
+    sentence: sina wile ala wile e moku?
+    natural: Do you want food?
+    literal: [you, want, not, want, food]
+    gap: { word: ala, options: [ala, mute, lili] }
+    wrong: [sina wile wile ala e moku?]
+    patterns: [ala-question]
+
+  - id: ni-li-kili-ala-kili
+    sentence: ni li kili ala kili?
+    natural: Is this a fruit?
+    literal: [this, fruit, not, fruit]
+    gap: { word: kili, at: 4, options: [kili, ilo, ijo] }
+    wrong: [ni li kili kili ala?]
+    patterns: [ala-question]
+
+  - id: sina-lukin-e-seme
+    sentence: sina lukin e seme?
+    natural: What do you see?
+    literal: [you, see, what]
+    gap: { word: seme, options: [seme, ni, ijo] }
+    wrong: [seme sina lukin?]
+    patterns: [seme]
+
+  - id: jan-seme-li-toki
+    sentence: jan seme li toki?
+    natural: Who's talking?
+    literal: [person what, talk]
+    gap: { word: seme, options: [seme, ni, ala] }
+    wrong: [seme jan li toki?]
+    patterns: [seme]
+
+  - id: ni-li-seme
+    sentence: ni li seme?
+    natural: What is this?
+    literal: [this, what]
+    gap: { word: seme, options: [seme, ni, ala] }
+    wrong: [ni seme?]
+    patterns: [seme]
+
+  - id: mi-sona-e-ni
+    sentence: mi sona e ni
+    natural: I know this.
+    literal: [I, know, this]
+    gap: { word: sona, options: [sona, lukin, jo] }
+    wrong: [mi sona ni]
+    patterns: [e]
+
+  - id: sina-sona-ala-sona-e-toki-mi
+    sentence: sina sona ala sona e toki mi?
+    natural: Do you understand what I'm saying?
+    literal: [you, know, not, know, talk my]
+    gap: { word: sona, at: 3, options: [sona, lukin, wile] }
+    wrong: [sina sona sona ala e toki mi?]
+    patterns: [ala-question]
+
+  - id: mi-lape
+    sentence: mi lape
+    natural: I'm sleeping.
+    literal: [I, sleep]
+    gap: { word: lape, options: [lape, moku, toki] }
+    wrong: [mi li lape]
+    patterns: [mi-sina]
+
+  - id: jan-lili-li-lape-ala
+    sentence: jan lili li lape ala
+    natural: The child isn't sleeping.
+    literal: [person small, sleep, not]
+    gap: { word: lape, options: [lape, moku, toki] }
+    wrong: [jan lili li ala lape]
+    patterns: [ala]
+
+  - id: mi-pali
+    sentence: mi pali
+    natural: I'm working.
+    literal: [I, work]
+    gap: { word: pali, options: [pali, lape, musi] }
+    wrong: [mi li pali]
+    patterns: [mi-sina]
+
+  - id: ona-li-pali-e-tomo
+    sentence: ona li pali e tomo
+    natural: She's building a house.
+    literal: [she, build, house]
+    gap: { word: pali, options: [pali, lukin, jo] }
+    wrong: [ona li pali tomo]
+    patterns: [e]
+
+  - id: ona-li-pali-ala-pali
+    sentence: ona li pali ala pali?
+    natural: Is she working?
+    literal: [she, work, not, work]
+    gap: { word: pali, at: 4, options: [pali, lape, musi] }
+    wrong: [ona pali ala pali?]
+    patterns: [ala-question]
+
+  - id: musi-li-pona
+    sentence: musi li pona
+    natural: Having fun is good.
+    literal: [fun, good]
+    gap: { word: musi, options: [musi, pali, lape] }
+    wrong: [musi pona]
+    patterns: [li]
+
+  - id: mi-musi-ala
+    sentence: mi musi ala
+    natural: I'm not having fun.
+    literal: [I, have fun, not]
+    gap: { word: musi, options: [musi, pali, lape] }
+    wrong: [mi ala musi]
+    patterns: [ala]
+
+  - id: jan-ni-li-wawa
+    sentence: jan ni li wawa
+    natural: This person is strong.
+    literal: [person this, strong]
+    gap: { word: wawa, options: [wawa, lili, nasa] }
+    wrong: [jan ni wawa]
+    patterns: [li]
+
+  - id: mi-wawa-ala
+    sentence: mi wawa ala
+    natural: I'm not strong.
+    literal: [I, strong, not]
+    gap: { word: wawa, options: [wawa, suli, pona] }
+    wrong: [mi ala wawa]
+    patterns: [ala]
+
+  - id: suno-li-suli-ala-suli
+    sentence: suno li suli ala suli?
+    natural: Is the sun big?
+    literal: [sun, big, not, big]
+    gap: { word: suli, at: 4, options: [suli, lili, pona] }
+    wrong: [suno li ala suli suli?]
+    patterns: [ala-question]

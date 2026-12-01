@@ -1,0 +1,151 @@
+title: Talking to people
+about: Calling someone, saying what should happen, and, or, and feelings.
+
+words: [o, a, n, anu, en, pilin, olin]
+
+patterns:
+  o-command:
+    name: "o: saying what should happen"
+    about: "o before the verb tells someone what to do: o moku! (o eat), eat! With a subject, o takes the place of li: sina o lape, you should sleep."
+  o-call:
+    name: "o: calling someone"
+    about: "o after a name calls someone: jan Sonja o, toki! (person Sonja o, hello), hi Sonja!"
+    after: [o-command]
+  en:
+    name: "en: and, between subjects"
+    about: "en joins subjects: mi en sina li moku, you and I are eating. Objects each take e instead, and descriptions each take li."
+  anu:
+    name: "anu: or"
+    about: "anu offers a choice: sina wile e kili anu telo? do you want fruit or water? At the end, anu seme? (or what?) asks if something is so."
+  interjections:
+    name: "a and n"
+    about: "a adds feeling, on its own or after a word: pona a! great! n is a hm while you think: n, mi sona ala, hm, I don't know."
+
+sentences:
+  - id: o-moku
+    sentence: o moku!
+    natural: Eat!
+    literal: [eat]
+    gap: { word: o, options: [o, li, e] }
+    wrong: [moku o!]
+    patterns: [o-command]
+
+  - id: sina-o-lape
+    sentence: sina o lape
+    natural: You should sleep.
+    literal: [you, should, sleep]
+    gap: { word: o, options: [o, li, e] }
+    wrong: [sina li o lape]
+    patterns: [o-command]
+
+  - id: o-pana-e-telo-tawa-mi
+    sentence: o pana e telo tawa mi
+    natural: Give me some water.
+    literal: [give, water, to, me]
+    gap: { word: o, options: [o, li, e] }
+    wrong: [o pana tawa mi e telo]
+    patterns: [o-command]
+
+  - id: jan-sonja-o-toki
+    sentence: jan Sonja o, toki!
+    natural: Hi, Sonja!
+    literal: [person Sonja, hey, hello]
+    gap: { word: o, options: [o, li, la] }
+    wrong: ["o jan Sonja, toki!"]
+    patterns: [o-call, names]
+
+  - id: pona-a
+    sentence: pona a!
+    natural: Great!
+    literal: [good, ah]
+    gap: { word: a, options: [a, o, e] }
+    wrong: [pona o!]
+    patterns: [interjections]
+
+  - id: a-mi-pilin-ike
+    sentence: a, mi pilin ike
+    natural: Oh, I feel bad.
+    literal: [oh, I, feel, bad]
+    gap: { word: a, options: [a, o, n] }
+    wrong: [a mi li pilin ike]
+    patterns: [interjections]
+
+  - id: n-mi-sona-ala
+    sentence: n, mi sona ala
+    natural: Hm, I don't know.
+    literal: [hm, I, know, not]
+    gap: { word: n, options: [n, a, o] }
+    wrong: [n mi ala sona]
+    patterns: [interjections, ala]
+
+  - id: n-sina-wile-e-seme
+    sentence: n, sina wile e seme?
+    natural: Hm, what do you want?
+    literal: [hm, you, want, what]
+    gap: { word: n, options: [n, a, o] }
+    wrong: ["n, seme sina wile?"]
+    patterns: [interjections, seme]
+
+  - id: sina-wile-e-kili-anu-telo
+    sentence: sina wile e kili anu telo?
+    natural: Do you want fruit or water?
+    literal: [you, want, fruit, or, water]
+    gap: { word: anu, options: [anu, en, e] }
+    wrong: [sina wile e kili en telo?]
+    patterns: [anu]
+
+  - id: ni-li-pona-anu-seme
+    sentence: ni li pona anu seme?
+    natural: This is good, isn't it?
+    literal: [this, good, or, what]
+    gap: { word: anu, options: [anu, en, la] }
+    wrong: [ni li pona seme?]
+    patterns: [anu]
+
+  - id: mi-en-sina-li-moku
+    sentence: mi en sina li moku
+    natural: You and I are eating.
+    literal: [I, and, you, eat]
+    gap: { word: en, options: [en, e, anu] }
+    wrong: [mi e sina li moku]
+    patterns: [en]
+
+  - id: mama-mi-en-jan-lili-li-lape
+    sentence: mama mi en jan lili li lape
+    natural: My parent and the child are sleeping.
+    literal: [parent my, and, person small, sleep]
+    gap: { word: en, options: [en, e, li] }
+    wrong: [mama mi e jan lili li lape]
+    patterns: [en]
+
+  - id: mi-pilin-pona
+    sentence: mi pilin pona
+    natural: I feel good.
+    literal: [I, feel, good]
+    gap: { word: pilin, options: [pilin, lukin, toki] }
+    wrong: [mi li pilin pona]
+    patterns: [mi-sina, how]
+
+  - id: sina-pilin-pona-ala-pona
+    sentence: sina pilin pona ala pona?
+    natural: Are you feeling OK?
+    literal: [you, feel, good, not, good]
+    gap: { word: pilin, options: [pilin, lukin, toki] }
+    wrong: [sina pilin pona pona ala?]
+    patterns: [ala-question]
+
+  - id: mi-olin-e-sina
+    sentence: mi olin e sina
+    natural: I love you.
+    literal: [I, love, you]
+    gap: { word: olin, options: [olin, pilin, lukin] }
+    wrong: [mi olin sina]
+    patterns: [e]
+
+  - id: mama-li-olin-e-jan-lili-ona
+    sentence: mama li olin e jan lili ona
+    natural: The parent loves their child.
+    literal: [parent, love, person small their]
+    gap: { word: olin, options: [olin, lukin, jo] }
+    wrong: [mama li olin jan lili ona]
+    patterns: [e]

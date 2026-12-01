@@ -1,0 +1,149 @@
+title: The body
+about: Eyes, ears, mouths, noses and skin, sounds, medicine, life and death.
+
+words: [oko, kute, kalama, uta, nena, selo, misikeke, moli, unpa]
+
+sentences:
+  - id: oko-mi-li-pakala
+    sentence: oko mi li pakala
+    natural: My eye is hurt.
+    literal: [eye my, hurt]
+    gap: { word: oko, options: [oko, uta, nena] }
+    wrong: [mi oko li pakala]
+    patterns: [describe-after]
+
+  - id: mi-oko-e-sina
+    sentence: mi oko e sina
+    natural: I see you.
+    literal: [I, see, you]
+    gap: { word: oko, options: [oko, kute, olin] }
+    wrong: [mi oko sina]
+    patterns: [e]
+
+  - id: mi-kute-e-kalama
+    sentence: mi kute e kalama
+    natural: I hear a sound.
+    literal: [I, hear, sound]
+    gap: { word: kute, options: [kute, lukin, oko] }
+    wrong: [mi kute kalama]
+    patterns: [e]
+
+  - id: kute-mi-li-pona
+    sentence: kute mi li pona
+    natural: My hearing is good.
+    literal: [ear my, good]
+    gap: { word: kute, options: [kute, uta, oko] }
+    wrong: [mi kute li pona]
+    patterns: [describe-after]
+
+  - id: kalama-li-suli
+    sentence: kalama li suli
+    natural: The noise is loud.
+    literal: [sound, big]
+    gap: { word: kalama, options: [kalama, kon, toki] }
+    wrong: [kalama suli]
+    patterns: [li]
+
+  - id: waso-li-kalama
+    sentence: waso li kalama
+    natural: The bird is singing.
+    literal: [bird, make sound]
+    gap: { word: kalama, options: [kalama, lape, moku] }
+    wrong: [waso kalama]
+    patterns: [li, word-roles]
+
+  - id: uta-mi-li-jo-e-moku
+    sentence: uta mi li jo e moku
+    natural: I have food in my mouth.
+    literal: [mouth my, have, food]
+    gap: { word: uta, options: [uta, oko, luka] }
+    wrong: [mi uta li jo e moku]
+    patterns: [describe-after]
+
+  - id: o-open-e-uta-sina
+    sentence: o open e uta sina
+    natural: Open your mouth.
+    literal: [open, mouth your]
+    gap: { word: uta, options: [uta, oko, lupa] }
+    wrong: [o open uta sina]
+    patterns: [o-command, e]
+
+  - id: nena-sina-li-suli
+    sentence: nena sina li suli
+    natural: Your nose is big.
+    literal: [nose your, big]
+    gap: { word: nena, options: [nena, uta, oko] }
+    wrong: [sina nena li suli]
+    patterns: [describe-after]
+
+  - id: mi-tawa-sewi-nena
+    sentence: mi tawa sewi nena
+    natural: I'm going up the hill.
+    literal: [I, go, top, of hill]
+    gap: { word: nena, options: [nena, kiwen, tomo] }
+    wrong: [mi tawa e sewi nena]
+    patterns: [prep-verb]
+
+  - id: selo-mi-li-seli
+    sentence: selo mi li seli
+    natural: My skin is hot.
+    literal: [skin my, hot]
+    gap: { word: selo, options: [selo, sijelo, nena] }
+    wrong: [mi selo li seli]
+    patterns: [describe-after]
+
+  - id: kili-li-jo-e-selo
+    sentence: kili li jo e selo
+    natural: The fruit has a peel.
+    literal: [fruit, have, peel]
+    gap: { word: selo, options: [selo, kiwen, linja] }
+    wrong: [kili li jo selo]
+    patterns: [e]
+
+  - id: mi-wile-e-misikeke
+    sentence: mi wile e misikeke
+    natural: I need medicine.
+    literal: [I, need, medicine]
+    gap: { word: misikeke, options: [misikeke, moku, telo] }
+    wrong: [mi wile misikeke]
+    patterns: [e]
+
+  - id: misikeke-li-pona-e-mi
+    sentence: misikeke li pona e mi
+    natural: The medicine made me better.
+    literal: [medicine, make good, me]
+    gap: { word: misikeke, options: [misikeke, kili, telo] }
+    wrong: [misikeke li pona mi]
+    patterns: [make-it]
+
+  - id: kasi-li-moli
+    sentence: kasi li moli
+    natural: The plant is dead.
+    literal: [plant, dead]
+    gap: { word: moli, options: [moli, lape, lete] }
+    wrong: [kasi moli]
+    patterns: [li]
+
+  - id: soweli-mi-li-moli
+    sentence: soweli mi li moli
+    natural: My pet died.
+    literal: [animal my, die]
+    gap: { word: moli, options: [moli, lape, weka] }
+    wrong: [mi soweli li moli]
+    patterns: [describe-after]
+
+  - id: ona-tu-li-unpa
+    sentence: ona tu li unpa
+    natural: The two of them are having sex.
+    literal: [they two, have sex]
+    gap: { word: unpa, options: [unpa, lape, olin] }
+    wrong: [ona tu unpa]
+    patterns: [li, numbers]
+
+  - id: unpa-li-pona-tawa-ona
+    sentence: unpa li pona tawa ona
+    natural: She likes sex.
+    literal: [sex, good, to, her]
+    gap: { word: unpa, options: [unpa, musi, pali] }
+    wrong: [ona li pona tawa unpa]
+    patterns: [tawa-feel]

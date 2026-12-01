@@ -1,0 +1,155 @@
+title: Food, home and shops
+about: Bread and sweet things, tables and beds, buying, money and getting rid of things.
+
+words: [pan, suwi, supa, ko, namako, esun, mani, weka]
+
+patterns:
+  compounds:
+    name: Two words for one idea
+    about: "Many ideas are a word and a description: tomo telo (room water), a bathroom; supa lape (surface sleep), a bed; jan pona (person good), a friend; pona lukin (good to look at), pretty."
+    after: [describe-after]
+
+sentences:
+  - id: mi-moku-e-pan
+    sentence: mi moku e pan
+    natural: I'm eating bread.
+    literal: [I, eat, bread]
+    gap: { word: pan, options: [pan, kili, kala] }
+    wrong: [mi moku pan]
+    patterns: [e]
+
+  - id: pan-ni-li-seli
+    sentence: pan ni li seli
+    natural: This bread is warm.
+    literal: [bread this, warm]
+    gap: { word: pan, options: [pan, ko, telo] }
+    wrong: [ni pan li seli]
+    patterns: [ni]
+
+  - id: kili-ni-li-suwi
+    sentence: kili ni li suwi
+    natural: This fruit is sweet.
+    literal: [fruit this, sweet]
+    gap: { word: suwi, options: [suwi, jaki, lete] }
+    wrong: [kili ni suwi]
+    patterns: [li]
+
+  - id: soweli-lili-li-suwi
+    sentence: soweli lili li suwi
+    natural: The kitten is cute.
+    literal: [animal small, cute]
+    gap: { word: suwi, options: [suwi, wawa, jaki] }
+    wrong: [lili soweli li suwi]
+    patterns: [describe-after]
+
+  - id: moku-li-lon-supa
+    sentence: moku li lon supa
+    natural: The food is on the table.
+    literal: [food, on, table]
+    gap: { word: supa, options: [supa, poki, lupa] }
+    wrong: [moku li lon e supa]
+    patterns: [prep-verb]
+
+  - id: supa-lape-mi-li-suli
+    sentence: supa lape mi li suli
+    natural: My bed is big.
+    literal: [surface sleep my, big]
+    gap: { word: supa, options: [supa, tomo, poki] }
+    wrong: [mi supa lape li suli]
+    patterns: [compounds]
+
+  - id: ko-ni-li-jaki
+    sentence: ko ni li jaki
+    natural: This goo is gross.
+    literal: [goo this, gross]
+    gap: { word: ko, options: [ko, telo, pan] }
+    wrong: [ni ko li jaki]
+    patterns: [ni]
+
+  - id: jan-lili-li-musi-lon-ko
+    sentence: jan lili li musi lon ko
+    natural: The child is playing in the sand.
+    literal: [person small, play, in, sand]
+    gap: { word: ko, options: [ko, telo, kasi] }
+    wrong: [jan lili li musi e lon ko]
+    patterns: [prepositions]
+
+  - id: moku-ni-li-jo-e-namako-mute
+    sentence: moku ni li jo e namako mute
+    natural: This food has lots of spice.
+    literal: [food this, have, spice many]
+    gap: { word: namako, options: [namako, ko, pan] }
+    wrong: [moku ni li jo namako mute]
+    patterns: [e]
+
+  - id: mi-wile-e-namako
+    sentence: mi wile e namako
+    natural: I'd like some spice.
+    literal: [I, want, spice]
+    gap: { word: namako, options: [namako, pan, ko] }
+    wrong: [mi wile namako]
+    patterns: [e]
+
+  - id: mi-tawa-esun
+    sentence: mi tawa esun
+    natural: I'm going to the shop.
+    literal: [I, go, shop]
+    gap: { word: esun, options: [esun, tomo, nasin] }
+    wrong: [mi tawa e esun]
+    patterns: [prep-verb]
+
+  - id: ona-li-esun-e-kili
+    sentence: ona li esun e kili
+    natural: She sells fruit.
+    literal: [she, sell, fruit]
+    gap: { word: esun, options: [esun, moku, pana] }
+    wrong: [ona li esun kili]
+    patterns: [e, word-roles]
+
+  - id: mi-jo-ala-e-mani
+    sentence: mi jo ala e mani
+    natural: I don't have any money.
+    literal: [I, have, not, money]
+    gap: { word: mani, options: [mani, moku, ilo] }
+    wrong: [mi ala jo e mani]
+    patterns: [ala]
+
+  - id: mani-mute-li-pona-ala
+    sentence: mani mute li pona ala
+    natural: Lots of money isn't good.
+    literal: [money many, good, not]
+    gap: { word: mani, options: [mani, moku, pali] }
+    wrong: [mute mani li pona ala]
+    patterns: [mute-many, ala]
+
+  - id: mi-weka-e-jaki
+    sentence: mi weka e jaki
+    natural: I'm getting rid of the rubbish.
+    literal: [I, remove, rubbish]
+    gap: { word: weka, options: [weka, pana, jo] }
+    wrong: [mi weka jaki]
+    patterns: [e]
+
+  - id: jan-lawa-li-weka
+    sentence: jan lawa li weka
+    natural: The boss is away.
+    literal: [person head, away]
+    gap: { word: weka, options: [weka, lon, kama] }
+    wrong: [jan lawa weka]
+    patterns: [li]
+
+  - id: tomo-telo-li-lon-seme
+    sentence: tomo telo li lon seme?
+    natural: Where's the bathroom?
+    literal: [room water, at, what]
+    gap: { word: tomo, options: [tomo, ma, supa] }
+    wrong: [tomo telo li seme?]
+    patterns: [compounds, seme]
+
+  - id: jan-pona-mi-li-pona-lukin
+    sentence: jan pona mi li pona lukin
+    natural: My friend is pretty.
+    literal: [person good my, good, to look at]
+    gap: { word: pona, at: 4, options: [pona, ike, sin] }
+    wrong: [jan pona mi li lukin pona]
+    patterns: [compounds]
