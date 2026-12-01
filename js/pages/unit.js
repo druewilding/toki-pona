@@ -8,11 +8,7 @@ else {
   const next = course.units.find((u) => u.number === unit.number + 1);
 
   const practise = (deck, label) =>
-    el(
-      "a",
-      { class: "klods-button klods-button--primary practise", href: `cards?unit=${unit.number}&deck=${deck}` },
-      label
-    );
+    el("a", { class: "klods-button klods-button--primary", href: `cards?unit=${unit.number}&deck=${deck}` }, label);
 
   render(
     [["Units", "./"], [`Unit ${unit.number}`]],
@@ -44,8 +40,12 @@ else {
       el(
         "section",
         { class: "klods-stack klods-stack--gap-4" },
-        el("h2", {}, plural(unit.words.length, "new word")),
-        practise("words", "Practise words"),
+        el(
+          "div",
+          { class: "section-head" },
+          el("h2", {}, plural(unit.words.length, "new word")),
+          practise("words", "Practise words")
+        ),
         el(
           "div",
           { class: "tile-grid tile-grid--words" },
@@ -62,8 +62,12 @@ else {
       el(
         "section",
         { class: "klods-stack klods-stack--gap-4" },
-        el("h2", {}, plural(unit.sentences.length, "sentence")),
-        practise("sentences", "Practise sentences"),
+        el(
+          "div",
+          { class: "section-head" },
+          el("h2", {}, plural(unit.sentences.length, "sentence")),
+          practise("sentences", "Practise sentences")
+        ),
         el(
           "div",
           { class: "tile-grid tile-grid--sentences" },

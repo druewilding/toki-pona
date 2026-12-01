@@ -1,7 +1,6 @@
-// Every word of the course: the ones its units teach so far, and the ones still to come.
-import { course, el, render, segmented, tp } from "../site.js";
+// Every word of the course, each with the unit that teaches it.
+import { course, el, render, tp } from "../site.js";
 
-let show = "all";
 let search = "";
 
 const grid = el("div", { class: "tile-grid tile-grid--words" });
@@ -10,21 +9,19 @@ const count = el("p", { class: "klods-muted", "aria-live": "polite" });
 function tile(entry) {
   return el(
     "div",
-    { class: `tile${entry.unit ? "" : " tile--later"}` },
+    { class: "tile" },
     tp(entry.word, { size: "lg" }),
     el("span", { class: "tile__english klods-muted" }, entry.gloss),
     entry.unit
       ? el("a", { class: "klods-badge klods-badge--success", href: `unit?unit=${entry.unit}` }, `Unit ${entry.unit}`)
-      : el("span", { class: "klods-badge" }, "coming")
+      : null
   );
 }
 
 function update() {
   const term = search.trim().toLowerCase();
   const shown = course.dictionary.filter(
-    (entry) =>
-      (show === "all" || (show === "taught") === Boolean(entry.unit)) &&
-      (!term || entry.word.includes(term) || entry.gloss.toLowerCase().includes(term))
+    (entry) => !term || entry.word.includes(term) || entry.gloss.toLowerCase().includes(term)
   );
   grid.replaceChildren(...shown.map(tile));
   count.textContent = `${shown.length} of ${course.dictionary.length} words`;
@@ -41,34 +38,16 @@ render(
       { class: "klods-lead" },
       `All ${course.dictionary.length} words of Toki Pona: the 120 of pu and the 17 newer words of ku suli.`
     ),
-    el(
-      "div",
-      { class: "klods-cluster" },
-      el("input", {
-        class: "klods-input",
-        type: "search",
-        placeholder: "Find a word or a meaning",
-        "aria-label": "Find a word or a meaning",
-        oninput: (event) => {
-          search = event.target.value;
-          update();
-        },
-      }),
-      segmented({
-        name: "show",
-        label: "Show",
-        options: [
-          { value: "all", label: "All" },
-          { value: "taught", label: "In the units" },
-          { value: "later", label: "Coming" },
-        ],
-        value: show,
-        onChange: (value) => {
-          show = value;
-          update();
-        },
-      })
-    ),
+    el("input", {
+      class: "klods-input",
+      type: "search",
+      placeholder: "Find a word or a meaning",
+      "aria-label": "Find a word or a meaning",
+      oninput: (event) => {
+        search = event.target.value;
+        update();
+      },
+    }),
     count
   ),
   grid
