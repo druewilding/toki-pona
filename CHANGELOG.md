@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.2](https://github.com/druewilding/toki-pona/compare/v1.1.1...v1.1.2) (2026-12-01)
+
+
+### Bug Fixes
+
+* Remove fullstops after English sentences ([#14](https://github.com/druewilding/toki-pona/issues/14)) ([a1881fd](https://github.com/druewilding/toki-pona/commit/a1881fd4b77edae8c01d4afe2a1f031ee0ca29e2))
+
 ## [1.1.1](https://github.com/druewilding/toki-pona/compare/v1.1.0...v1.1.1) (2026-12-01)
 
 
