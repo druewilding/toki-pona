@@ -58,7 +58,8 @@ export function checkCourse({ pack, units }) {
       if (patterns.has(id)) problems.push(`${at} patterns.${id}: already declared by an earlier unit`);
       if (!pattern?.name || !pattern?.about) problems.push(`${at} patterns.${id}: needs a name and an about`);
       for (const before of pattern?.after ?? []) {
-        if (!patterns.has(before) && !(before in (unit.patterns ?? {}))) problems.push(`${at} patterns.${id}: after "${before}", which isn't declared`);
+        if (!patterns.has(before) && !(before in (unit.patterns ?? {})))
+          problems.push(`${at} patterns.${id}: after "${before}", which isn't declared`);
       }
       patterns.add(id);
     }
@@ -77,25 +78,32 @@ export function checkCourse({ pack, units }) {
       for (const word of words) {
         if (isName(word)) continue;
         if (!(word in dictionary)) problems.push(`${where}: "${word}" isn't one of the 137 words`);
-        else if (!taught.has(word)) problems.push(`${where}: "${word}" isn't taught yet (add it to a unit's words, this one or earlier)`);
+        else if (!taught.has(word))
+          problems.push(`${where}: "${word}" isn't taught yet (add it to a unit's words, this one or earlier)`);
       }
 
       const gap = item.gap ?? {};
       if (!words.includes(gap.word)) problems.push(`${where}: the gap's word "${gap.word}" isn't in the sentence`);
       if (!gap.options?.includes(gap.word)) problems.push(`${where}: the gap's options must include "${gap.word}"`);
-      if (gap.options && new Set(gap.options).size !== gap.options.length) problems.push(`${where}: the gap's options must all differ`);
-      if (gap.options && (gap.options.length < 2 || gap.options.length > 5)) problems.push(`${where}: the gap needs 2 to 5 options`);
+      if (gap.options && new Set(gap.options).size !== gap.options.length)
+        problems.push(`${where}: the gap's options must all differ`);
+      if (gap.options && (gap.options.length < 2 || gap.options.length > 5))
+        problems.push(`${where}: the gap needs 2 to 5 options`);
       const times = words.filter((word) => word === gap.word).length;
-      if (times > 1 && gap.at === undefined) problems.push(`${where}: "${gap.word}" is in the sentence ${times} times, so the gap needs at`);
-      if (gap.at !== undefined && words[gap.at] !== gap.word) problems.push(`${where}: gap.at ${gap.at} isn't "${gap.word}" (counting from 0)`);
+      if (times > 1 && gap.at === undefined)
+        problems.push(`${where}: "${gap.word}" is in the sentence ${times} times, so the gap needs at`);
+      if (gap.at !== undefined && words[gap.at] !== gap.word)
+        problems.push(`${where}: gap.at ${gap.at} isn't "${gap.word}" (counting from 0)`);
 
       const wrong = item.wrong ?? [];
       if (wrong.length < 1 || wrong.length > 3) problems.push(`${where}: 1 to 3 wrong versions`);
-      if (wrong.some((w) => w.toLowerCase() === item.sentence.toLowerCase())) problems.push(`${where}: a wrong version is the sentence itself`);
+      if (wrong.some((w) => w.toLowerCase() === item.sentence.toLowerCase()))
+        problems.push(`${where}: a wrong version is the sentence itself`);
       if (new Set(wrong).size !== wrong.length) problems.push(`${where}: the wrong versions must all differ`);
 
       for (const id of item.patterns ?? []) {
-        if (!patterns.has(id)) problems.push(`${where}: the pattern "${id}" isn't declared in this unit or an earlier one`);
+        if (!patterns.has(id))
+          problems.push(`${where}: the pattern "${id}" isn't declared in this unit or an earlier one`);
       }
       if ((item.patterns ?? []).length > 4) problems.push(`${where}: 4 patterns at most`);
     });
@@ -116,13 +124,30 @@ export function siteData({ pack, units }) {
       about: unit.about ?? "",
       words: (unit.words ?? []).map((word) => ({ word, gloss: pack.words[word] })),
       patterns: Object.entries(unit.patterns ?? {}).map(([id, { name, about }]) => ({ id, name, about })),
-      sentences: (unit.sentences ?? []).map(({ id, sentence, natural, literal }) => ({ id, sentence, natural, literal })),
+      sentences: (unit.sentences ?? []).map(({ id, sentence, natural, literal }) => ({
+        id,
+        sentence,
+        natural,
+        literal,
+      })),
     })),
     dictionary: Object.entries(pack.words).map(([word, gloss]) => ({ word, gloss, unit: taughtIn[word] ?? null })),
   };
 }
 
-const ITEM_FIELDS = ["id", "sentence", "literal", "english", "moved", "natural", "wrong", "gap", "patterns", "chunks", "topic"];
+const ITEM_FIELDS = [
+  "id",
+  "sentence",
+  "literal",
+  "english",
+  "moved",
+  "natural",
+  "wrong",
+  "gap",
+  "patterns",
+  "chunks",
+  "topic",
+];
 
 /** One sentence as Lexicommons takes it: every Toki Pona word is its own dictionary form. */
 export function lexicommonsItem(item) {
@@ -163,7 +188,7 @@ export function canonical(value) {
       Object.keys(value)
         .sort()
         .filter((key) => value[key] !== undefined && value[key] !== null)
-        .map((key) => [key, canonical(value[key])]),
+        .map((key) => [key, canonical(value[key])])
     );
   }
   return value;
@@ -177,6 +202,8 @@ export function fromLexicommons(item, packId) {
 }
 
 export function samePattern(a, b) {
-  return JSON.stringify(canonical({ name: a.name, about: a.about, after: a.after?.length ? a.after : undefined })) ===
-    JSON.stringify(canonical({ name: b.name, about: b.about, after: b.after?.length ? b.after : undefined }));
+  return (
+    JSON.stringify(canonical({ name: a.name, about: a.about, after: a.after?.length ? a.after : undefined })) ===
+    JSON.stringify(canonical({ name: b.name, about: b.about, after: b.after?.length ? b.after : undefined }))
+  );
 }

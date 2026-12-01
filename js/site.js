@@ -38,8 +38,8 @@ export function tp(text, { size, align } = {}) {
   return el(
     "span",
     { class: classes, lang: "tok" },
-    el("span", { class: "tp__pona linja-pona", "aria-hidden": "true" }, text),
-    el("span", { class: "tp__lasina" }, text),
+    el("span", { class: "tp__pona sitelen-pona", "aria-hidden": "true" }, text),
+    el("span", { class: "tp__lasina" }, text)
   );
 }
 
@@ -62,9 +62,9 @@ export function segmented({ name, label, options, value, onChange }) {
           checked: option.value === value,
           onchange: () => onChange(option.value),
         }),
-        option.label,
-      ),
-    ),
+        option.label
+      )
+    )
   );
 }
 
@@ -84,12 +84,7 @@ export function writingControl() {
 
 /** The row at the top of a page: where you are, and the writing switch. */
 export function topRow(crumbs = []) {
-  return el(
-    "div",
-    { class: "top-row" },
-    crumbs.length ? breadcrumb(crumbs) : el("span"),
-    writingControl(),
-  );
+  return el("div", { class: "top-row" }, crumbs.length ? breadcrumb(crumbs) : el("span"), writingControl());
 }
 
 /** [["Units", "./"], ["Unit 1", "unit.html?unit=1"], ["Word cards"]]: the last one is where you are. */
@@ -106,10 +101,10 @@ export function breadcrumb(crumbs) {
           { class: "klods-breadcrumb__item" },
           index < crumbs.length - 1
             ? el("a", { class: "klods-breadcrumb__link", href }, text)
-            : el("span", { "aria-current": "page" }, text),
-        ),
-      ),
-    ),
+            : el("span", { "aria-current": "page" }, text)
+        )
+      )
+    )
   );
 }
 

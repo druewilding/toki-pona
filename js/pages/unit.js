@@ -18,9 +18,17 @@ else {
       el(
         "div",
         { class: "klods-cluster" },
-        el("a", { class: "klods-button klods-button--primary", href: `cards.html?unit=${unit.number}&deck=words` }, `Word cards (${unit.words.length})`),
-        el("a", { class: "klods-button", href: `cards.html?unit=${unit.number}&deck=sentences` }, `Sentence cards (${unit.sentences.length})`),
-      ),
+        el(
+          "a",
+          { class: "klods-button klods-button--primary", href: `cards.html?unit=${unit.number}&deck=words` },
+          `Word cards (${unit.words.length})`
+        ),
+        el(
+          "a",
+          { class: "klods-button", href: `cards.html?unit=${unit.number}&deck=sentences` },
+          `Sentence cards (${unit.sentences.length})`
+        )
+      )
     ),
 
     el(
@@ -36,10 +44,10 @@ else {
             { class: "word-tile" },
             tp(word, { size: "lg" }),
             emoji(word) ? el("span", { "aria-hidden": "true" }, emoji(word)) : null,
-            el("span", { class: "word-tile__gloss klods-muted" }, gloss),
-          ),
-        ),
-      ),
+            el("span", { class: "word-tile__gloss klods-muted" }, gloss)
+          )
+        )
+      )
     ),
 
     unit.patterns.length
@@ -55,10 +63,10 @@ else {
                 "div",
                 { class: "klods-card" },
                 el("h3", { class: "klods-card__title" }, pattern.name),
-                el("div", { class: "klods-card__body" }, el("p", {}, pattern.about)),
-              ),
-            ),
-          ),
+                el("div", { class: "klods-card__body" }, el("p", {}, pattern.about))
+              )
+            )
+          )
         )
       : null,
 
@@ -78,18 +86,30 @@ else {
               { class: "klods-list__content klods-stack klods-stack--gap-1" },
               tp(sentence.sentence, { align: "start" }),
               el("span", {}, sentence.natural),
-              el("span", { class: "klods-muted" }, sentence.literal.join(" · ")),
-            ),
-          ),
-        ),
-      ),
+              el("span", { class: "klods-muted" }, sentence.literal.join(" · "))
+            )
+          )
+        )
+      )
     ),
 
     el(
       "nav",
       { class: "klods-cluster", "aria-label": "Other units", style: "justify-content: space-between" },
-      previous ? el("a", { class: "klods-button klods-button--ghost", href: `unit.html?unit=${previous.number}` }, `← ${previous.title}`) : el("span"),
-      next ? el("a", { class: "klods-button klods-button--ghost", href: `unit.html?unit=${next.number}` }, `${next.title} →`) : null,
-    ),
+      previous
+        ? el(
+            "a",
+            { class: "klods-button klods-button--ghost", href: `unit.html?unit=${previous.number}` },
+            `← ${previous.title}`
+          )
+        : el("span"),
+      next
+        ? el(
+            "a",
+            { class: "klods-button klods-button--ghost", href: `unit.html?unit=${next.number}` },
+            `${next.title} →`
+          )
+        : null
+    )
   );
 }

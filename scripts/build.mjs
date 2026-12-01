@@ -12,8 +12,13 @@ if (problems.length) {
 
 const data = siteData(course);
 const out = new URL("../js/data/course.js", import.meta.url);
-writeFileSync(out, `// Made by npm run build from course/. Don't edit it here.\nexport default ${JSON.stringify(data, null, 2)};\n`);
+writeFileSync(
+  out,
+  `// Made by npm run build from course/. Don't edit it here.\nexport default ${JSON.stringify(data, null, 2)};\n`
+);
 
 const sentences = data.units.reduce((sum, unit) => sum + unit.sentences.length, 0);
 const taught = data.dictionary.filter((entry) => entry.unit).length;
-console.log(`${data.units.length} units, ${sentences} sentences, ${taught} of ${data.dictionary.length} words taught → js/data/course.js`);
+console.log(
+  `${data.units.length} units, ${sentences} sentences, ${taught} of ${data.dictionary.length} words taught → js/data/course.js`
+);

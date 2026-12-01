@@ -1,5 +1,21 @@
 /* The flashcard site's own styles, on top of klods-css. Unlayered, so they win over klods's layers. */
 
+/* ── sitelen pona: nasin nanpa turns each word in Latin letters into its glyph ─────────────── */
+@font-face {
+  font-family: "nasin nanpa";
+  src: url("../fonts/nasin-nanpa-4.0.2.woff2") format("woff2");
+  font-display: block;
+}
+
+.sitelen-pona {
+  font-family: "nasin nanpa";
+  font-feature-settings:
+    "liga" 1,
+    "clig" 1,
+    "calt" 1;
+  font-variant-ligatures: common-ligatures contextual;
+}
+
 /* ── Toki Pona text: sitelen pona, Latin letters, or both ─────────────────────────────────── */
 .tp {
   display: inline-flex;
@@ -57,7 +73,7 @@
   font-size: var(--klods-font-size-lg);
 }
 
-.brand .linja-pona {
+.brand .sitelen-pona {
   font-size: 1.6em;
   line-height: 1;
 }

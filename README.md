@@ -16,13 +16,13 @@ Everything lives in [`course/`](course/):
 A sentence looks like this:
 
 ```yaml
-- id: ona-li-moku          # kept for good: progress in Lexicommons stays with it
+- id: ona-li-moku # kept for good: progress in Lexicommons stays with it
   sentence: ona li moku.
   natural: They eat.
-  literal: [they, eat]     # the English word by word, in Toki Pona's order
-  gap: { word: ona, options: [ona, jan, mi] }   # the word this sentence teaches
-  wrong: [ona moku.]       # the mistake a learner really makes
-  patterns: [li]           # the grammar it shows, declared in this unit or an earlier one
+  literal: [they, eat] # the English word by word, in Toki Pona's order
+  gap: { word: ona, options: [ona, jan, mi] } # the word this sentence teaches
+  wrong: [ona moku.] # the mistake a learner really makes
+  patterns: [li] # the grammar it shows, declared in this unit or an earlier one
 ```
 
 A sentence may only use words its unit or an earlier one teaches. `npm run build` checks that and everything
@@ -57,5 +57,5 @@ A push only adds and replaces. A sentence that's in Lexicommons but no longer he
 ## Credits
 
 - The word meanings are written for this course, drawing on [Linku](https://linku.la/) (CC BY-SA 4.0).
-- sitelen pona is drawn by the [linja pona](https://davidar.github.io/linja-pona/) font.
+- sitelen pona is drawn by [nasin nanpa](https://github.com/etbcor/nasin-nanpa) 4.0.2 by jan Itan (MIT, in `fonts/`), which has all 137 words.
 - The page design is [klods-css](https://www.druewilding.com/klods/).

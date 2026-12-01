@@ -15,8 +15,12 @@ function tile(entry) {
     emoji(entry.word) ? el("span", { "aria-hidden": "true" }, emoji(entry.word)) : null,
     el("span", { class: "word-tile__gloss klods-muted" }, entry.gloss),
     entry.unit
-      ? el("a", { class: "klods-badge klods-badge--success", href: `unit.html?unit=${entry.unit}` }, `Unit ${entry.unit}`)
-      : el("span", { class: "klods-badge" }, "coming"),
+      ? el(
+          "a",
+          { class: "klods-badge klods-badge--success", href: `unit.html?unit=${entry.unit}` },
+          `Unit ${entry.unit}`
+        )
+      : el("span", { class: "klods-badge" }, "coming")
   );
 }
 
@@ -25,7 +29,7 @@ function update() {
   const shown = course.dictionary.filter(
     (entry) =>
       (show === "all" || (show === "taught") === Boolean(entry.unit)) &&
-      (!term || entry.word.includes(term) || entry.gloss.toLowerCase().includes(term)),
+      (!term || entry.word.includes(term) || entry.gloss.toLowerCase().includes(term))
   );
   grid.replaceChildren(...shown.map(tile));
   count.textContent = `${shown.length} of ${course.dictionary.length} words`;
@@ -37,7 +41,11 @@ render(
     "section",
     { class: "klods-stack klods-stack--gap-3" },
     el("h1", {}, "Words"),
-    el("p", { class: "klods-lead" }, `All ${course.dictionary.length} words of Toki Pona: the 120 of pu and the 17 newer words of ku suli.`),
+    el(
+      "p",
+      { class: "klods-lead" },
+      `All ${course.dictionary.length} words of Toki Pona: the 120 of pu and the 17 newer words of ku suli.`
+    ),
     el(
       "div",
       { class: "klods-cluster" },
@@ -64,10 +72,10 @@ render(
           show = value;
           update();
         },
-      }),
+      })
     ),
-    count,
+    count
   ),
-  grid,
+  grid
 );
 update();

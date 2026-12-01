@@ -32,14 +32,21 @@ async function rpc(method, params, { notify = false } = {}) {
     body: JSON.stringify({ jsonrpc: "2.0", method, params, ...(notify ? {} : { id }) }),
   });
   session = response.headers.get("mcp-session-id") ?? session;
-  if (response.status === 401) throw new Error("Lexicommons refused the token: make a new one (AI → Connection → Personal tokens) and put it in .env.");
-  if (!response.ok && response.status !== 202) throw new Error(`${method}: HTTP ${response.status} ${await response.text()}`);
+  if (response.status === 401)
+    throw new Error(
+      "Lexicommons refused the token: make a new one (AI → Connection → Personal tokens) and put it in .env."
+    );
+  if (!response.ok && response.status !== 202)
+    throw new Error(`${method}: HTTP ${response.status} ${await response.text()}`);
   if (notify) return null;
 
   const type = response.headers.get("content-type") ?? "";
   const text = await response.text();
   const messages = type.includes("text/event-stream")
-    ? text.split("\n").filter((line) => line.startsWith("data:")).map((line) => JSON.parse(line.slice(5)))
+    ? text
+        .split("\n")
+        .filter((line) => line.startsWith("data:"))
+        .map((line) => JSON.parse(line.slice(5)))
     : [JSON.parse(text)];
   const message = messages.find((m) => m.id === id);
   if (!message) throw new Error(`${method}: no answer`);
@@ -49,10 +56,16 @@ async function rpc(method, params, { notify = false } = {}) {
 
 async function connect() {
   if (!TOKEN) {
-    console.error("No LEXICOMMONS_TOKEN. Make a personal token in Lexicommons (AI → Connection → Personal tokens), then put it in .env:\n\n  LEXICOMMONS_TOKEN=…\n");
+    console.error(
+      "No LEXICOMMONS_TOKEN. Make a personal token in Lexicommons (AI → Connection → Personal tokens), then put it in .env:\n\n  LEXICOMMONS_TOKEN=…\n"
+    );
     process.exit(1);
   }
-  await rpc("initialize", { protocolVersion: "2025-06-18", capabilities: {}, clientInfo: { name: "toki-pona-course", version: "1.0.0" } });
+  await rpc("initialize", {
+    protocolVersion: "2025-06-18",
+    capabilities: {},
+    clientInfo: { name: "toki-pona-course", version: "1.0.0" },
+  });
   await rpc("notifications/initialized", {}, { notify: true });
 }
 
@@ -82,12 +95,13 @@ async function remotePack(packId) {
   }
   const strip = (id) => id.replace(`${packId}.`, "");
   const patterns = Object.fromEntries(
-    Object.entries(first.patterns ?? {}).map(([id, p]) => [strip(id), { ...p, after: p.after?.map(strip) }]),
+    Object.entries(first.patterns ?? {}).map(([id, p]) => [strip(id), { ...p, after: p.after?.map(strip) }])
   );
   return { ...first, patterns, items };
 }
 
-const batches = (list) => Array.from({ length: Math.ceil(list.length / BATCH) }, (_, i) => list.slice(i * BATCH, (i + 1) * BATCH));
+const batches = (list) =>
+  Array.from({ length: Math.ceil(list.length / BATCH) }, (_, i) => list.slice(i * BATCH, (i + 1) * BATCH));
 const say = (lines) => lines.forEach((line) => console.log(line));
 
 // ── check ───────────────────────────────────────────────────────────────────────────────────────
@@ -96,11 +110,17 @@ async function check(pack, remote) {
   let ok = true;
   for (const items of batches(pack.items)) {
     const answer = await tool("check_items", { ...where, words: pack.words, patterns: pack.patterns, items });
-    for (const error of answer.errors ?? []) console.error(`  ✗ ${typeof error === "string" ? error : JSON.stringify(error)}`);
-    for (const warning of answer.warnings ?? []) console.warn(`  ! ${typeof warning === "string" ? warning : JSON.stringify(warning)}`);
+    for (const error of answer.errors ?? [])
+      console.error(`  ✗ ${typeof error === "string" ? error : JSON.stringify(error)}`);
+    for (const warning of answer.warnings ?? [])
+      console.warn(`  ! ${typeof warning === "string" ? warning : JSON.stringify(warning)}`);
     ok &&= answer.ok;
   }
-  console.log(ok ? `✓ Lexicommons takes all ${pack.items.length} sentences.` : "✗ Lexicommons refused some: fix them and check again.");
+  console.log(
+    ok
+      ? `✓ Lexicommons takes all ${pack.items.length} sentences.`
+      : "✗ Lexicommons refused some: fix them and check again."
+  );
   if (!ok) process.exit(1);
 }
 
@@ -111,20 +131,28 @@ async function push(pack, remote, { dryRun }) {
     say([`New pack "${pack.name}": ${pack.items.length} sentences.`]);
     if (dryRun) return;
     const { pack_id, language, language_def, name, about, words, patterns } = pack;
-    console.log(`  ${(await tool("create_pack", { pack_id, language, language_def, name, about, words, patterns, items: first })).did}`);
+    console.log(
+      `  ${(await tool("create_pack", { pack_id, language, language_def, name, about, words, patterns, items: first })).did}`
+    );
     for (const items of rest) console.log(`  ${(await tool("add_items", { pack_id, items })).did ?? "added"}`);
     return;
   }
 
   const theirs = new Map(remote.items.map((item) => [item.id, fromLexicommons(item, pack.pack_id)]));
   const added = pack.items.filter((item) => !theirs.has(item.id));
-  const changed = pack.items.filter((item) => theirs.has(item.id) && JSON.stringify(canonical(item)) !== JSON.stringify(theirs.get(item.id)));
+  const changed = pack.items.filter(
+    (item) => theirs.has(item.id) && JSON.stringify(canonical(item)) !== JSON.stringify(theirs.get(item.id))
+  );
   const ours = new Set(pack.items.map((item) => item.id));
   const onlyTheirs = remote.items.filter((item) => !ours.has(item.id)).map((item) => item.id);
 
-  const words = Object.fromEntries(Object.entries(pack.words).filter(([word, gloss]) => remote.words?.[word] !== gloss));
+  const words = Object.fromEntries(
+    Object.entries(pack.words).filter(([word, gloss]) => remote.words?.[word] !== gloss)
+  );
   const patterns = Object.fromEntries(
-    Object.entries(pack.patterns).filter(([id, pattern]) => !remote.patterns[id] || !samePattern(pattern, remote.patterns[id])),
+    Object.entries(pack.patterns).filter(
+      ([id, pattern]) => !remote.patterns[id] || !samePattern(pattern, remote.patterns[id])
+    )
   );
   const details = {
     ...(remote.name !== pack.name ? { name: pack.name } : {}),
@@ -144,9 +172,14 @@ async function push(pack, remote, { dryRun }) {
   if (dryRun || (!added.length && !changed.length && !packChanges)) return;
 
   // The pack's words and patterns go first, so the sentences that need them pass.
-  if (packChanges) console.log(`  ${(await tool("update_pack", { pack_id: pack.pack_id, ...details, words, patterns })).did ?? "updated the pack"}`);
-  for (const items of batches(changed)) console.log(`  ${(await tool("update_items", { pack_id: pack.pack_id, items })).did ?? "updated"}`);
-  for (const items of batches(added)) console.log(`  ${(await tool("add_items", { pack_id: pack.pack_id, items })).did ?? "added"}`);
+  if (packChanges)
+    console.log(
+      `  ${(await tool("update_pack", { pack_id: pack.pack_id, ...details, words, patterns })).did ?? "updated the pack"}`
+    );
+  for (const items of batches(changed))
+    console.log(`  ${(await tool("update_items", { pack_id: pack.pack_id, items })).did ?? "updated"}`);
+  for (const items of batches(added))
+    console.log(`  ${(await tool("add_items", { pack_id: pack.pack_id, items })).did ?? "added"}`);
 }
 
 // ── main ────────────────────────────────────────────────────────────────────────────────────────

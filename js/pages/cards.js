@@ -23,8 +23,16 @@ else {
   const card = el("button", { class: "flashcard", type: "button", "aria-pressed": "false", onclick: () => flip() });
   const counter = el("p", { class: "klods-muted klods-text-center", "aria-live": "polite" });
   const previousButton = el("button", { class: "klods-button", type: "button", onclick: () => go(-1) }, "← Back");
-  const nextButton = el("button", { class: "klods-button klods-button--primary", type: "button", onclick: () => go(1) }, "Next →");
-  const againButton = el("button", { class: "klods-button klods-button--primary", type: "button", hidden: true, onclick: () => again() }, "Shuffle and go again");
+  const nextButton = el(
+    "button",
+    { class: "klods-button klods-button--primary", type: "button", onclick: () => go(1) },
+    "Next →"
+  );
+  const againButton = el(
+    "button",
+    { class: "klods-button klods-button--primary", type: "button", hidden: true, onclick: () => again() },
+    "Shuffle and go again"
+  );
 
   function tokiPonaFace(c) {
     return [tp(c.tokiPona, { size: deck === "words" ? "xl" : "lg" })];
@@ -46,7 +54,7 @@ else {
     card.setAttribute("aria-label", `Card ${index + 1}. Press to turn it over.`);
     card.replaceChildren(
       el("span", { class: "flashcard__face flashcard__face--front" }, first),
-      el("span", { class: "flashcard__face flashcard__face--back" }, second),
+      el("span", { class: "flashcard__face flashcard__face--back" }, second)
     );
     counter.textContent = `${index + 1} of ${order.length}`;
     previousButton.disabled = index === 0;
@@ -106,14 +114,18 @@ else {
               localStorage.setItem(FRONT_KEY, value);
               show();
             },
-          }),
-        ),
+          })
+        )
       ),
       card,
       counter,
       el("div", { class: "klods-cluster deck-controls" }, previousButton, nextButton, againButton),
-      el("p", { class: "klods-muted klods-text-center" }, "Tap the card or press space to turn it over. ← and → move between cards."),
-    ),
+      el(
+        "p",
+        { class: "klods-muted klods-text-center" },
+        "Tap the card or press space to turn it over. ← and → move between cards."
+      )
+    )
   );
   show();
 }
