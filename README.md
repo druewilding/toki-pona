@@ -10,7 +10,7 @@ _Toki Pona_. This repo is the source of both.
 Everything lives in [`course/`](course/):
 
 - [`pack.yml`](course/pack.yml): the pack's name, and all 137 words of _nimi ku suli_ with their meanings.
-- [`units/`](course/units/): one file per unit, in order. Each unit lists the words it teaches, the grammar it
+- [`chapters/`](course/chapters/): one file per chapter, in order. Each chapter lists the words it teaches, the grammar it
   introduces, and its sentences.
 
 A sentence looks like this:
@@ -22,10 +22,10 @@ A sentence looks like this:
   literal: [they, eat] # the English word by word, in Toki Pona's order
   gap: { word: ona, options: [ona, jan, mi] } # the word this sentence teaches
   wrong: [ona moku] # the mistake a learner really makes
-  patterns: [li] # the grammar it shows, declared in this unit or an earlier one
+  patterns: [li] # the grammar it shows, declared in this chapter or an earlier one
 ```
 
-A sentence may only use words its unit or an earlier one teaches. `npm run build` checks that and everything
+A sentence may only use words its chapter or an earlier one teaches. `npm run build` checks that and everything
 else.
 
 ## Commands

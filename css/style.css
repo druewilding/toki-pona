@@ -97,7 +97,7 @@
   padding-block: var(--klods-space-5);
 }
 
-a.unit-card {
+a.chapter-card {
   color: inherit;
   text-decoration: none;
   transition:
@@ -105,13 +105,13 @@ a.unit-card {
     border-color var(--klods-transition);
 }
 
-a.unit-card:hover,
-a.unit-card:focus-visible {
+a.chapter-card:hover,
+a.chapter-card:focus-visible {
   transform: translateY(-2px);
   border-color: var(--klods-color-accent);
 }
 
-.unit-card--soon {
+.chapter-card--soon {
   border-style: dashed;
 }
 
@@ -121,8 +121,8 @@ a.unit-card:focus-visible {
   gap: var(--klods-space-3);
 }
 
-/* ── Home: the unit cards, two to a row on a wide screen ───────────────────────────────────── */
-.unit-grid {
+/* ── Home: the chapter cards, two to a row on a wide screen ───────────────────────────────────── */
+.chapter-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 28rem), 1fr));
   gap: var(--klods-space-4);

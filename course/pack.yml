@@ -1,10 +1,10 @@
 # The Toki Pona course: what the pack is, and every word it will teach.
 #
 # This folder is the source of truth. `npm run build` checks it and makes the flashcard site's data;
-# `npm run lexicommons:push` sends it to Lexicommons. Each unit is a file in course/units/.
+# `npm run lexicommons:push` sends it to Lexicommons. Each chapter is a file in course/chapters/.
 
 name: Toki Pona
-about: Toki Pona from the start, a chapter at a time, from Drue's toki-pona flashcards.
+about: Toki Pona from the start, a unit at a time, from Drue's toki-pona flashcards.
 pack_id: toki-pona
 language: tok
 # The same definition for every Toki Pona pack, or Lexicommons refuses it. case "any" lets names keep
@@ -15,7 +15,7 @@ language_def:
 
 # The 137 words of nimi ku suli: the 120 of pu (with ale, also said ali) and the 17 newer words of ku
 # suli. Each one's meaning is written for this course, drawing on Linku (linku.la, CC BY-SA 4.0).
-# A unit teaches a word by listing it under its `words`; only taught words are sent to Lexicommons.
+# A chapter teaches a word by listing it under its `words`; only taught words are sent to Lexicommons.
 words:
   a: ah, oh, ha (adds emotion or emphasis)
   akesi: reptile, amphibian

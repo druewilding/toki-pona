@@ -1,10 +1,10 @@
 title: First sentences
 about: Saying what something is or does, with li.
 
-# The words this unit teaches. Its sentences may use these and any earlier unit's words.
+# The words this chapter teaches. Its sentences may use these and any earlier chapter's words.
 words: [mi, sina, ona, jan, moku, telo, suno, pona, suli, li]
 
-# Grammar first met in this unit. Sentences tag the ones they show.
+# Grammar first met in this chapter. Sentences tag the ones they show.
 patterns:
   li:
     name: "li: what's said about the subject"
