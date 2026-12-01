@@ -255,3 +255,7 @@ a.unit-card:focus-visible {
   white-space: pre-wrap;
   overflow-wrap: anywhere;
 }
+
+.practise {
+  align-self: flex-start;
+}

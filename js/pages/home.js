@@ -11,6 +11,7 @@ function unitCard(unit) {
       "div",
       { class: "klods-card__body klods-stack klods-stack--gap-3" },
       el("h2", { class: "klods-card__title" }, unitName(unit)),
+      unit.about ? el("p", {}, unit.about) : null,
       el(
         "div",
         { class: "word-row" },

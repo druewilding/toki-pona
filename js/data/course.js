@@ -5,7 +5,7 @@ export default {
     {
       "number": 1,
       "title": "First sentences",
-      "about": "Saying what something is or does. There's no word for is: li sits between the subject and what's said about it.",
+      "about": "Saying what something is or does, with li.",
       "words": [
         {
           "word": "mi",
