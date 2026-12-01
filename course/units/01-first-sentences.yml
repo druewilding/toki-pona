@@ -1,0 +1,166 @@
+title: First sentences
+emoji: 👈
+about: "Saying what something is or does. There's no word for is: li sits between the subject and what's said about it."
+
+# The words this unit teaches. Its sentences may use these and any earlier unit's words.
+words: [mi, sina, ona, jan, moku, telo, suno, pona, suli, li]
+
+# Grammar first met in this unit. Sentences tag the ones they show.
+patterns:
+  li:
+    name: "li: what's said about the subject"
+    about: "li goes between the subject and what's said about it, and there's no word for is: moku li pona (food li good), the food is good. ona takes li too: ona li moku."
+  mi-sina:
+    name: No li after mi or sina
+    about: "When the subject is mi or sina on its own, leave li out: mi moku (I eat), sina pona (you good), never mi li moku."
+    after: [li]
+  word-roles:
+    name: One word, many jobs
+    about: "A word can be a thing, an action or a description, and covers a whole idea: moku is food and to eat, suno is the sun and to shine, and telo li suli (water big) is a lake."
+
+# Each sentence teaches the word in its gap. `wrong` is the mistake a learner really makes.
+# `literal` is the English, word by word, in Toki Pona's order (li needs no word of its own).
+sentences:
+  - id: mi-moku
+    sentence: mi moku.
+    natural: I eat.
+    literal: [I, eat]
+    gap: { word: mi, options: [mi, sina, ona] }
+    wrong: [mi li moku.]
+    patterns: [mi-sina]
+
+  - id: mi-pona
+    sentence: mi pona.
+    natural: I'm fine.
+    literal: [I, good]
+    gap: { word: mi, options: [mi, sina, jan] }
+    wrong: [mi li pona.]
+    patterns: [mi-sina]
+
+  - id: mi-suli
+    sentence: mi suli.
+    natural: I'm important.
+    literal: [I, big]
+    gap: { word: suli, options: [suli, pona, moku] }
+    wrong: [mi li suli.]
+    patterns: [mi-sina]
+
+  - id: sina-pona
+    sentence: sina pona.
+    natural: You're good.
+    literal: [you, good]
+    gap: { word: sina, options: [sina, mi, ona] }
+    wrong: [sina li pona.]
+    patterns: [mi-sina]
+
+  - id: sina-suli
+    sentence: sina suli.
+    natural: You're tall.
+    literal: [you, big]
+    gap: { word: sina, options: [sina, mi, jan] }
+    wrong: [sina li suli.]
+    patterns: [mi-sina]
+
+  - id: sina-moku
+    sentence: sina moku.
+    natural: You eat.
+    literal: [you, eat]
+    gap: { word: moku, options: [moku, pona, suli] }
+    wrong: [sina li moku.]
+    patterns: [mi-sina, word-roles]
+
+  - id: moku-li-pona
+    sentence: moku li pona.
+    natural: The food is good.
+    literal: [food, good]
+    gap: { word: moku, options: [moku, telo, suno] }
+    wrong: [moku pona.]
+    patterns: [li, word-roles]
+
+  - id: jan-li-pona
+    sentence: jan li pona.
+    natural: People are good.
+    literal: [person, good]
+    gap: { word: pona, options: [pona, suli, moku] }
+    wrong: [jan pona.]
+    patterns: [li]
+
+  - id: telo-li-pona
+    sentence: telo li pona.
+    natural: Water is good.
+    literal: [water, good]
+    gap: { word: telo, options: [telo, moku, suno] }
+    wrong: [telo pona.]
+    patterns: [li]
+
+  - id: telo-li-suli
+    sentence: telo li suli.
+    natural: The lake is big.
+    literal: [water, big]
+    gap: { word: telo, options: [telo, jan, suno] }
+    wrong: [telo suli.]
+    patterns: [li, word-roles]
+
+  - id: suno-li-suli
+    sentence: suno li suli.
+    natural: The sun is big.
+    literal: [sun, big]
+    gap: { word: suno, options: [suno, telo, jan] }
+    wrong: [suno suli.]
+    patterns: [li]
+
+  - id: suno-li-suno
+    sentence: suno li suno.
+    natural: The sun is shining.
+    literal: [sun, shine]
+    gap: { word: suno, at: 2, options: [suno, pona, suli] }
+    wrong: [suno suno.]
+    patterns: [li, word-roles]
+
+  - id: ona-li-moku
+    sentence: ona li moku.
+    natural: They eat.
+    literal: [they, eat]
+    gap: { word: ona, options: [ona, jan, mi] }
+    wrong: [ona moku.]
+    patterns: [li]
+
+  - id: ona-li-pona
+    sentence: ona li pona.
+    natural: He's nice.
+    literal: [they, good]
+    gap: { word: ona, options: [ona, jan, telo] }
+    wrong: [ona pona.]
+    patterns: [li]
+
+  - id: ona-li-suli
+    sentence: ona li suli.
+    natural: She's tall.
+    literal: [they, big]
+    gap: { word: suli, options: [suli, pona, moku] }
+    wrong: [ona suli.]
+    patterns: [li]
+
+  - id: jan-li-moku
+    sentence: jan li moku.
+    natural: Somebody is eating.
+    literal: [person, eat]
+    gap: { word: jan, options: [jan, ona, telo] }
+    wrong: [jan moku.]
+    patterns: [li, word-roles]
+
+  - id: jan-li-suli
+    sentence: jan li suli.
+    natural: The person is an adult.
+    literal: [person, big]
+    gap: { word: jan, options: [jan, telo, suno] }
+    wrong: [jan suli.]
+    patterns: [li]
+
+  - id: suno-li-pona
+    sentence: suno li pona.
+    natural: The light is good.
+    literal: [sun, good]
+    gap: { word: pona, options: [pona, suli, moku] }
+    wrong: [suno pona.]
+    patterns: [li]

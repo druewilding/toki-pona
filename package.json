@@ -1,12 +1,17 @@
 {
   "name": "toki-pona",
   "version": "1.0.0",
-  "description": "Learn Toki Pona",
-  "main": "index.js",
+  "private": true,
+  "description": "Learn Toki Pona: flashcards in sitelen pona, and the source of the Toki Pona course on Lexicommons",
+  "type": "module",
   "scripts": {
-    "data:convert": "node data/convert.js"
+    "build": "node scripts/build.mjs",
+    "test": "node --test \"test/**/*.test.mjs\"",
+    "start": "npx --yes serve -l 8080 .",
+    "lexicommons:check": "node scripts/lexicommons.mjs check",
+    "lexicommons:push": "node scripts/lexicommons.mjs push"
   },
-  "author": "",
+  "author": "Drue Wilding",
   "license": "ISC",
   "devDependencies": {
     "js-yaml": "^4.1.0"

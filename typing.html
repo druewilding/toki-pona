@@ -1,26 +1,43 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Type sitelen pona · Learn Toki Pona</title>
+    <link rel="stylesheet" href="https://unpkg.com/klods-css@2/dist/klods.min.css" />
+    <link rel="stylesheet" href="https://davidar.github.io/linja-pona/stylesheet.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script type="module" src="js/pages/typing.js"></script>
+  </head>
 
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Type Toki Pona</title>
-  <link rel="stylesheet" href="https://davidar.github.io/linja-pona/stylesheet.css">
-  <link rel="stylesheet" href="css/style.css">
-  <script src="https://cdn.tailwindcss.com"></script>
-</head>
+  <body>
+    <div class="klods-page">
+      <header class="klods-header">
+        <a class="klods-link klods-link--plain brand klods-fill" href="./">
+          <span class="linja-pona" aria-hidden="true">toki pona</span>
+          <strong>toki pona</strong>
+        </a>
+        <nav aria-label="Main">
+          <ul class="klods-nav__list">
+          <li><a class="klods-nav__link" href="./">Units</a></li>
+          <li><a class="klods-nav__link" href="words.html">Words</a></li>
+          <li><a class="klods-nav__link" href="typing.html" aria-current="page">Type</a></li>
+          </ul>
+        </nav>
+      </header>
 
-<body class="bg-gray-200 dark:bg-gray-900 flex flex-col m-8">
-  <h1 class="text-2xl font-bold mt-4 text-black dark:text-white">Type Toki Pona</h1>
+      <main id="main" class="klods-content klods-stack klods-stack--gap-6">
+        <noscript>This page needs JavaScript to show the course.</noscript>
+      </main>
 
-  <div class="flex flex-row gap-4">
-    <textarea id="input"
-      class="w-full flex-grow p-3 mt-4 text-black dark:text-white bg-gray-200 dark:bg-gray-900 text-3xl font-light"
-      placeholder="toki ..."></textarea>
-    <div id="output" class="linja-pona w-full flex-grow p-3 mt-4 text-black dark:text-white text-3xl"></div>
-  </div>
-
-  <script src="js/typing.js"></script>
-</body>
-
+      <footer class="klods-footer">
+        <p class="klods-muted">
+          The same course is on <a class="klods-link" href="https://lexicommons.com/">Lexicommons</a>.
+          sitelen pona in <a class="klods-link" href="https://davidar.github.io/linja-pona/">linja pona</a>;
+          meanings drawing on <a class="klods-link" href="https://linku.la/">Linku</a> (CC BY-SA 4.0).
+          <a class="klods-link" href="https://github.com/druewilding/toki-pona">Source on GitHub</a>.
+        </p>
+      </footer>
+    </div>
+  </body>
 </html>
