@@ -16,7 +16,7 @@ patterns:
     about: "After a word, taso means only: mi taso, only me. At the start of a sentence it means but: taso mi wile lape, but I want to sleep."
   kin:
     name: "kin: too, and really"
-    about: "kin after a word adds weight to it, or means also: mi kin, me too; ona li pona kin, she really is good."
+    about: "kin after a word adds weight to it, or means also: mi kin, me too; sina kin, you too."
 
 sentences:
   - id: tenpo-ni-la-mi-moku
@@ -109,7 +109,7 @@ sentences:
 
   - id: ma-ni-li-lete-mute
     sentence: ma ni li lete mute
-    natural: This country is very cold.
+    natural: This land is very cold.
     literal: [land this, cold, very]
     gap: { word: lete, options: [lete, seli, pona] }
     wrong: [ma ni li mute lete]

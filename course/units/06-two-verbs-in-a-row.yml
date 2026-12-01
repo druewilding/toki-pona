@@ -6,7 +6,7 @@ words: [ken, kama, awen, alasa, open, pini]
 patterns:
   preverb:
     name: A verb before another verb
-    about: "wile, sona, ken, awen, alasa, open, pini and kama can go before another verb: mi wile moku (I want eat), I want to eat; ona li ken lape, she can sleep. li comes before the first of them."
+    about: "wile, sona, ken, awen, alasa, open, pini and kama can go before another verb: mi wile moku (I want eat), I want to eat; ona li ken lape, they can sleep. li comes before the first of them."
   kama:
     name: "kama: coming, and becoming"
     about: "kama is to come or arrive. Before another word it's becoming or managing to: mi kama sona (I come know), I'm learning; mi kama jo e telo, I got the water."

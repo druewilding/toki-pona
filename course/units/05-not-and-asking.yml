@@ -9,7 +9,7 @@ patterns:
     about: "ala goes right after the word it denies: mi lape ala (I sleep not), I'm not sleeping; jan ala, nobody. On its own, ala means no."
   ala-question:
     name: "Asking yes or no: X ala X"
-    about: "Say the verb, ala, and the verb again: ona li pali ala pali? (she works not works), is she working? Answer with the verb for yes (pali), or the verb and ala for no (pali ala)."
+    about: "Say the verb, ala, and the verb again: ona li pali ala pali? (they work not work), are they working? Answer with the verb for yes (pali), or the verb and ala for no (pali ala)."
     after: [ala]
   seme:
     name: "seme: asking for what's missing"

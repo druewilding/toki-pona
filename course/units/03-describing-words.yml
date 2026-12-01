@@ -13,7 +13,7 @@ patterns:
     after: [describe-after]
   how:
     name: How something is done
-    about: "A describing word after a verb says how it's done: mi utala ike (I fight bad), I fight badly; mi lukin lili e ona (I see little e it), I barely see it."
+    about: "A describing word after a verb says how it's done: mi utala ike (I fight bad), I fight badly; mi lukin lili e ona (I see little e it), I see it a little."
     after: [describe-after]
 
 sentences:
@@ -164,7 +164,7 @@ sentences:
   - id: ona-li-lawa-e-utala
     sentence: ona li lawa e utala
     natural: They lead the fight.
-    literal: [they, lead, battle]
+    literal: [they, lead, fight]
     gap: { word: utala, options: [utala, ma, ijo] }
     wrong: [ona li lawa utala]
     patterns: [e]
@@ -180,7 +180,7 @@ sentences:
   - id: jan-ike-li-utala-e-ona-mute
     sentence: jan ike li utala e ona mute
     natural: A bad person is fighting them.
-    literal: [person bad, attack, them]
+    literal: [person bad, fight, them]
     gap: { word: utala, options: [utala, lukin, pona] }
     wrong: [jan ike li utala ona mute]
     patterns: [e, mute-many]

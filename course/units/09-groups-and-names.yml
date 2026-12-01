@@ -6,7 +6,7 @@ words: [pi, kulupu, nimi, lipu, sitelen, nasin, ante]
 patterns:
   pi:
     name: "pi: describing with a group of words"
-    about: "pi joins the words after it into one description: tomo pi telo nasa (house of water crazy), a bar. Without pi, each word describes the first on its own: tomo telo nasa is a crazy bathroom."
+    about: "pi joins the words after it into one description: tomo pi telo nasa (house of water strange), a bar. Without pi, each word describes the first on its own: tomo telo nasa is a strange bathroom."
     after: [describe-after]
   names:
     name: Names
@@ -17,7 +17,7 @@ sentences:
   - id: tomo-pi-telo-nasa-li-suli
     sentence: tomo pi telo nasa li suli
     natural: The bar is big.
-    literal: [house, of, water crazy, big]
+    literal: [house, of, water strange, big]
     gap: { word: pi, options: [pi, li, e] }
     wrong: [tomo telo nasa li suli]
     patterns: [pi]

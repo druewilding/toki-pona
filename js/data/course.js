@@ -286,7 +286,7 @@ export default {
         {
           "id": "make-it",
           "name": "Making something that way",
-          "about": "A describing word with e means making something that way: mi pona e ilo (I good e tool), I fix the tool; suno li seli e ma, the sun warms the land."
+          "about": "A describing word with e means making something that way: mi pona e ilo (I good e tool), I fix the tool; suno li seli e ma, the sun heats the land."
         }
       ],
       "sentences": [
@@ -553,7 +553,7 @@ export default {
         {
           "id": "how",
           "name": "How something is done",
-          "about": "A describing word after a verb says how it's done: mi utala ike (I fight bad), I fight badly; mi lukin lili e ona (I see little e it), I barely see it."
+          "about": "A describing word after a verb says how it's done: mi utala ike (I fight bad), I fight badly; mi lukin lili e ona (I see little e it), I see it a little."
         }
       ],
       "sentences": [
@@ -735,7 +735,7 @@ export default {
           "literal": [
             "they",
             "lead",
-            "battle"
+            "fight"
           ]
         },
         {
@@ -754,7 +754,7 @@ export default {
           "natural": "A bad person is fighting them.",
           "literal": [
             "person bad",
-            "attack",
+            "fight",
             "them"
           ]
         }
@@ -836,7 +836,7 @@ export default {
         {
           "id": "jan-li-lukin-e-ijo-ni",
           "sentence": "jan li lukin e ijo ni",
-          "natural": "The person is looking at this thing.",
+          "natural": "The person sees this thing.",
           "literal": [
             "person",
             "see",
@@ -923,7 +923,7 @@ export default {
           "literal": [
             "you",
             "have",
-            "clothes silly"
+            "clothes strange"
           ]
         },
         {
@@ -941,7 +941,7 @@ export default {
           "natural": "This person is strange.",
           "literal": [
             "person this",
-            "weird"
+            "strange"
           ]
         },
         {
@@ -1046,7 +1046,7 @@ export default {
         {
           "id": "ala-question",
           "name": "Asking yes or no: X ala X",
-          "about": "Say the verb, ala, and the verb again: ona li pali ala pali? (she works not works), is she working? Answer with the verb for yes (pali), or the verb and ala for no (pali ala)."
+          "about": "Say the verb, ala, and the verb again: ona li pali ala pali? (they work not work), are they working? Answer with the verb for yes (pali), or the verb and ala for no (pali ala)."
         },
         {
           "id": "seme",
@@ -1292,7 +1292,7 @@ export default {
         {
           "id": "preverb",
           "name": "A verb before another verb",
-          "about": "wile, sona, ken, awen, alasa, open, pini and kama can go before another verb: mi wile moku (I want eat), I want to eat; ona li ken lape, she can sleep. li comes before the first of them."
+          "about": "wile, sona, ken, awen, alasa, open, pini and kama can go before another verb: mi wile moku (I want eat), I want to eat; ona li ken lape, they can sleep. li comes before the first of them."
         },
         {
           "id": "kama",
@@ -1548,12 +1548,12 @@ export default {
         {
           "id": "prepositions",
           "name": "lon, tawa, tan, kepeken, sama",
-          "about": "These come after the verb, with no e: mi moku lon tomo (I eat at house), I eat at home; mi moku kepeken ilo (I eat using tool). lon is at or in, tawa to or for, tan from or because of, kepeken using, and sama like."
+          "about": "These come after the verb, with no e: mi moku lon tomo (I eat in house), I eat in the house; mi moku kepeken ilo (I eat using tool). lon is at or in, tawa to or for, tan from or because of, kepeken using, and sama like."
         },
         {
           "id": "prep-verb",
           "name": "As the verb itself",
-          "about": "lon, tawa and the rest can be the verb: mi lon tomo (I at house), I'm at home; ona li tawa ma, she's going to the country. As a verb, tawa is to go."
+          "about": "lon, tawa and the rest can be the verb: mi lon tomo (I in house), I'm in the house; ona li tawa ma, they're going to the land. As a verb, tawa is to go."
         },
         {
           "id": "tawa-feel",
@@ -1775,7 +1775,7 @@ export default {
         {
           "id": "mi-wile-e-kon",
           "sentence": "mi wile e kon",
-          "natural": "I need air.",
+          "natural": "I want air.",
           "literal": [
             "I",
             "want",
@@ -1835,7 +1835,7 @@ export default {
           "sentence": "ma li lon anpa mi",
           "natural": "The land is below me.",
           "literal": [
-            "ground",
+            "land",
             "at",
             "bottom",
             "of me"
@@ -2059,7 +2059,7 @@ export default {
         {
           "id": "pi",
           "name": "pi: describing with a group of words",
-          "about": "pi joins the words after it into one description: tomo pi telo nasa (house of water crazy), a bar. Without pi, each word describes the first on its own: tomo telo nasa is a crazy bathroom."
+          "about": "pi joins the words after it into one description: tomo pi telo nasa (house of water strange), a bar. Without pi, each word describes the first on its own: tomo telo nasa is a strange bathroom."
         },
         {
           "id": "names",
@@ -2075,7 +2075,7 @@ export default {
           "literal": [
             "house",
             "of",
-            "water crazy",
+            "water strange",
             "big"
           ]
         },
@@ -2301,7 +2301,7 @@ export default {
         {
           "id": "kin",
           "name": "kin: too, and really",
-          "about": "kin after a word adds weight to it, or means also: mi kin, me too; ona li pona kin, she really is good."
+          "about": "kin after a word adds weight to it, or means also: mi kin, me too; sina kin, you too."
         }
       ],
       "sentences": [
@@ -2420,7 +2420,7 @@ export default {
         {
           "id": "ma-ni-li-lete-mute",
           "sentence": "ma ni li lete mute",
-          "natural": "This country is very cold.",
+          "natural": "This land is very cold.",
           "literal": [
             "land this",
             "cold",
@@ -3093,7 +3093,7 @@ export default {
           "natural": "The animal makes a noise.",
           "literal": [
             "animal",
-            "moo"
+            "make noise"
           ]
         },
         {
@@ -3102,7 +3102,7 @@ export default {
           "natural": "The bird makes a noise.",
           "literal": [
             "bird",
-            "tweet"
+            "make noise"
           ]
         }
       ]
@@ -3462,8 +3462,8 @@ export default {
           "sentence": "ko ni li jaki",
           "natural": "This sand is dirty.",
           "literal": [
-            "goo this",
-            "gross"
+            "sand this",
+            "dirty"
           ]
         },
         {
@@ -3740,7 +3740,7 @@ export default {
         {
           "id": "mi-wile-e-misikeke",
           "sentence": "mi wile e misikeke",
-          "natural": "I need medicine.",
+          "natural": "I want medicine.",
           "literal": [
             "I",
             "want",
@@ -3792,7 +3792,7 @@ export default {
             "sex",
             "good",
             "to",
-            "their"
+            "them"
           ]
         }
       ]

@@ -61,7 +61,7 @@ sentences:
   - id: ko-ni-li-jaki
     sentence: ko ni li jaki
     natural: This sand is dirty.
-    literal: [goo this, gross]
+    literal: [sand this, dirty]
     gap: { word: ko, options: [ko, telo, pan] }
     wrong: [ni ko li jaki]
     patterns: [ni]

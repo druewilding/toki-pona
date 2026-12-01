@@ -102,7 +102,7 @@ sentences:
 
   - id: mi-wile-e-misikeke
     sentence: mi wile e misikeke
-    natural: I need medicine.
+    natural: I want medicine.
     literal: [I, want, medicine]
     gap: { word: misikeke, options: [misikeke, moku, telo] }
     wrong: [mi wile misikeke]
@@ -143,7 +143,7 @@ sentences:
   - id: unpa-li-pona-tawa-ona
     sentence: unpa li pona tawa ona
     natural: They like sex.
-    literal: [sex, good, to, their]
+    literal: [sex, good, to, them]
     gap: { word: unpa, options: [unpa, musi, pali] }
     wrong: [ona li pona tawa unpa]
     patterns: [tawa-feel]

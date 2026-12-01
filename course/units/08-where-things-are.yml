@@ -13,7 +13,7 @@ sentences:
   - id: ma-li-lon-anpa-mi
     sentence: ma li lon anpa mi
     natural: The land is below me.
-    literal: [ground, at, bottom, of me]
+    literal: [land, at, bottom, of me]
     gap: { word: anpa, options: [anpa, sewi, insa] }
     wrong: [ma li lon mi anpa]
     patterns: [position]

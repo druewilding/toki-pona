@@ -32,7 +32,7 @@ sentences:
 
   - id: jan-li-lukin-e-ijo-ni
     sentence: jan li lukin e ijo ni
-    natural: The person is looking at this thing.
+    natural: The person sees this thing.
     literal: [person, see, thing this]
     gap: { word: ni, options: [ni, lili, ike] }
     wrong: [jan li lukin e ni ijo]
@@ -105,7 +105,7 @@ sentences:
   - id: sina-jo-e-len-nasa
     sentence: sina jo e len nasa
     natural: You have strange clothes.
-    literal: [you, have, clothes silly]
+    literal: [you, have, clothes strange]
     gap: { word: len, options: [len, ilo, tomo] }
     wrong: [sina jo e nasa len]
     patterns: [describe-after]
@@ -121,7 +121,7 @@ sentences:
   - id: jan-ni-li-nasa
     sentence: jan ni li nasa
     natural: This person is strange.
-    literal: [person this, weird]
+    literal: [person this, strange]
     gap: { word: nasa, options: [nasa, pona, lili] }
     wrong: [jan ni nasa]
     patterns: [li]

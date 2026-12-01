@@ -141,7 +141,7 @@ sentences:
   - id: soweli-li-mu
     sentence: soweli li mu
     natural: The animal makes a noise.
-    literal: [animal, moo]
+    literal: [animal, make noise]
     gap: { word: mu, options: [mu, toki, moku] }
     wrong: [soweli mu]
     patterns: [li]
@@ -149,7 +149,7 @@ sentences:
   - id: waso-li-mu
     sentence: waso li mu
     natural: The bird makes a noise.
-    literal: [bird, tweet]
+    literal: [bird, make noise]
     gap: { word: mu, options: [mu, lape, moku] }
     wrong: [mu li waso]
     patterns: [li]

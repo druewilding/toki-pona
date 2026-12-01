@@ -6,11 +6,11 @@ words: [lon, tawa, tan, kepeken, sama, kiwen, poki, kon, pana]
 patterns:
   prepositions:
     name: "lon, tawa, tan, kepeken, sama"
-    about: "These come after the verb, with no e: mi moku lon tomo (I eat at house), I eat at home; mi moku kepeken ilo (I eat using tool). lon is at or in, tawa to or for, tan from or because of, kepeken using, and sama like."
+    about: "These come after the verb, with no e: mi moku lon tomo (I eat in house), I eat in the house; mi moku kepeken ilo (I eat using tool). lon is at or in, tawa to or for, tan from or because of, kepeken using, and sama like."
     after: [e]
   prep-verb:
     name: As the verb itself
-    about: "lon, tawa and the rest can be the verb: mi lon tomo (I at house), I'm at home; ona li tawa ma, she's going to the country. As a verb, tawa is to go."
+    about: "lon, tawa and the rest can be the verb: mi lon tomo (I in house), I'm in the house; ona li tawa ma, they're going to the land. As a verb, tawa is to go."
     after: [prepositions]
   tawa-feel:
     name: "pona tawa mi: I like it"
@@ -180,7 +180,7 @@ sentences:
 
   - id: mi-wile-e-kon
     sentence: mi wile e kon
-    natural: I need air.
+    natural: I want air.
     literal: [I, want, air]
     gap: { word: kon, options: [kon, telo, moku] }
     wrong: [mi wile kon]
