@@ -1,7 +1,7 @@
 // Made by npm run build from course/. Don't edit it here.
 export default {
   "name": "Toki Pona",
-  "units": [
+  "chapters": [
     {
       "number": 1,
       "title": "First sentences",
@@ -4004,687 +4004,687 @@ export default {
     {
       "word": "a",
       "gloss": "ah, oh, ha (adds emotion or emphasis)",
-      "unit": 11
+      "chapter": 11
     },
     {
       "word": "akesi",
       "gloss": "reptile, amphibian",
-      "unit": 13
+      "chapter": 13
     },
     {
       "word": "ala",
       "gloss": "not, no, nothing; zero",
-      "unit": 5
+      "chapter": 5
     },
     {
       "word": "alasa",
       "gloss": "to search, to hunt; to try to",
-      "unit": 6
+      "chapter": 6
     },
     {
       "word": "ale",
       "gloss": "all, every, everything; a hundred (also said ali)",
-      "unit": 12
+      "chapter": 12
     },
     {
       "word": "anpa",
       "gloss": "bottom, below, down; humble, defeated",
-      "unit": 8
+      "chapter": 8
     },
     {
       "word": "ante",
       "gloss": "different, other; to change",
-      "unit": 9
+      "chapter": 9
     },
     {
       "word": "anu",
       "gloss": "or",
-      "unit": 11
+      "chapter": 11
     },
     {
       "word": "awen",
       "gloss": "to stay, to wait, to keep; to continue to",
-      "unit": 6
+      "chapter": 6
     },
     {
       "word": "e",
       "gloss": "marks the object (what the action is done to)",
-      "unit": 2
+      "chapter": 2
     },
     {
       "word": "en",
       "gloss": "and (joins subjects)",
-      "unit": 11
+      "chapter": 11
     },
     {
       "word": "epiku",
       "gloss": "epic, cool, awesome",
-      "unit": 17
+      "chapter": 17
     },
     {
       "word": "esun",
       "gloss": "shop, market; to trade, to buy, to sell",
-      "unit": 15
+      "chapter": 15
     },
     {
       "word": "ijo",
       "gloss": "something, thing, stuff, object",
-      "unit": 2
+      "chapter": 2
     },
     {
       "word": "ike",
       "gloss": "bad, unpleasant, harmful",
-      "unit": 3
+      "chapter": 3
     },
     {
       "word": "ilo",
       "gloss": "tool, machine, device",
-      "unit": 2
+      "chapter": 2
     },
     {
       "word": "insa",
       "gloss": "inside, middle, between",
-      "unit": 8
+      "chapter": 8
     },
     {
       "word": "jaki",
       "gloss": "dirty, gross, disgusting, toxic",
-      "unit": 3
+      "chapter": 3
     },
     {
       "word": "jan",
       "gloss": "person, people, somebody",
-      "unit": 1
+      "chapter": 1
     },
     {
       "word": "jasima",
       "gloss": "to reflect, to mirror, to echo",
-      "unit": 17
+      "chapter": 17
     },
     {
       "word": "jelo",
       "gloss": "yellow",
-      "unit": 14
+      "chapter": 14
     },
     {
       "word": "jo",
       "gloss": "to have, to hold, to carry, to contain",
-      "unit": 2
+      "chapter": 2
     },
     {
       "word": "kala",
       "gloss": "fish, sea creature",
-      "unit": 13
+      "chapter": 13
     },
     {
       "word": "kalama",
       "gloss": "sound, noise; to make a sound",
-      "unit": 16
+      "chapter": 16
     },
     {
       "word": "kama",
       "gloss": "to come, to arrive; future; to become",
-      "unit": 6
+      "chapter": 6
     },
     {
       "word": "kasi",
       "gloss": "plant, leaf, herb",
-      "unit": 13
+      "chapter": 13
     },
     {
       "word": "ken",
       "gloss": "can, may, to be able to; possibility",
-      "unit": 6
+      "chapter": 6
     },
     {
       "word": "kepeken",
       "gloss": "using, with (a tool)",
-      "unit": 7
+      "chapter": 7
     },
     {
       "word": "kijetesantakalu",
       "gloss": "raccoon and its relatives",
-      "unit": 13
+      "chapter": 13
     },
     {
       "word": "kili",
       "gloss": "fruit, vegetable",
-      "unit": 2
+      "chapter": 2
     },
     {
       "word": "kin",
       "gloss": "too, also, indeed",
-      "unit": 10
+      "chapter": 10
     },
     {
       "word": "kipisi",
       "gloss": "to cut, to split; slice, piece",
-      "unit": 12
+      "chapter": 12
     },
     {
       "word": "kiwen",
       "gloss": "rock, stone, metal — hard things",
-      "unit": 7
+      "chapter": 7
     },
     {
       "word": "ko",
       "gloss": "sand, paste, powder, goo, clay",
-      "unit": 15
+      "chapter": 15
     },
     {
       "word": "kokosila",
       "gloss": "to speak another language where Toki Pona fits better",
-      "unit": 17
+      "chapter": 17
     },
     {
       "word": "kon",
       "gloss": "air, wind, breath; spirit, essence",
-      "unit": 7
+      "chapter": 7
     },
     {
       "word": "ku",
       "gloss": "the Toki Pona Dictionary (the book)",
-      "unit": 17
+      "chapter": 17
     },
     {
       "word": "kule",
       "gloss": "colour; kind, category",
-      "unit": 14
+      "chapter": 14
     },
     {
       "word": "kulupu",
       "gloss": "group, community, team",
-      "unit": 9
+      "chapter": 9
     },
     {
       "word": "kute",
       "gloss": "ear; to hear, to listen",
-      "unit": 16
+      "chapter": 16
     },
     {
       "word": "la",
       "gloss": "sets the scene (marks what comes before it as the context)",
-      "unit": 10
+      "chapter": 10
     },
     {
       "word": "lanpan",
       "gloss": "to take, to grab, to steal",
-      "unit": 17
+      "chapter": 17
     },
     {
       "word": "lape",
       "gloss": "to sleep, to rest",
-      "unit": 5
+      "chapter": 5
     },
     {
       "word": "laso",
       "gloss": "blue, green",
-      "unit": 14
+      "chapter": 14
     },
     {
       "word": "lawa",
       "gloss": "head, mind; to lead, to control; rule",
-      "unit": 3
+      "chapter": 3
     },
     {
       "word": "leko",
       "gloss": "square, block, cube; stairs",
-      "unit": 14
+      "chapter": 14
     },
     {
       "word": "len",
       "gloss": "clothes, cloth; hidden, private",
-      "unit": 4
+      "chapter": 4
     },
     {
       "word": "lete",
       "gloss": "cold, cool; raw",
-      "unit": 10
+      "chapter": 10
     },
     {
       "word": "li",
       "gloss": "says what the subject is or does (goes between them)",
-      "unit": 1
+      "chapter": 1
     },
     {
       "word": "lili",
       "gloss": "small, little, young; few",
-      "unit": 3
+      "chapter": 3
     },
     {
       "word": "linja",
       "gloss": "line, rope, string, hair",
-      "unit": 14
+      "chapter": 14
     },
     {
       "word": "lipu",
       "gloss": "book, paper, page, card, website",
-      "unit": 9
+      "chapter": 9
     },
     {
       "word": "loje",
       "gloss": "red, pink",
-      "unit": 14
+      "chapter": 14
     },
     {
       "word": "lon",
       "gloss": "at, in, on; real, true, existing",
-      "unit": 7
+      "chapter": 7
     },
     {
       "word": "luka",
       "gloss": "hand, arm; to touch; five",
-      "unit": 12
+      "chapter": 12
     },
     {
       "word": "lukin",
       "gloss": "to see, to look, to read; eye; to try to",
-      "unit": 2
+      "chapter": 2
     },
     {
       "word": "lupa",
       "gloss": "door, hole, window",
-      "unit": 8
+      "chapter": 8
     },
     {
       "word": "ma",
       "gloss": "land, earth, country, outdoors",
-      "unit": 2
+      "chapter": 2
     },
     {
       "word": "mama",
       "gloss": "parent, mother, father; creator, caretaker",
-      "unit": 4
+      "chapter": 4
     },
     {
       "word": "mani",
       "gloss": "money, something valuable",
-      "unit": 15
+      "chapter": 15
     },
     {
       "word": "meli",
       "gloss": "woman, female",
-      "unit": 4
+      "chapter": 4
     },
     {
       "word": "meso",
       "gloss": "so-so, average, middle",
-      "unit": 17
+      "chapter": 17
     },
     {
       "word": "mi",
       "gloss": "I, me, we",
-      "unit": 1
+      "chapter": 1
     },
     {
       "word": "mije",
       "gloss": "man, male",
-      "unit": 4
+      "chapter": 4
     },
     {
       "word": "misikeke",
       "gloss": "medicine, therapy, healing",
-      "unit": 16
+      "chapter": 16
     },
     {
       "word": "moku",
       "gloss": "food; to eat",
-      "unit": 1
+      "chapter": 1
     },
     {
       "word": "moli",
       "gloss": "dead, death; to die, to kill",
-      "unit": 16
+      "chapter": 16
     },
     {
       "word": "monsi",
       "gloss": "back, behind",
-      "unit": 8
+      "chapter": 8
     },
     {
       "word": "monsuta",
       "gloss": "fear; scary, monster",
-      "unit": 17
+      "chapter": 17
     },
     {
       "word": "mu",
       "gloss": "moo, woof, tweet (any animal noise)",
-      "unit": 13
+      "chapter": 13
     },
     {
       "word": "mun",
       "gloss": "moon, star, night-sky object",
-      "unit": 10
+      "chapter": 10
     },
     {
       "word": "musi",
       "gloss": "fun, game, art; to play",
-      "unit": 5
+      "chapter": 5
     },
     {
       "word": "mute",
       "gloss": "many, very, a lot; twenty",
-      "unit": 3
+      "chapter": 3
     },
     {
       "word": "n",
       "gloss": "hm, um (while thinking)",
-      "unit": 11
+      "chapter": 11
     },
     {
       "word": "namako",
       "gloss": "spice, decoration; extra",
-      "unit": 15
+      "chapter": 15
     },
     {
       "word": "nanpa",
       "gloss": "number; (makes an ordinal, as in nanpa wan, first)",
-      "unit": 12
+      "chapter": 12
     },
     {
       "word": "nasa",
       "gloss": "strange, silly, weird; drunk",
-      "unit": 4
+      "chapter": 4
     },
     {
       "word": "nasin",
       "gloss": "way, road, path; method, custom",
-      "unit": 9
+      "chapter": 9
     },
     {
       "word": "nena",
       "gloss": "bump, hill, nose, button",
-      "unit": 16
+      "chapter": 16
     },
     {
       "word": "ni",
       "gloss": "this, that",
-      "unit": 4
+      "chapter": 4
     },
     {
       "word": "nimi",
       "gloss": "name, word",
-      "unit": 9
+      "chapter": 9
     },
     {
       "word": "noka",
       "gloss": "leg, foot",
-      "unit": 8
+      "chapter": 8
     },
     {
       "word": "o",
       "gloss": "hey; should (calls someone, or says what should happen)",
-      "unit": 11
+      "chapter": 11
     },
     {
       "word": "oko",
       "gloss": "eye; to see (like lukin)",
-      "unit": 16
+      "chapter": 16
     },
     {
       "word": "olin",
       "gloss": "to love; love",
-      "unit": 11
+      "chapter": 11
     },
     {
       "word": "ona",
       "gloss": "they, she, he, it",
-      "unit": 1
+      "chapter": 1
     },
     {
       "word": "open",
       "gloss": "to open, to start, to turn on",
-      "unit": 6
+      "chapter": 6
     },
     {
       "word": "pakala",
       "gloss": "broken, damaged; mistake; to break",
-      "unit": 2
+      "chapter": 2
     },
     {
       "word": "pali",
       "gloss": "to work, to make, to do; work",
-      "unit": 5
+      "chapter": 5
     },
     {
       "word": "palisa",
       "gloss": "stick, rod, long hard thing",
-      "unit": 14
+      "chapter": 14
     },
     {
       "word": "pan",
       "gloss": "bread, grain, rice, pasta",
-      "unit": 15
+      "chapter": 15
     },
     {
       "word": "pana",
       "gloss": "to give, to send, to put",
-      "unit": 7
+      "chapter": 7
     },
     {
       "word": "pi",
       "gloss": "of (groups the describing words after it)",
-      "unit": 9
+      "chapter": 9
     },
     {
       "word": "pilin",
       "gloss": "feeling, heart; to feel, to think",
-      "unit": 11
+      "chapter": 11
     },
     {
       "word": "pimeja",
       "gloss": "dark, black",
-      "unit": 14
+      "chapter": 14
     },
     {
       "word": "pini",
       "gloss": "finished, past; end; to stop",
-      "unit": 6
+      "chapter": 6
     },
     {
       "word": "pipi",
       "gloss": "bug, insect, spider",
-      "unit": 13
+      "chapter": 13
     },
     {
       "word": "poka",
       "gloss": "side, next to; hip",
-      "unit": 8
+      "chapter": 8
     },
     {
       "word": "poki",
       "gloss": "box, cup, bag, container",
-      "unit": 7
+      "chapter": 7
     },
     {
       "word": "pona",
       "gloss": "good, simple, nice, correct, right",
-      "unit": 1
+      "chapter": 1
     },
     {
       "word": "pu",
       "gloss": "the first Toki Pona book (Toki Pona, The Language of Good)",
-      "unit": 17
+      "chapter": 17
     },
     {
       "word": "sama",
       "gloss": "same, similar; like, as; each other",
-      "unit": 7
+      "chapter": 7
     },
     {
       "word": "seli",
       "gloss": "hot, warm; fire, heat",
-      "unit": 4
+      "chapter": 4
     },
     {
       "word": "selo",
       "gloss": "skin, shell, outer layer",
-      "unit": 16
+      "chapter": 16
     },
     {
       "word": "seme",
       "gloss": "what? which? who?",
-      "unit": 5
+      "chapter": 5
     },
     {
       "word": "sewi",
       "gloss": "high, above, up; holy, divine",
-      "unit": 3
+      "chapter": 3
     },
     {
       "word": "sijelo",
       "gloss": "body",
-      "unit": 8
+      "chapter": 8
     },
     {
       "word": "sike",
       "gloss": "ball, circle, wheel; round; cycle",
-      "unit": 14
+      "chapter": 14
     },
     {
       "word": "sin",
       "gloss": "new, fresh; again",
-      "unit": 10
+      "chapter": 10
     },
     {
       "word": "sina",
       "gloss": "you",
-      "unit": 1
+      "chapter": 1
     },
     {
       "word": "sinpin",
       "gloss": "front, face, wall",
-      "unit": 8
+      "chapter": 8
     },
     {
       "word": "sitelen",
       "gloss": "writing, picture, symbol; to write, to draw",
-      "unit": 9
+      "chapter": 9
     },
     {
       "word": "soko",
       "gloss": "mushroom, fungus",
-      "unit": 13
+      "chapter": 13
     },
     {
       "word": "sona",
       "gloss": "to know; knowledge; to know how to",
-      "unit": 5
+      "chapter": 5
     },
     {
       "word": "soweli",
       "gloss": "animal, land mammal",
-      "unit": 13
+      "chapter": 13
     },
     {
       "word": "suli",
       "gloss": "big, tall, long, adult, important",
-      "unit": 1
+      "chapter": 1
     },
     {
       "word": "suno",
       "gloss": "sun, light; to shine, bright",
-      "unit": 1
+      "chapter": 1
     },
     {
       "word": "supa",
       "gloss": "table, bed, floor, flat surface",
-      "unit": 15
+      "chapter": 15
     },
     {
       "word": "suwi",
       "gloss": "sweet, cute",
-      "unit": 15
+      "chapter": 15
     },
     {
       "word": "tan",
       "gloss": "from, because of; cause",
-      "unit": 7
+      "chapter": 7
     },
     {
       "word": "taso",
       "gloss": "only; but",
-      "unit": 10
+      "chapter": 10
     },
     {
       "word": "tawa",
       "gloss": "to, towards, for; to go, to move",
-      "unit": 7
+      "chapter": 7
     },
     {
       "word": "telo",
       "gloss": "water, liquid, juice, sauce; lake",
-      "unit": 1
+      "chapter": 1
     },
     {
       "word": "tenpo",
       "gloss": "time, moment",
-      "unit": 10
+      "chapter": 10
     },
     {
       "word": "toki",
       "gloss": "to talk, to say; language; hello",
-      "unit": 4
+      "chapter": 4
     },
     {
       "word": "tomo",
       "gloss": "house, room, building",
-      "unit": 3
+      "chapter": 3
     },
     {
       "word": "tonsi",
       "gloss": "nonbinary, trans, gender-nonconforming",
-      "unit": 4
+      "chapter": 4
     },
     {
       "word": "tu",
       "gloss": "two; to split",
-      "unit": 12
+      "chapter": 12
     },
     {
       "word": "unpa",
       "gloss": "sex",
-      "unit": 16
+      "chapter": 16
     },
     {
       "word": "uta",
       "gloss": "mouth, lips",
-      "unit": 16
+      "chapter": 16
     },
     {
       "word": "utala",
       "gloss": "fight, battle; to compete, to struggle",
-      "unit": 3
+      "chapter": 3
     },
     {
       "word": "walo",
       "gloss": "white, light-coloured",
-      "unit": 14
+      "chapter": 14
     },
     {
       "word": "wan",
       "gloss": "one; to join",
-      "unit": 12
+      "chapter": 12
     },
     {
       "word": "waso",
       "gloss": "bird",
-      "unit": 13
+      "chapter": 13
     },
     {
       "word": "wawa",
       "gloss": "strong, powerful; energy",
-      "unit": 5
+      "chapter": 5
     },
     {
       "word": "weka",
       "gloss": "away, absent; to remove",
-      "unit": 15
+      "chapter": 15
     },
     {
       "word": "wile",
       "gloss": "to want, to need; to want to",
-      "unit": 2
+      "chapter": 2
     }
   ]
 };

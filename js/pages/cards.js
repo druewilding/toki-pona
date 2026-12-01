@@ -1,21 +1,21 @@
-// Flashcards for a unit's words or its sentences. Tap the card (or press space) to turn it over; arrow keys move.
-import { el, render, segmented, shuffle, store, stored, tp, unitFromUrl, unitName } from "../site.js";
+// Flashcards for a chapter's words or its sentences. Tap the card (or press space) to turn it over; arrow keys move.
+import { chapterFromUrl, chapterName, el, render, segmented, shuffle, store, stored, tp } from "../site.js";
 
 const FRONT_KEY = "toki-pona.cards.front";
 const FRONTS = ["tok", "en", "mix"];
 const params = new URLSearchParams(location.search);
-const unit = unitFromUrl();
+const chapter = chapterFromUrl();
 const deck = params.get("deck") === "sentences" ? "sentences" : "words";
 
-if (!unit) location.replace("./");
+if (!chapter) location.replace("./");
 else {
   const name = deck === "words" ? "Practise words" : "Practise sentences";
-  document.title = `${name} · ${unitName(unit)} · Learn Toki Pona`;
+  document.title = `${name} · ${chapterName(chapter)} · Learn Toki Pona`;
 
   const cards =
     deck === "words"
-      ? unit.words.map(({ word, gloss }) => ({ tokiPona: word, english: gloss }))
-      : unit.sentences.map((s) => ({ tokiPona: s.sentence, english: s.natural, literal: s.literal.join(" · ") }));
+      ? chapter.words.map(({ word, gloss }) => ({ tokiPona: word, english: gloss }))
+      : chapter.sentences.map((s) => ({ tokiPona: s.sentence, english: s.natural, literal: s.literal.join(" · ") }));
 
   let order = shuffle(cards);
   let index = 0;
@@ -101,14 +101,14 @@ else {
   });
 
   render(
-    [["Learn", "./"], [`Unit ${unit.number}`, `unit?unit=${unit.number}`], [name]],
+    [["Learn", "./"], [`Chapter ${chapter.number}`, `learn?chapter=${chapter.number}`], [name]],
     el(
       "section",
       { class: "klods-stack klods-stack--gap-5" },
       el(
         "div",
         { class: "klods-stack klods-stack--gap-3 klods-text-center" },
-        el("h1", {}, unitName(unit)),
+        el("h1", {}, chapterName(chapter)),
         el(
           "div",
           { class: "klods-cluster", style: "justify-content: center" },

@@ -15,11 +15,11 @@ import {
 
 const course = loadCourse();
 
-/** A small course of its own, with one unit, for planting mistakes in. */
+/** A small course of its own, with one chapter, for planting mistakes in. */
 function tiny(sentence = {}) {
   return {
     pack: { words: { mi: "I", moku: "eat", li: "marks what the subject does", jan: "person", pona: "good" } },
-    units: [
+    chapters: [
       {
         number: 1,
         file: "01-test.yml",
@@ -117,14 +117,14 @@ test("a wrong version that's the sentence itself is caught", () => {
   assert.ok(checkCourse(tiny({ wrong: ["Jan li moku"] })).some((p) => p.includes("the sentence itself")));
 });
 
-test("a pattern no unit declares is caught", () => {
+test("a pattern no chapter declares is caught", () => {
   assert.ok(checkCourse(tiny({ patterns: ["e"] })).some((p) => p.includes('"e" isn\'t declared')));
 });
 
 test("a word taught twice is caught", () => {
   const twice = tiny();
-  twice.units.push({ number: 2, file: "02-test.yml", title: "Again", words: ["mi"], sentences: [] });
-  assert.ok(checkCourse(twice).some((p) => p.includes("already taught in unit 1")));
+  twice.chapters.push({ number: 2, file: "02-test.yml", title: "Again", words: ["mi"], sentences: [] });
+  assert.ok(checkCourse(twice).some((p) => p.includes("already taught in chapter 1")));
 });
 
 test("a full stop at the end is caught", () => {
@@ -154,7 +154,7 @@ test("each word is its own dictionary form, and a name has none", () => {
 
 test("only taught words go to Lexicommons", () => {
   const pack = lexicommonsPack(course);
-  const taught = course.units.flatMap((unit) => unit.words);
+  const taught = course.chapters.flatMap((chapter) => chapter.words);
   assert.deepEqual(Object.keys(pack.words).sort(), [...taught].sort());
 });
 

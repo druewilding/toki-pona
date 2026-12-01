@@ -5,20 +5,20 @@ import yaml from "js-yaml";
 
 export const COURSE_DIR = new URL("../course/", import.meta.url).pathname;
 
-/** The pack file and every unit, in file-name order. */
+/** The pack file and every chapter, in file-name order. */
 export function loadCourse(dir = COURSE_DIR) {
   const pack = yaml.load(readFileSync(join(dir, "pack.yml"), "utf8"));
-  const unitsDir = join(dir, "units");
-  const units = readdirSync(unitsDir)
+  const chaptersDir = join(dir, "chapters");
+  const chapters = readdirSync(chaptersDir)
     .filter((file) => file.endsWith(".yml"))
     .sort()
     .map((file, index) => ({
       number: index + 1,
       slug: basename(file, ".yml").replace(/^\d+-/, ""),
       file,
-      ...yaml.load(readFileSync(join(unitsDir, file), "utf8")),
+      ...yaml.load(readFileSync(join(chaptersDir, file), "utf8")),
     }));
-  return { pack, units };
+  return { pack, chapters };
 }
 
 /** A sentence's words as written, without the punctuation around them. */
@@ -33,10 +33,10 @@ export function wordsOf(sentence) {
 export const isName = (word) => /^\p{Lu}/u.test(word);
 
 /** Every problem with the course, as "where: what" lines. An empty list means it's ready. */
-export function checkCourse({ pack, units }) {
+export function checkCourse({ pack, chapters }) {
   const problems = [];
   const dictionary = pack.words ?? {};
-  const taught = new Map(); // word → unit number
+  const taught = new Map(); // word → chapter number
   const patterns = new Set();
   const ids = new Map(); // id → where
 
@@ -50,25 +50,26 @@ export function checkCourse({ pack, units }) {
       );
   }
 
-  for (const unit of units) {
-    const at = unit.file;
-    if (!unit.title) problems.push(`${at}: needs a title`);
-    for (const word of unit.words ?? []) {
+  for (const chapter of chapters) {
+    const at = chapter.file;
+    if (!chapter.title) problems.push(`${at}: needs a title`);
+    for (const word of chapter.words ?? []) {
       if (!(word in dictionary)) problems.push(`${at} words: "${word}" isn't in pack.yml's words`);
-      else if (taught.has(word)) problems.push(`${at} words: "${word}" is already taught in unit ${taught.get(word)}`);
-      else taught.set(word, unit.number);
+      else if (taught.has(word))
+        problems.push(`${at} words: "${word}" is already taught in chapter ${taught.get(word)}`);
+      else taught.set(word, chapter.number);
     }
-    for (const [id, pattern] of Object.entries(unit.patterns ?? {})) {
-      if (patterns.has(id)) problems.push(`${at} patterns.${id}: already declared by an earlier unit`);
+    for (const [id, pattern] of Object.entries(chapter.patterns ?? {})) {
+      if (patterns.has(id)) problems.push(`${at} patterns.${id}: already declared by an earlier chapter`);
       if (!pattern?.name || !pattern?.about) problems.push(`${at} patterns.${id}: needs a name and an about`);
       for (const before of pattern?.after ?? []) {
-        if (!patterns.has(before) && !(before in (unit.patterns ?? {})))
+        if (!patterns.has(before) && !(before in (chapter.patterns ?? {})))
           problems.push(`${at} patterns.${id}: after "${before}", which isn't declared`);
       }
       patterns.add(id);
     }
 
-    (unit.sentences ?? []).forEach((item, index) => {
+    (chapter.sentences ?? []).forEach((item, index) => {
       const where = `${at} sentences[${index}]${item?.id ? ` (${item.id})` : ""}`;
       for (const field of ["id", "sentence", "natural", "literal", "gap", "wrong", "patterns"]) {
         if (item?.[field] === undefined) problems.push(`${where}: needs ${field}`);
@@ -83,7 +84,7 @@ export function checkCourse({ pack, units }) {
         if (isName(word)) continue;
         if (!(word in dictionary)) problems.push(`${where}: "${word}" isn't one of the 137 words`);
         else if (!taught.has(word))
-          problems.push(`${where}: "${word}" isn't taught yet (add it to a unit's words, this one or earlier)`);
+          problems.push(`${where}: "${word}" isn't taught yet (add it to a chapter's words, this one or earlier)`);
       }
 
       const gap = item.gap ?? {};
@@ -110,7 +111,7 @@ export function checkCourse({ pack, units }) {
 
       for (const id of item.patterns ?? []) {
         if (!patterns.has(id))
-          problems.push(`${where}: the pattern "${id}" isn't declared in this unit or an earlier one`);
+          problems.push(`${where}: the pattern "${id}" isn't declared in this chapter or an earlier one`);
       }
       if ((item.patterns ?? []).length > 4) problems.push(`${where}: 4 patterns at most`);
     });
@@ -119,25 +120,25 @@ export function checkCourse({ pack, units }) {
 }
 
 /** What the flashcard site shows: js/data/course.js. */
-export function siteData({ pack, units }) {
+export function siteData({ pack, chapters }) {
   const taughtIn = {};
-  for (const unit of units) for (const word of unit.words ?? []) taughtIn[word] = unit.number;
+  for (const chapter of chapters) for (const word of chapter.words ?? []) taughtIn[word] = chapter.number;
   return {
     name: pack.name,
-    units: units.map((unit) => ({
-      number: unit.number,
-      title: unit.title,
-      about: unit.about ?? "",
-      words: (unit.words ?? []).map((word) => ({ word, gloss: pack.words[word] })),
-      patterns: Object.entries(unit.patterns ?? {}).map(([id, { name, about }]) => ({ id, name, about })),
-      sentences: (unit.sentences ?? []).map(({ id, sentence, natural, literal }) => ({
+    chapters: chapters.map((chapter) => ({
+      number: chapter.number,
+      title: chapter.title,
+      about: chapter.about ?? "",
+      words: (chapter.words ?? []).map((word) => ({ word, gloss: pack.words[word] })),
+      patterns: Object.entries(chapter.patterns ?? {}).map(([id, { name, about }]) => ({ id, name, about })),
+      sentences: (chapter.sentences ?? []).map(({ id, sentence, natural, literal }) => ({
         id,
         sentence,
         natural,
         literal,
       })),
     })),
-    dictionary: Object.entries(pack.words).map(([word, gloss]) => ({ word, gloss, unit: taughtIn[word] ?? null })),
+    dictionary: Object.entries(pack.words).map(([word, gloss]) => ({ word, gloss, chapter: taughtIn[word] ?? null })),
   };
 }
 
@@ -186,15 +187,15 @@ export function gapAsWritten(sentence, gap) {
   return { ...gap, options: gap.options.map((option) => `${before}${option}${after}`) };
 }
 
-/** The whole pack as Lexicommons takes it: only the words units teach, and every unit's patterns. */
-export function lexicommonsPack({ pack, units }) {
+/** The whole pack as Lexicommons takes it: only the words chapters teach, and every chapter's patterns. */
+export function lexicommonsPack({ pack, chapters }) {
   const words = {};
   const patterns = {};
   const items = [];
-  for (const unit of units) {
-    for (const word of unit.words ?? []) words[word] = pack.words[word];
-    Object.assign(patterns, unit.patterns ?? {});
-    for (const item of unit.sentences ?? []) items.push(lexicommonsItem(item));
+  for (const chapter of chapters) {
+    for (const word of chapter.words ?? []) words[word] = pack.words[word];
+    Object.assign(patterns, chapter.patterns ?? {});
+    for (const item of chapter.sentences ?? []) items.push(lexicommonsItem(item));
   }
   return {
     pack_id: pack.pack_id,

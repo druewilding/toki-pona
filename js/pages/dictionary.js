@@ -1,12 +1,12 @@
-// Every word of the course. Each card links to the unit that teaches it.
+// Every word of the course. Each card links to the chapter that teaches it.
 import { course, el, render, tp } from "../site.js";
 
 const grid = el("div", { class: "tile-grid tile-grid--words" });
 
 function tile(entry) {
   const content = [tp(entry.word, { size: "lg" }), el("span", { class: "tile__english klods-muted" }, entry.gloss)];
-  return entry.unit
-    ? el("a", { class: "tile", href: `unit?unit=${entry.unit}`, title: `Unit ${entry.unit}` }, content)
+  return entry.chapter
+    ? el("a", { class: "tile", href: `learn?chapter=${entry.chapter}`, title: `Chapter ${entry.chapter}` }, content)
     : el("div", { class: "tile" }, content);
 }
 
@@ -27,7 +27,7 @@ render(
     el(
       "p",
       { class: "klods-lead" },
-      `All ${course.dictionary.length} words of Toki Pona. Click a word to practise it in its unit.`
+      `All ${course.dictionary.length} words of Toki Pona. Click a word to practise it in its chapter.`
     ),
     el("input", {
       class: "klods-input",
