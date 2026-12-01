@@ -40,7 +40,7 @@ else {
 
     el(
       "div",
-      { class: "unit-columns" },
+      { class: "klods-stack klods-stack--gap-6" },
       el(
         "section",
         { class: "klods-stack klods-stack--gap-4" },

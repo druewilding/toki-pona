@@ -128,19 +128,6 @@ a.unit-card:focus-visible {
   gap: var(--klods-space-4);
 }
 
-/* ── Unit page: a narrow column of words beside the sentences, when there's room ───────────── */
-.unit-columns {
-  display: grid;
-  gap: var(--klods-space-6);
-  align-items: start;
-}
-
-@media (min-width: 960px) {
-  .unit-columns {
-    grid-template-columns: 12rem 1fr;
-  }
-}
-
 /* ── Tiles: a word or a sentence, with its English ─────────────────────────────────────────── */
 .tile-grid {
   display: grid;
