@@ -23,7 +23,7 @@ render(
   el(
     "section",
     { class: "klods-stack klods-stack--gap-3" },
-    el("h1", {}, "Words"),
+    el("h1", {}, "Dictionary"),
     el(
       "p",
       { class: "klods-lead" },
