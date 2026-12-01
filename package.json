@@ -1,26 +1,27 @@
 {
   "name": "toki-pona",
   "version": "1.0.0",
-  "private": true,
   "description": "Learn Toki Pona: flashcards in sitelen pona, and the source of the Toki Pona course on Lexicommons",
+  "license": "ISC",
+  "author": "Drue Wilding",
   "type": "module",
   "scripts": {
     "build": "node scripts/build.mjs",
-    "test": "node --test \"test/**/*.test.mjs\"",
-    "lexicommons:check": "node scripts/lexicommons.mjs check",
-    "lexicommons:push": "node scripts/lexicommons.mjs push",
     "dev": "serve -l 8480 .",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
+    "lexicommons:check": "node scripts/lexicommons.mjs check",
+    "lexicommons:push": "node scripts/lexicommons.mjs push",
     "lint": "eslint --fix",
-    "lint:check": "eslint"
+    "lint:check": "eslint",
+    "package:lint": "npx npm-package-json-lint .",
+    "test": "node --test \"test/**/*.test.mjs\""
   },
-  "author": "Drue Wilding",
-  "license": "ISC",
   "devDependencies": {
     "eslint-config-plus-prettier": "6.0.0",
-    "js-yaml": "^4.1.0",
+    "js-yaml": "4.3.2",
     "serve": "14.2.8"
   },
+  "private": true,
   "prettier": "eslint-config-plus-prettier/prettier"
 }

@@ -1,0 +1,41 @@
+name: Code quality
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  code-quality:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Check package linting
+        run: npm run package:lint
+
+      - name: Check code linting
+        run: npm run lint:check
+
+      - name: Check formatting
+        run: npm run format:check
+
+      - name: Run tests
+        run: npm test
+
+      # The build checks the course (every word taught, every gap right, nothing Lexicommons would show blank)
+      # and writes js/data/course.js. GitHub Pages serves what's committed, so it must match the course.
+      - name: Check the course and that js/data/course.js is built from it
+        run: |
+          npm run build
+          git diff --exit-code js/data/course.js || (echo "::error::js/data/course.js is out of date: run npm run build and commit it" && exit 1)

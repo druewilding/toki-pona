@@ -1,0 +1,57 @@
+name: Deploy please
+
+# Puts the latest release of the site on GitHub Pages.
+#
+# Only releases go live. Merging to main doesn't deploy anything until
+# release please makes a release of it.
+
+on:
+  release:
+    types: [created]
+  workflow_dispatch: # deploys the latest release again
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# One deployment at a time, and never cut one off halfway
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      # A release deploys itself. Running it by hand deploys the latest
+      # release again, never what's on main.
+      - name: Find the latest release
+        id: latest
+        if: github.event_name != 'release'
+        run: echo "tag=$(gh release view --json tagName --jq .tagName)" >> "$GITHUB_OUTPUT"
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+
+      - name: Check out the release
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.release.tag_name || steps.latest.outputs.tag }}
+
+      # The site is served as it is: js/data/course.js is committed, built from course/.
+      - name: Set up Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload the site
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: .
+
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4
