@@ -12,7 +12,7 @@ patterns:
 sentences:
   - id: mi-moku-e-pan
     sentence: mi moku e pan
-    natural: I'm eating bread.
+    natural: I'm eating bread
     literal: [I, eat, bread]
     gap: { word: pan, options: [pan, kili, kala] }
     wrong: [mi moku pan]
@@ -20,7 +20,7 @@ sentences:
 
   - id: pan-ni-li-seli
     sentence: pan ni li seli
-    natural: This bread is hot.
+    natural: This bread is hot
     literal: [bread this, hot]
     gap: { word: pan, options: [pan, ko, telo] }
     wrong: [ni pan li seli]
@@ -28,7 +28,7 @@ sentences:
 
   - id: kili-ni-li-suwi
     sentence: kili ni li suwi
-    natural: This fruit is sweet.
+    natural: This fruit is sweet
     literal: [fruit this, sweet]
     gap: { word: suwi, options: [suwi, jaki, lete] }
     wrong: [kili ni suwi]
@@ -36,7 +36,7 @@ sentences:
 
   - id: soweli-lili-li-suwi
     sentence: soweli lili li suwi
-    natural: The small animal is sweet.
+    natural: The small animal is sweet
     literal: [animal small, sweet]
     gap: { word: suwi, options: [suwi, wawa, jaki] }
     wrong: [lili soweli li suwi]
@@ -44,7 +44,7 @@ sentences:
 
   - id: moku-li-lon-supa
     sentence: moku li lon supa
-    natural: The food is on the table.
+    natural: The food is on the table
     literal: [food, on, table]
     gap: { word: supa, options: [supa, poki, lupa] }
     wrong: [moku li lon e supa]
@@ -52,7 +52,7 @@ sentences:
 
   - id: supa-lape-mi-li-suli
     sentence: supa lape mi li suli
-    natural: My bed is big.
+    natural: My bed is big
     literal: [surface sleep my, big]
     gap: { word: supa, options: [supa, tomo, poki] }
     wrong: [mi supa lape li suli]
@@ -60,7 +60,7 @@ sentences:
 
   - id: ko-ni-li-jaki
     sentence: ko ni li jaki
-    natural: This sand is dirty.
+    natural: This sand is dirty
     literal: [sand this, dirty]
     gap: { word: ko, options: [ko, telo, pan] }
     wrong: [ni ko li jaki]
@@ -68,7 +68,7 @@ sentences:
 
   - id: jan-lili-li-musi-lon-ko
     sentence: jan lili li musi lon ko
-    natural: The child is playing in the sand.
+    natural: The child is playing in the sand
     literal: [person small, play, in, sand]
     gap: { word: ko, options: [ko, telo, kasi] }
     wrong: [jan lili li musi e lon ko]
@@ -76,7 +76,7 @@ sentences:
 
   - id: moku-ni-li-jo-e-namako-mute
     sentence: moku ni li jo e namako mute
-    natural: This food has lots of spice.
+    natural: This food has lots of spice
     literal: [food this, have, spice many]
     gap: { word: namako, options: [namako, ko, pan] }
     wrong: [moku ni li jo namako mute]
@@ -84,7 +84,7 @@ sentences:
 
   - id: mi-wile-e-namako
     sentence: mi wile e namako
-    natural: I want spice.
+    natural: I want spice
     literal: [I, want, spice]
     gap: { word: namako, options: [namako, pan, ko] }
     wrong: [mi wile namako]
@@ -92,7 +92,7 @@ sentences:
 
   - id: mi-tawa-esun
     sentence: mi tawa esun
-    natural: I'm going to the shop.
+    natural: I'm going to the shop
     literal: [I, go, shop]
     gap: { word: esun, options: [esun, tomo, nasin] }
     wrong: [mi tawa e esun]
@@ -100,7 +100,7 @@ sentences:
 
   - id: ona-li-esun-e-kili
     sentence: ona li esun e kili
-    natural: They sell fruit.
+    natural: They sell fruit
     literal: [they, sell, fruit]
     gap: { word: esun, options: [esun, moku, pana] }
     wrong: [ona li esun kili]
@@ -108,7 +108,7 @@ sentences:
 
   - id: mi-jo-ala-e-mani
     sentence: mi jo ala e mani
-    natural: I don't have money.
+    natural: I don't have money
     literal: [I, have, not, money]
     gap: { word: mani, options: [mani, moku, ilo] }
     wrong: [mi ala jo e mani]
@@ -116,7 +116,7 @@ sentences:
 
   - id: mani-mute-li-pona-ala
     sentence: mani mute li pona ala
-    natural: Lots of money isn't good.
+    natural: Lots of money isn't good
     literal: [money many, good, not]
     gap: { word: mani, options: [mani, moku, pali] }
     wrong: [mute mani li pona ala]
@@ -124,7 +124,7 @@ sentences:
 
   - id: mi-weka-e-jaki
     sentence: mi weka e jaki
-    natural: I'm removing the dirt.
+    natural: I'm removing the dirt
     literal: [I, remove, dirt]
     gap: { word: weka, options: [weka, pana, jo] }
     wrong: [mi weka jaki]
@@ -132,7 +132,7 @@ sentences:
 
   - id: jan-lawa-li-weka
     sentence: jan lawa li weka
-    natural: The leader is away.
+    natural: The leader is away
     literal: [person head, away]
     gap: { word: weka, options: [weka, lon, kama] }
     wrong: [jan lawa weka]
@@ -148,7 +148,7 @@ sentences:
 
   - id: jan-pona-mi-li-pona-lukin
     sentence: jan pona mi li pona lukin
-    natural: My friend is pretty.
+    natural: My friend is pretty
     literal: [person good my, good, to look at]
     gap: { word: pona, at: 4, options: [pona, ike, sin] }
     wrong: [jan pona mi li lukin pona]

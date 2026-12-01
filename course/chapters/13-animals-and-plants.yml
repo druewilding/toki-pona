@@ -12,7 +12,7 @@ patterns:
 sentences:
   - id: soweli-li-moku-e-kasi
     sentence: soweli li moku e kasi
-    natural: The animal eats plants.
+    natural: The animal eats plants
     literal: [animal, eat, plant]
     gap: { word: soweli, options: [soweli, waso, kala] }
     wrong: [soweli li moku kasi]
@@ -20,7 +20,7 @@ sentences:
 
   - id: soweli-mi-li-lape
     sentence: soweli mi li lape
-    natural: My animal is sleeping.
+    natural: My animal is sleeping
     literal: [animal my, sleep]
     gap: { word: soweli, options: [soweli, pipi, kala] }
     wrong: [mi soweli li lape]
@@ -28,7 +28,7 @@ sentences:
 
   - id: waso-li-tawa-lon-sewi
     sentence: waso li tawa lon sewi
-    natural: The bird moves in the sky.
+    natural: The bird moves in the sky
     literal: [bird, move, at, top]
     gap: { word: waso, options: [waso, kala, soweli] }
     wrong: [waso li tawa e sewi]
@@ -36,7 +36,7 @@ sentences:
 
   - id: waso-lili-li-pona-lukin
     sentence: waso lili li pona lukin
-    natural: The small bird is pretty.
+    natural: The small bird is pretty
     literal: [bird small, good, to look at]
     gap: { word: waso, options: [waso, pipi, akesi] }
     wrong: [lili waso li pona lukin]
@@ -44,7 +44,7 @@ sentences:
 
   - id: kala-li-lon-telo
     sentence: kala li lon telo
-    natural: The fish are in the water.
+    natural: The fish are in the water
     literal: [fish, in, water]
     gap: { word: kala, options: [kala, waso, soweli] }
     wrong: [kala li lon e telo]
@@ -52,7 +52,7 @@ sentences:
 
   - id: mi-moku-e-kala
     sentence: mi moku e kala
-    natural: I'm eating fish.
+    natural: I'm eating fish
     literal: [I, eat, fish]
     gap: { word: kala, options: [kala, kasi, soko] }
     wrong: [mi moku kala]
@@ -60,7 +60,7 @@ sentences:
 
   - id: pipi-li-ike-mute-tawa-mi
     sentence: pipi li ike mute tawa mi
-    natural: I really don't like bugs.
+    natural: I really don't like bugs
     literal: [bug, bad, very, to, me]
     gap: { word: pipi, options: [pipi, kala, waso] }
     wrong: [mi ike mute tawa pipi]
@@ -68,7 +68,7 @@ sentences:
 
   - id: pipi-li-lon-poka-mi
     sentence: pipi li lon poka mi
-    natural: The bug is next to me.
+    natural: The bug is next to me
     literal: [bug, at, side, of me]
     gap: { word: pipi, options: [pipi, akesi, kala] }
     wrong: [pipi li lon mi poka]
@@ -76,7 +76,7 @@ sentences:
 
   - id: akesi-li-lon-kiwen
     sentence: akesi li lon kiwen
-    natural: The reptile is on the rock.
+    natural: The reptile is on the rock
     literal: [reptile, on, rock]
     gap: { word: akesi, options: [akesi, pipi, waso] }
     wrong: [akesi li lon e kiwen]
@@ -84,7 +84,7 @@ sentences:
 
   - id: akesi-li-lete
     sentence: akesi li lete
-    natural: The reptile is cold.
+    natural: The reptile is cold
     literal: [reptile, cold]
     gap: { word: akesi, options: [akesi, soweli, kala] }
     wrong: [akesi lete]
@@ -92,7 +92,7 @@ sentences:
 
   - id: kasi-li-wile-e-telo
     sentence: kasi li wile e telo
-    natural: The plant wants water.
+    natural: The plant wants water
     literal: [plant, want, water]
     gap: { word: kasi, options: [kasi, soko, kili] }
     wrong: [kasi li wile telo]
@@ -100,7 +100,7 @@ sentences:
 
   - id: mi-lukin-e-kasi-suli
     sentence: mi lukin e kasi suli
-    natural: I see a big plant.
+    natural: I see a big plant
     literal: [I, see, plant big]
     gap: { word: kasi, options: [kasi, kiwen, soko] }
     wrong: [mi lukin e suli kasi]
@@ -108,7 +108,7 @@ sentences:
 
   - id: soko-li-lon-anpa-kasi
     sentence: soko li lon anpa kasi
-    natural: The mushroom is below the plant.
+    natural: The mushroom is below the plant
     literal: [mushroom, at, bottom, of plant]
     gap: { word: soko, options: [soko, kili, kasi] }
     wrong: [soko li lon kasi anpa]
@@ -116,7 +116,7 @@ sentences:
 
   - id: soko-ni-li-ike-tawa-moku
     sentence: soko ni li ike tawa moku
-    natural: This mushroom is bad to eat.
+    natural: This mushroom is bad to eat
     literal: [mushroom this, bad, for, eating]
     gap: { word: soko, options: [soko, kili, kala] }
     wrong: [ni soko li ike tawa moku]
@@ -124,7 +124,7 @@ sentences:
 
   - id: kijetesantakalu-li-alasa-e-moku
     sentence: kijetesantakalu li alasa e moku
-    natural: The raccoon is searching for food.
+    natural: The raccoon is searching for food
     literal: [raccoon, search, food]
     gap: { word: kijetesantakalu, options: [kijetesantakalu, soweli, waso] }
     wrong: [kijetesantakalu li alasa moku]
@@ -132,7 +132,7 @@ sentences:
 
   - id: kijetesantakalu-li-lon-tomo-mi
     sentence: kijetesantakalu li lon tomo mi
-    natural: The raccoon is in my house.
+    natural: The raccoon is in my house
     literal: [raccoon, in, house my]
     gap: { word: kijetesantakalu, options: [kijetesantakalu, akesi, kala] }
     wrong: [kijetesantakalu li lon mi tomo]
@@ -140,7 +140,7 @@ sentences:
 
   - id: soweli-li-mu
     sentence: soweli li mu
-    natural: The animal makes a noise.
+    natural: The animal makes a noise
     literal: [animal, make noise]
     gap: { word: mu, options: [mu, toki, moku] }
     wrong: [soweli mu]
@@ -148,7 +148,7 @@ sentences:
 
   - id: waso-li-mu
     sentence: waso li mu
-    natural: The bird makes a noise.
+    natural: The bird makes a noise
     literal: [bird, make noise]
     gap: { word: mu, options: [mu, lape, moku] }
     wrong: [mu li waso]

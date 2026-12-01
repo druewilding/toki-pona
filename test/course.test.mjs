@@ -30,7 +30,7 @@ function tiny(sentence = {}) {
           {
             id: "jan-li-moku",
             sentence: "jan li moku",
-            natural: "Someone eats.",
+            natural: "Someone eats",
             literal: ["person", "eat"],
             gap: { word: "jan", options: ["jan", "mi"] },
             wrong: ["jan moku"],
@@ -130,6 +130,8 @@ test("a word taught twice is caught", () => {
 test("a full stop at the end is caught", () => {
   assert.ok(checkCourse(tiny({ sentence: "jan li moku." })).some((p) => p.includes("no full stop")));
   assert.ok(checkCourse(tiny({ wrong: ["jan moku."] })).some((p) => p.includes("no full stop")));
+  assert.ok(checkCourse(tiny({ natural: "Someone eats." })).some((p) => p.includes("no full stop")));
+  assert.ok(!checkCourse(tiny({ natural: "Does someone eat?" })).some((p) => p.includes("no full stop")));
 });
 
 test("words lose the punctuation around them", () => {
@@ -166,7 +168,7 @@ test("a sentence as Lexicommons gives it back is the same as ours", () => {
     lemmas: { mi: "mi", moku: "moku" },
     literal: ["I", "eat"],
     english: null,
-    natural: "I eat.",
+    natural: "I eat",
     wrong: ["mi li moku"],
     gap: { word: "mi", options: ["mi", "sina", "ona"] },
     patterns: ["toki-pona.mi-sina"],
@@ -198,7 +200,7 @@ test("a sentence is the same when Lexicommons adds fields of its own", () => {
   const ours = lexicommonsPack(course).items.find((item) => item.id === "mi-moku");
   const theirs = { ...ours, english: null, patterns: ["toki-pona.mi-sina"], added: "2026-12-01", copyOf: null };
   assert.ok(sameItem(ours, theirs, "toki-pona"));
-  assert.ok(!sameItem(ours, { ...theirs, natural: "I eat food." }, "toki-pona"));
+  assert.ok(!sameItem(ours, { ...theirs, natural: "I eat food" }, "toki-pona"));
 });
 
 test("a meaning that Lexicommons would show blank is caught", () => {

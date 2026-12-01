@@ -16,7 +16,7 @@ patterns:
 sentences:
   - id: mi-jo-e-kili-wan
     sentence: mi jo e kili wan
-    natural: I have one fruit.
+    natural: I have one fruit
     literal: [I, have, fruit one]
     gap: { word: wan, options: [wan, tu, luka] }
     wrong: [mi jo e wan kili]
@@ -24,7 +24,7 @@ sentences:
 
   - id: jan-wan-li-kama
     sentence: jan wan li kama
-    natural: One person is coming.
+    natural: One person is coming
     literal: [person one, come]
     gap: { word: wan, options: [wan, tu, ale] }
     wrong: [wan jan li kama]
@@ -32,7 +32,7 @@ sentences:
 
   - id: mi-jo-e-mama-tu
     sentence: mi jo e mama tu
-    natural: I have two parents.
+    natural: I have two parents
     literal: [I, have, parent two]
     gap: { word: tu, options: [tu, wan, luka] }
     wrong: [mi jo e tu mama]
@@ -40,7 +40,7 @@ sentences:
 
   - id: jan-tu-wan-li-lon-tomo
     sentence: jan tu wan li lon tomo
-    natural: Three people are in the house.
+    natural: Three people are in the house
     literal: [person two one, in, house]
     gap: { word: tu, options: [tu, luka, wan] }
     wrong: [jan tu wan lon tomo]
@@ -48,7 +48,7 @@ sentences:
 
   - id: luka-mi-li-lili
     sentence: luka mi li lili
-    natural: My hand is small.
+    natural: My hand is small
     literal: [hand my, small]
     gap: { word: luka, options: [luka, noka, sinpin] }
     wrong: [mi luka li lili]
@@ -56,7 +56,7 @@ sentences:
 
   - id: mi-jo-e-kili-luka
     sentence: mi jo e kili luka
-    natural: I have five fruits.
+    natural: I have five fruits
     literal: [I, have, fruit five]
     gap: { word: luka, options: [luka, tu, wan] }
     wrong: [mi jo e luka kili]
@@ -64,7 +64,7 @@ sentences:
 
   - id: jan-luka-tu-li-toki
     sentence: jan luka tu li toki
-    natural: Seven people are talking.
+    natural: Seven people are talking
     literal: [person five two, talk]
     gap: { word: luka, options: [luka, tu, wan] }
     wrong: [jan tu luka li toki]
@@ -72,7 +72,7 @@ sentences:
 
   - id: ale-li-pona
     sentence: ale li pona
-    natural: Everything is good.
+    natural: Everything is good
     literal: [everything, good]
     gap: { word: ale, options: [ale, ala, ni] }
     wrong: [ale pona]
@@ -80,7 +80,7 @@ sentences:
 
   - id: ma-ale-li-pona-tawa-mi
     sentence: ma ale li pona tawa mi
-    natural: I like all lands.
+    natural: I like all lands
     literal: [land all, good, to, me]
     gap: { word: ale, options: [ale, ala, mute] }
     wrong: [ale ma li pona tawa mi]
@@ -88,7 +88,7 @@ sentences:
 
   - id: mi-jan-nanpa-wan
     sentence: mi jan nanpa wan
-    natural: I'm the first person.
+    natural: I'm the first person
     literal: [I, person, number one]
     gap: { word: nanpa, options: [nanpa, ale, pi] }
     wrong: [mi jan wan nanpa]
@@ -96,7 +96,7 @@ sentences:
 
   - id: tomo-nanpa-tu-li-suli
     sentence: tomo nanpa tu li suli
-    natural: The second house is big.
+    natural: The second house is big
     literal: [house, number two, big]
     gap: { word: nanpa, options: [nanpa, pi, ale] }
     wrong: [tomo tu nanpa li suli]
@@ -104,7 +104,7 @@ sentences:
 
   - id: mi-kipisi-e-kili
     sentence: mi kipisi e kili
-    natural: I'm cutting the fruit.
+    natural: I'm cutting the fruit
     literal: [I, cut, fruit]
     gap: { word: kipisi, options: [kipisi, moku, pakala] }
     wrong: [mi kipisi kili]
@@ -112,7 +112,7 @@ sentences:
 
   - id: ona-li-kipisi-e-kiwen
     sentence: ona li kipisi e kiwen
-    natural: They're cutting the rock.
+    natural: They're cutting the rock
     literal: [they, cut, rock]
     gap: { word: kipisi, options: [kipisi, pana, jo] }
     wrong: [ona li kiwen e kipisi]

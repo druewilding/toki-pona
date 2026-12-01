@@ -18,7 +18,7 @@ patterns:
 sentences:
   - id: mi-lape-ala
     sentence: mi lape ala
-    natural: I'm not sleeping.
+    natural: I'm not sleeping
     literal: [I, sleep, not]
     gap: { word: ala, options: [ala, mute, lili] }
     wrong: [mi ala lape]
@@ -26,7 +26,7 @@ sentences:
 
   - id: jan-ala-li-toki
     sentence: jan ala li toki
-    natural: Nobody is talking.
+    natural: Nobody is talking
     literal: [person no, talk]
     gap: { word: ala, options: [ala, mute, ni] }
     wrong: [ala jan li toki]
@@ -34,7 +34,7 @@ sentences:
 
   - id: mi-wile-ala-e-ni
     sentence: mi wile ala e ni
-    natural: I don't want this.
+    natural: I don't want this
     literal: [I, want, not, this]
     gap: { word: ala, options: [ala, mute, lili] }
     wrong: [mi ala wile e ni]
@@ -82,7 +82,7 @@ sentences:
 
   - id: mi-sona-e-ni
     sentence: mi sona e ni
-    natural: I know this.
+    natural: I know this
     literal: [I, know, this]
     gap: { word: sona, options: [sona, lukin, jo] }
     wrong: [mi sona ni]
@@ -98,7 +98,7 @@ sentences:
 
   - id: mi-lape
     sentence: mi lape
-    natural: I'm sleeping.
+    natural: I'm sleeping
     literal: [I, sleep]
     gap: { word: lape, options: [lape, moku, toki] }
     wrong: [mi li lape]
@@ -106,7 +106,7 @@ sentences:
 
   - id: jan-lili-li-lape-ala
     sentence: jan lili li lape ala
-    natural: The child isn't sleeping.
+    natural: The child isn't sleeping
     literal: [person small, sleep, not]
     gap: { word: lape, options: [lape, moku, toki] }
     wrong: [jan lili li ala lape]
@@ -114,7 +114,7 @@ sentences:
 
   - id: mi-pali
     sentence: mi pali
-    natural: I'm working.
+    natural: I'm working
     literal: [I, work]
     gap: { word: pali, options: [pali, lape, musi] }
     wrong: [mi li pali]
@@ -122,7 +122,7 @@ sentences:
 
   - id: ona-li-pali-e-tomo
     sentence: ona li pali e tomo
-    natural: They're building a house.
+    natural: They're building a house
     literal: [they, build, house]
     gap: { word: pali, options: [pali, lukin, jo] }
     wrong: [ona li pali tomo]
@@ -138,7 +138,7 @@ sentences:
 
   - id: musi-li-pona
     sentence: musi li pona
-    natural: Fun is good.
+    natural: Fun is good
     literal: [fun, good]
     gap: { word: musi, options: [musi, pali, lape] }
     wrong: [musi pona]
@@ -146,7 +146,7 @@ sentences:
 
   - id: mi-musi-ala
     sentence: mi musi ala
-    natural: I'm not having fun.
+    natural: I'm not having fun
     literal: [I, have fun, not]
     gap: { word: musi, options: [musi, pali, lape] }
     wrong: [mi ala musi]
@@ -154,7 +154,7 @@ sentences:
 
   - id: jan-ni-li-wawa
     sentence: jan ni li wawa
-    natural: This person is strong.
+    natural: This person is strong
     literal: [person this, strong]
     gap: { word: wawa, options: [wawa, lili, nasa] }
     wrong: [jan ni wawa]
@@ -162,7 +162,7 @@ sentences:
 
   - id: mi-wawa-ala
     sentence: mi wawa ala
-    natural: I'm not strong.
+    natural: I'm not strong
     literal: [I, strong, not]
     gap: { word: wawa, options: [wawa, suli, pona] }
     wrong: [mi ala wawa]

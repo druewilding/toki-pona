@@ -12,7 +12,7 @@ patterns:
 sentences:
   - id: mi-monsuta-e-pipi
     sentence: mi monsuta e pipi
-    natural: I fear bugs.
+    natural: I fear bugs
     literal: [I, fear, bug]
     gap: { word: monsuta, options: [monsuta, olin, lukin] }
     wrong: [mi monsuta pipi]
@@ -20,7 +20,7 @@ sentences:
 
   - id: tenpo-pimeja-li-monsuta
     sentence: tenpo pimeja li monsuta
-    natural: The night is scary.
+    natural: The night is scary
     literal: [time dark, scary]
     gap: { word: monsuta, options: [monsuta, epiku, suwi] }
     wrong: [tenpo pimeja monsuta]
@@ -36,7 +36,7 @@ sentences:
 
   - id: musi-ni-li-epiku
     sentence: musi ni li epiku
-    natural: This game is epic.
+    natural: This game is epic
     literal: [game this, epic]
     gap: { word: epiku, options: [epiku, meso, jaki] }
     wrong: [ni musi li epiku]
@@ -44,7 +44,7 @@ sentences:
 
   - id: mi-lukin-e-mi-lon-jasima
     sentence: mi lukin e mi lon jasima
-    natural: I see myself in the mirror.
+    natural: I see myself in the mirror
     literal: [I, see, me, in, mirror]
     gap: { word: jasima, options: [jasima, lupa, sinpin] }
     wrong: [mi lukin e mi lon e jasima]
@@ -52,7 +52,7 @@ sentences:
 
   - id: telo-li-jasima-e-mun
     sentence: telo li jasima e mun
-    natural: The water reflects the moon.
+    natural: The water reflects the moon
     literal: [water, reflect, moon]
     gap: { word: jasima, options: [jasima, lukin, pana] }
     wrong: [telo li jasima mun]
@@ -60,7 +60,7 @@ sentences:
 
   - id: moku-ni-li-meso
     sentence: moku ni li meso
-    natural: This food is so-so.
+    natural: This food is so-so
     literal: [food this, so-so]
     gap: { word: meso, options: [meso, epiku, suwi] }
     wrong: [moku ni meso]
@@ -68,7 +68,7 @@ sentences:
 
   - id: mi-pilin-meso
     sentence: mi pilin meso
-    natural: I feel so-so.
+    natural: I feel so-so
     literal: [I, feel, so-so]
     gap: { word: meso, options: [meso, monsuta, epiku] }
     wrong: [mi li pilin meso]
@@ -76,7 +76,7 @@ sentences:
 
   - id: soweli-li-lanpan-e-moku-mi
     sentence: soweli li lanpan e moku mi
-    natural: The animal took my food.
+    natural: The animal took my food
     literal: [animal, take, food my]
     gap: { word: lanpan, options: [lanpan, lukin, pana] }
     wrong: [soweli li lanpan moku mi]
@@ -84,7 +84,7 @@ sentences:
 
   - id: jan-ike-li-lanpan-e-mani
     sentence: jan ike li lanpan e mani
-    natural: The bad person took the money.
+    natural: The bad person took the money
     literal: [person bad, take, money]
     gap: { word: lanpan, options: [lanpan, pana, olin] }
     wrong: [jan ike li lanpan mani]
@@ -100,7 +100,7 @@ sentences:
 
   - id: jan-li-kokosila-lon-kulupu-ni
     sentence: jan li kokosila lon kulupu ni
-    natural: People are speaking other languages in this group.
+    natural: People are speaking other languages in this group
     literal: [person, speak another language, in, group this]
     gap: { word: kokosila, options: [kokosila, lape, musi] }
     wrong: [jan li kokosila e lon kulupu ni]
@@ -108,7 +108,7 @@ sentences:
 
   - id: lipu-pu-li-pona
     sentence: lipu pu li pona
-    natural: The book pu is good.
+    natural: The book pu is good
     literal: [book pu, good]
     gap: { word: pu, options: [pu, ku, nimi] }
     wrong: [pu lipu li pona]
@@ -116,7 +116,7 @@ sentences:
 
   - id: mi-pu
     sentence: mi pu
-    natural: I use pu.
+    natural: I use pu
     literal: [I, use pu]
     gap: { word: pu, options: [pu, ku, lipu] }
     wrong: [mi li pu]
@@ -124,7 +124,7 @@ sentences:
 
   - id: lipu-ku-li-suli
     sentence: lipu ku li suli
-    natural: The book ku is big.
+    natural: The book ku is big
     literal: [book ku, big]
     gap: { word: ku, options: [ku, pu, sin] }
     wrong: [ku lipu li suli]
@@ -132,7 +132,7 @@ sentences:
 
   - id: mi-ku
     sentence: mi ku
-    natural: I use ku.
+    natural: I use ku
     literal: [I, use ku]
     gap: { word: ku, options: [ku, pu, lipu] }
     wrong: [mi li ku]

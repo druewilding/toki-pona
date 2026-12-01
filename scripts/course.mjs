@@ -105,9 +105,10 @@ export function checkCourse({ pack, chapters }) {
       if (wrong.some((w) => w.toLowerCase() === item.sentence.toLowerCase()))
         problems.push(`${where}: a wrong version is the sentence itself`);
       if (new Set(wrong).size !== wrong.length) problems.push(`${where}: the wrong versions must all differ`);
-      // Toki Pona is written here without a full stop at the end (the English keeps its own).
+      // No full stop at the end of a sentence, a wrong version or the English (a question keeps its "?").
       if ([item.sentence, ...wrong].some((text) => text.trimEnd().endsWith(".")))
         problems.push(`${where}: no full stop at the end of a sentence or a wrong version`);
+      if (item.natural?.trimEnd().endsWith(".")) problems.push(`${where}: no full stop at the end of the English`);
 
       for (const id of item.patterns ?? []) {
         if (!patterns.has(id))

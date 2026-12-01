@@ -20,7 +20,7 @@ patterns:
 sentences:
   - id: ona-li-moku-e-kili
     sentence: ona li moku e kili
-    natural: They're eating fruit.
+    natural: They're eating fruit
     literal: [they, eat, fruit]
     gap: { word: e, options: [e, li] }
     wrong: [ona li moku kili]
@@ -28,7 +28,7 @@ sentences:
 
   - id: mi-lukin-e-ma
     sentence: mi lukin e ma
-    natural: I see the land.
+    natural: I see the land
     literal: [I, see, land]
     gap: { word: e, options: [e, li] }
     wrong: [mi lukin ma, mi li lukin e ma]
@@ -36,7 +36,7 @@ sentences:
 
   - id: mi-jo-e-ijo
     sentence: mi jo e ijo
-    natural: I have something.
+    natural: I have something
     literal: [I, have, something]
     gap: { word: ijo, options: [ijo, ilo, kili] }
     wrong: [mi jo ijo]
@@ -44,7 +44,7 @@ sentences:
 
   - id: ijo-li-lukin-e-mi
     sentence: ijo li lukin e mi
-    natural: Something sees me.
+    natural: Something sees me
     literal: [something, see, me]
     gap: { word: ijo, options: [ijo, jan, ilo] }
     wrong: [ijo lukin e mi]
@@ -52,7 +52,7 @@ sentences:
 
   - id: mi-jo-e-ilo
     sentence: mi jo e ilo
-    natural: I have a tool.
+    natural: I have a tool
     literal: [I, have, tool]
     gap: { word: ilo, options: [ilo, kili, ma] }
     wrong: [mi jo ilo]
@@ -60,7 +60,7 @@ sentences:
 
   - id: ona-li-pona-e-ilo
     sentence: ona li pona e ilo
-    natural: They're fixing the tool.
+    natural: They're fixing the tool
     literal: [they, make good, tool]
     gap: { word: ilo, options: [ilo, ijo, telo] }
     wrong: [ona pona e ilo]
@@ -68,7 +68,7 @@ sentences:
 
   - id: jan-li-jo-e-telo
     sentence: jan li jo e telo
-    natural: The person has water.
+    natural: The person has water
     literal: [person, have, water]
     gap: { word: jo, options: [jo, moku, lukin] }
     wrong: [jan li jo telo]
@@ -76,7 +76,7 @@ sentences:
 
   - id: sina-jo-e-kili
     sentence: sina jo e kili
-    natural: You have fruit.
+    natural: You have fruit
     literal: [you, have, fruit]
     gap: { word: jo, options: [jo, lukin, wile] }
     wrong: [sina li jo e kili]
@@ -84,7 +84,7 @@ sentences:
 
   - id: mi-moku-e-kili
     sentence: mi moku e kili
-    natural: I eat fruit.
+    natural: I eat fruit
     literal: [I, eat, fruit]
     gap: { word: kili, options: [kili, ma, ilo] }
     wrong: [mi moku kili]
@@ -92,7 +92,7 @@ sentences:
 
   - id: kili-li-pona
     sentence: kili li pona
-    natural: Fruit is good.
+    natural: Fruit is good
     literal: [fruit, good]
     gap: { word: kili, options: [kili, ijo, ma] }
     wrong: [kili pona]
@@ -100,7 +100,7 @@ sentences:
 
   - id: mi-lukin-e-suno
     sentence: mi lukin e suno
-    natural: I see the sun.
+    natural: I see the sun
     literal: [I, see, sun]
     gap: { word: lukin, options: [lukin, moku, jo] }
     wrong: [mi lukin suno]
@@ -108,7 +108,7 @@ sentences:
 
   - id: jan-li-lukin-e-sina
     sentence: jan li lukin e sina
-    natural: The person sees you.
+    natural: The person sees you
     literal: [person, see, you]
     gap: { word: lukin, options: [lukin, wile, moku] }
     wrong: [jan li lukin sina]
@@ -116,7 +116,7 @@ sentences:
 
   - id: ma-li-suli
     sentence: ma li suli
-    natural: The land is big.
+    natural: The land is big
     literal: [land, big]
     gap: { word: ma, options: [ma, telo, ilo] }
     wrong: [ma suli]
@@ -124,7 +124,7 @@ sentences:
 
   - id: mi-lukin-e-ma-e-suno
     sentence: mi lukin e ma e suno
-    natural: I see the land and the sun.
+    natural: I see the land and the sun
     literal: [I, see, land, sun]
     gap: { word: ma, options: [ma, kili, ilo] }
     wrong: [mi lukin e ma suno]
@@ -132,7 +132,7 @@ sentences:
 
   - id: ilo-li-pakala
     sentence: ilo li pakala
-    natural: The tool is broken.
+    natural: The tool is broken
     literal: [tool, broken]
     gap: { word: pakala, options: [pakala, pona, suli] }
     wrong: [ilo pakala]
@@ -140,7 +140,7 @@ sentences:
 
   - id: jan-li-pakala-e-ilo
     sentence: jan li pakala e ilo
-    natural: The person broke the tool.
+    natural: The person broke the tool
     literal: [person, break, tool]
     gap: { word: pakala, options: [pakala, pona, jo] }
     wrong: [jan li pakala ilo]
@@ -148,7 +148,7 @@ sentences:
 
   - id: mi-wile-e-kili
     sentence: mi wile e kili
-    natural: I want fruit.
+    natural: I want fruit
     literal: [I, want, fruit]
     gap: { word: wile, options: [wile, jo, lukin] }
     wrong: [mi wile kili]
@@ -156,7 +156,7 @@ sentences:
 
   - id: mi-wile-e-ijo
     sentence: mi wile e ijo
-    natural: I want something.
+    natural: I want something
     literal: [I, want, something]
     gap: { word: wile, options: [wile, moku, jo] }
     wrong: [mi li wile e ijo]
@@ -164,7 +164,7 @@ sentences:
 
   - id: mi-moku-e-kili-e-telo
     sentence: mi moku e kili e telo
-    natural: I eat fruit and water.
+    natural: I eat fruit and water
     literal: [I, eat, fruit, water]
     gap: { word: e, at: 4, options: [e, li] }
     wrong: [mi moku e kili telo]
@@ -172,7 +172,7 @@ sentences:
 
   - id: mi-pona-e-ijo
     sentence: mi pona e ijo
-    natural: I'm fixing something.
+    natural: I'm fixing something
     literal: [I, make good, something]
     gap: { word: e, options: [e, li] }
     wrong: [mi pona ijo]
@@ -180,7 +180,7 @@ sentences:
 
   - id: mi-telo-e-mi
     sentence: mi telo e mi
-    natural: I'm washing myself.
+    natural: I'm washing myself
     literal: [I, wash, me]
     gap: { word: e, options: [e, li] }
     wrong: [mi telo mi]

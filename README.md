@@ -18,7 +18,7 @@ A sentence looks like this:
 ```yaml
 - id: ona-li-moku # kept for good: progress in Lexicommons stays with it
   sentence: ona li moku
-  natural: They eat.
+  natural: They eat
   literal: [they, eat] # the English word by word, in Toki Pona's order
   gap: { word: ona, options: [ona, jan, mi] } # the word this sentence teaches
   wrong: [ona moku] # the mistake a learner really makes
