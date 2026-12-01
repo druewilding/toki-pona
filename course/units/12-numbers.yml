@@ -48,7 +48,7 @@ sentences:
 
   - id: luka-mi-li-lili
     sentence: luka mi li lili
-    natural: My hands are small.
+    natural: My hand is small.
     literal: [hand my, small]
     gap: { word: luka, options: [luka, noka, sinpin] }
     wrong: [mi luka li lili]
@@ -72,7 +72,7 @@ sentences:
 
   - id: ale-li-pona
     sentence: ale li pona
-    natural: Everything's fine.
+    natural: Everything is good.
     literal: [everything, good]
     gap: { word: ale, options: [ale, ala, ni] }
     wrong: [ale pona]
@@ -80,15 +80,15 @@ sentences:
 
   - id: ma-ale-li-pona-tawa-mi
     sentence: ma ale li pona tawa mi
-    natural: I like every country.
-    literal: [country all, good, to, me]
+    natural: I like all lands.
+    literal: [land all, good, to, me]
     gap: { word: ale, options: [ale, ala, mute] }
     wrong: [ale ma li pona tawa mi]
     patterns: [tawa-feel]
 
   - id: mi-jan-nanpa-wan
     sentence: mi jan nanpa wan
-    natural: I'm first.
+    natural: I'm the first person.
     literal: [I, person, number one]
     gap: { word: nanpa, options: [nanpa, ale, pi] }
     wrong: [mi jan wan nanpa]
@@ -112,8 +112,8 @@ sentences:
 
   - id: ona-li-kipisi-e-kiwen
     sentence: ona li kipisi e kiwen
-    natural: She's cutting the stone.
-    literal: [she, cut, stone]
+    natural: They're cutting the rock.
+    literal: [they, cut, rock]
     gap: { word: kipisi, options: [kipisi, pana, jo] }
     wrong: [ona li kiwen e kipisi]
     patterns: [e]

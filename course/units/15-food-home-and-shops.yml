@@ -20,8 +20,8 @@ sentences:
 
   - id: pan-ni-li-seli
     sentence: pan ni li seli
-    natural: This bread is warm.
-    literal: [bread this, warm]
+    natural: This bread is hot.
+    literal: [bread this, hot]
     gap: { word: pan, options: [pan, ko, telo] }
     wrong: [ni pan li seli]
     patterns: [ni]
@@ -36,8 +36,8 @@ sentences:
 
   - id: soweli-lili-li-suwi
     sentence: soweli lili li suwi
-    natural: The kitten is cute.
-    literal: [animal small, cute]
+    natural: The small animal is sweet.
+    literal: [animal small, sweet]
     gap: { word: suwi, options: [suwi, wawa, jaki] }
     wrong: [lili soweli li suwi]
     patterns: [describe-after]
@@ -60,7 +60,7 @@ sentences:
 
   - id: ko-ni-li-jaki
     sentence: ko ni li jaki
-    natural: This goo is gross.
+    natural: This sand is dirty.
     literal: [goo this, gross]
     gap: { word: ko, options: [ko, telo, pan] }
     wrong: [ni ko li jaki]
@@ -84,7 +84,7 @@ sentences:
 
   - id: mi-wile-e-namako
     sentence: mi wile e namako
-    natural: I'd like some spice.
+    natural: I want spice.
     literal: [I, want, spice]
     gap: { word: namako, options: [namako, pan, ko] }
     wrong: [mi wile namako]
@@ -100,15 +100,15 @@ sentences:
 
   - id: ona-li-esun-e-kili
     sentence: ona li esun e kili
-    natural: She sells fruit.
-    literal: [she, sell, fruit]
+    natural: They sell fruit.
+    literal: [they, sell, fruit]
     gap: { word: esun, options: [esun, moku, pana] }
     wrong: [ona li esun kili]
     patterns: [e, word-roles]
 
   - id: mi-jo-ala-e-mani
     sentence: mi jo ala e mani
-    natural: I don't have any money.
+    natural: I don't have money.
     literal: [I, have, not, money]
     gap: { word: mani, options: [mani, moku, ilo] }
     wrong: [mi ala jo e mani]
@@ -124,15 +124,15 @@ sentences:
 
   - id: mi-weka-e-jaki
     sentence: mi weka e jaki
-    natural: I'm getting rid of the rubbish.
-    literal: [I, remove, rubbish]
+    natural: I'm removing the dirt.
+    literal: [I, remove, dirt]
     gap: { word: weka, options: [weka, pana, jo] }
     wrong: [mi weka jaki]
     patterns: [e]
 
   - id: jan-lawa-li-weka
     sentence: jan lawa li weka
-    natural: The boss is away.
+    natural: The leader is away.
     literal: [person head, away]
     gap: { word: weka, options: [weka, lon, kama] }
     wrong: [jan lawa weka]

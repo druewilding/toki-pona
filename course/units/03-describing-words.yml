@@ -35,7 +35,7 @@ sentences:
 
   - id: mi-lukin-lili-e-ona
     sentence: mi lukin lili e ona
-    natural: I can barely see it.
+    natural: I see it a little.
     literal: [I, see, a little, it]
     gap: { word: lili, options: [lili, mute, ike] }
     wrong: [mi lili lukin e ona]
@@ -99,7 +99,7 @@ sentences:
 
   - id: jan-lawa-li-moku-e-telo-jaki
     sentence: jan lawa li moku e telo jaki
-    natural: The leader drank dirty water.
+    natural: The leader drinks dirty water.
     literal: [person head, drink, water dirty]
     gap: { word: jaki, options: [jaki, suli, pona] }
     wrong: [jan lawa li moku e jaki telo]
@@ -107,8 +107,8 @@ sentences:
 
   - id: mi-lukin-e-tomo-suli
     sentence: mi lukin e tomo suli
-    natural: I'm looking at the big building.
-    literal: [I, look at, building big]
+    natural: I see the big house.
+    literal: [I, see, house big]
     gap: { word: tomo, options: [tomo, ma, ilo] }
     wrong: [mi lukin e suli tomo]
     patterns: [describe-after]
@@ -131,15 +131,15 @@ sentences:
 
   - id: ona-li-lawa-e-ma
     sentence: ona li lawa e ma
-    natural: She rules the country.
-    literal: [she, lead, country]
+    natural: They lead the land.
+    literal: [they, lead, land]
     gap: { word: lawa, options: [lawa, jo, lukin] }
     wrong: [ona li lawa ma]
     patterns: [e, word-roles]
 
   - id: suno-li-sewi
     sentence: suno li sewi
-    natural: The sun is high up.
+    natural: The sun is high.
     literal: [sun, high]
     gap: { word: sewi, options: [sewi, lili, ike] }
     wrong: [suno sewi]
@@ -148,7 +148,7 @@ sentences:
   - id: tomo-sewi-li-suli
     sentence: tomo sewi li suli
     natural: The temple is big.
-    literal: [building holy, big]
+    literal: [house holy, big]
     gap: { word: sewi, options: [sewi, lili, jaki] }
     wrong: [sewi tomo li suli]
     patterns: [describe-after]
@@ -163,8 +163,8 @@ sentences:
 
   - id: ona-li-lawa-e-utala
     sentence: ona li lawa e utala
-    natural: He leads the battle.
-    literal: [he, lead, battle]
+    natural: They lead the fight.
+    literal: [they, lead, battle]
     gap: { word: utala, options: [utala, ma, ijo] }
     wrong: [ona li lawa utala]
     patterns: [e]
@@ -179,7 +179,7 @@ sentences:
 
   - id: jan-ike-li-utala-e-ona-mute
     sentence: jan ike li utala e ona mute
-    natural: An enemy is attacking them.
+    natural: A bad person is fighting them.
     literal: [person bad, attack, them]
     gap: { word: utala, options: [utala, lukin, pona] }
     wrong: [jan ike li utala ona mute]

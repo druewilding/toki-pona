@@ -30,7 +30,7 @@ sentences:
 
   - id: mi-pona
     sentence: mi pona
-    natural: I'm fine.
+    natural: I'm good.
     literal: [I, good]
     gap: { word: mi, options: [mi, sina, jan] }
     wrong: [mi li pona]
@@ -38,7 +38,7 @@ sentences:
 
   - id: mi-suli
     sentence: mi suli
-    natural: I'm important.
+    natural: I'm big.
     literal: [I, big]
     gap: { word: suli, options: [suli, pona, moku] }
     wrong: [mi li suli]
@@ -54,7 +54,7 @@ sentences:
 
   - id: sina-suli
     sentence: sina suli
-    natural: You're tall.
+    natural: You're big.
     literal: [you, big]
     gap: { word: sina, options: [sina, mi, jan] }
     wrong: [sina li suli]
@@ -78,7 +78,7 @@ sentences:
 
   - id: jan-li-pona
     sentence: jan li pona
-    natural: People are good.
+    natural: The person is good.
     literal: [person, good]
     gap: { word: pona, options: [pona, suli, moku] }
     wrong: [jan pona]
@@ -94,7 +94,7 @@ sentences:
 
   - id: telo-li-suli
     sentence: telo li suli
-    natural: The lake is big.
+    natural: The water is big.
     literal: [water, big]
     gap: { word: telo, options: [telo, jan, suno] }
     wrong: [telo suli]
@@ -126,7 +126,7 @@ sentences:
 
   - id: ona-li-pona
     sentence: ona li pona
-    natural: He's nice.
+    natural: They're good.
     literal: [they, good]
     gap: { word: ona, options: [ona, jan, telo] }
     wrong: [ona pona]
@@ -134,7 +134,7 @@ sentences:
 
   - id: ona-li-suli
     sentence: ona li suli
-    natural: She's tall.
+    natural: They're big.
     literal: [they, big]
     gap: { word: suli, options: [suli, pona, moku] }
     wrong: [ona suli]
@@ -142,7 +142,7 @@ sentences:
 
   - id: jan-li-moku
     sentence: jan li moku
-    natural: Somebody is eating.
+    natural: The person is eating.
     literal: [person, eat]
     gap: { word: jan, options: [jan, ona, telo] }
     wrong: [jan moku]
@@ -150,7 +150,7 @@ sentences:
 
   - id: jan-li-suli
     sentence: jan li suli
-    natural: The person is an adult.
+    natural: The person is big.
     literal: [person, big]
     gap: { word: jan, options: [jan, telo, suno] }
     wrong: [jan suli]
@@ -158,7 +158,7 @@ sentences:
 
   - id: suno-li-pona
     sentence: suno li pona
-    natural: The light is good.
+    natural: The sun is good.
     literal: [sun, good]
     gap: { word: pona, options: [pona, suli, moku] }
     wrong: [suno pona]

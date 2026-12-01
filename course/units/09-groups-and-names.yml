@@ -24,15 +24,15 @@ sentences:
 
   - id: jan-pi-toki-pona-li-pona
     sentence: jan pi toki pona li pona
-    natural: Toki Pona speakers are nice.
-    literal: [person, of, language good, nice]
+    natural: Toki Pona speakers are good.
+    literal: [person, of, language good, good]
     gap: { word: pi, options: [pi, li, e] }
     wrong: [jan toki pona li pona]
     patterns: [pi]
 
   - id: jan-sonja-li-mama-pi-toki-pona
     sentence: jan Sonja li mama pi toki pona
-    natural: Sonja is the mother of Toki Pona.
+    natural: Sonja is the parent of Toki Pona.
     literal: [person Sonja, parent, of, language good]
     gap: { word: pi, options: [pi, e, li] }
     wrong: [jan Sonja li mama toki pona]
@@ -64,7 +64,7 @@ sentences:
 
   - id: kulupu-mi-li-suli
     sentence: kulupu mi li suli
-    natural: My community is big.
+    natural: My group is big.
     literal: [group my, big]
     gap: { word: kulupu, options: [kulupu, nimi, lipu] }
     wrong: [mi kulupu li suli]
@@ -72,8 +72,8 @@ sentences:
 
   - id: kulupu-pi-toki-pona-li-pona
     sentence: kulupu pi toki pona li pona
-    natural: The Toki Pona community is lovely.
-    literal: [group, of, language good, lovely]
+    natural: The Toki Pona group is good.
+    literal: [group, of, language good, good]
     gap: { word: kulupu, options: [kulupu, nasin, sitelen] }
     wrong: [toki pona kulupu li pona]
     patterns: [pi]
@@ -104,7 +104,7 @@ sentences:
 
   - id: sitelen-pona-li-pona-lukin
     sentence: sitelen pona li pona lukin
-    natural: sitelen pona is lovely to look at.
+    natural: sitelen pona is pretty.
     literal: [writing good, good, to look at]
     gap: { word: sitelen, options: [sitelen, nimi, lipu] }
     wrong: [pona sitelen li pona lukin]
@@ -118,18 +118,18 @@ sentences:
     wrong: [ni nasin li pona]
     patterns: [ni]
 
-  - id: mi-tawa-lon-nasin
-    sentence: mi tawa lon nasin
-    natural: I'm walking along the road.
-    literal: [I, go, on, road]
-    gap: { word: nasin, options: [nasin, lupa, poki] }
-    wrong: [mi tawa e nasin]
-    patterns: [prepositions]
+  - id: mi-sona-e-nasin
+    sentence: mi sona e nasin
+    natural: I know the way.
+    literal: [I, know, way]
+    gap: { word: nasin, options: [nasin, nimi, lipu] }
+    wrong: [mi sona nasin]
+    patterns: [e]
 
   - id: ona-li-jan-ante
     sentence: ona li jan ante
-    natural: She's a different person.
-    literal: [she, person different]
+    natural: They're a different person.
+    literal: [they, person different]
     gap: { word: ante, options: [ante, sama, pona] }
     wrong: [ona li ante jan]
     patterns: [describe-after]

@@ -53,6 +53,6 @@ render(
   el(
     "section",
     { class: "klods-stack klods-stack--gap-4", "aria-label": "Units" },
-    el("div", { class: "klods-grid klods-grid--fit" }, course.units.map(unitCard), toCome ? soon : null)
+    el("div", { class: "unit-grid" }, course.units.map(unitCard), toCome ? soon : null)
   )
 );

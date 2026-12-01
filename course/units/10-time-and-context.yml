@@ -67,13 +67,13 @@ sentences:
     wrong: [mi jo e sin len]
     patterns: [describe-after]
 
-  - id: ona-li-toki-sin
-    sentence: ona li toki sin
-    natural: She's speaking again.
-    literal: [she, talk, again]
-    gap: { word: sin, options: [sin, ala, mute] }
-    wrong: [ona li sin toki]
-    patterns: [how]
+  - id: mi-jo-e-ilo-sin
+    sentence: mi jo e ilo sin
+    natural: I have a new tool.
+    literal: [I, have, tool new]
+    gap: { word: sin, options: [sin, lili, nasa] }
+    wrong: [mi jo e sin ilo]
+    patterns: [describe-after]
 
   - id: mun-li-suno
     sentence: mun li suno
@@ -85,7 +85,7 @@ sentences:
 
   - id: mun-li-lon-sewi
     sentence: mun li lon sewi
-    natural: The moon is in the sky.
+    natural: The moon is above.
     literal: [moon, at, top]
     gap: { word: mun, options: [mun, suno, ma] }
     wrong: [mun li lon e sewi]
@@ -101,7 +101,7 @@ sentences:
 
   - id: tenpo-lete-la-mi-awen-lon-tomo
     sentence: tenpo lete la mi awen lon tomo
-    natural: In winter I stay at home.
+    natural: In winter I stay in the house.
     literal: [time cold, I, stay, at, house]
     gap: { word: lete, options: [lete, seli, sin] }
     wrong: [tenpo lete mi awen lon tomo]
@@ -110,14 +110,14 @@ sentences:
   - id: ma-ni-li-lete-mute
     sentence: ma ni li lete mute
     natural: This country is very cold.
-    literal: [country this, cold, very]
+    literal: [land this, cold, very]
     gap: { word: lete, options: [lete, seli, pona] }
     wrong: [ma ni li mute lete]
     patterns: [mute-many]
 
   - id: mi-taso-li-lon-tomo
     sentence: mi taso li lon tomo
-    natural: Only I am at home.
+    natural: Only I am in the house.
     literal: [I, only, at, house]
     gap: { word: taso, options: [taso, kin, ala] }
     wrong: [mi taso lon tomo]
@@ -139,10 +139,10 @@ sentences:
     wrong: [kin mi]
     patterns: [kin]
 
-  - id: ona-li-pona-kin
-    sentence: ona li pona kin
-    natural: She really is good.
-    literal: [she, good, really]
+  - id: sina-kin
+    sentence: sina kin
+    natural: You too.
+    literal: [you, too]
     gap: { word: kin, options: [kin, taso, ala] }
-    wrong: [ona li kin pona]
+    wrong: [kin sina]
     patterns: [kin]

@@ -4,12 +4,12 @@ about: Eyes, ears, mouths, noses and skin, sounds, medicine, life and death.
 words: [oko, kute, kalama, uta, nena, selo, misikeke, moli, unpa]
 
 sentences:
-  - id: oko-mi-li-pakala
-    sentence: oko mi li pakala
-    natural: My eye is hurt.
-    literal: [eye my, hurt]
+  - id: oko-mi-li-laso
+    sentence: oko mi li laso
+    natural: My eyes are blue.
+    literal: [eye my, blue]
     gap: { word: oko, options: [oko, uta, nena] }
-    wrong: [mi oko li pakala]
+    wrong: [mi oko li laso]
     patterns: [describe-after]
 
   - id: mi-oko-e-sina
@@ -30,7 +30,7 @@ sentences:
 
   - id: kute-mi-li-pona
     sentence: kute mi li pona
-    natural: My hearing is good.
+    natural: My ears are good.
     literal: [ear my, good]
     gap: { word: kute, options: [kute, uta, oko] }
     wrong: [mi kute li pona]
@@ -38,7 +38,7 @@ sentences:
 
   - id: kalama-li-suli
     sentence: kalama li suli
-    natural: The noise is loud.
+    natural: The sound is big.
     literal: [sound, big]
     gap: { word: kalama, options: [kalama, kon, toki] }
     wrong: [kalama suli]
@@ -46,7 +46,7 @@ sentences:
 
   - id: waso-li-kalama
     sentence: waso li kalama
-    natural: The bird is singing.
+    natural: The bird makes a sound.
     literal: [bird, make sound]
     gap: { word: kalama, options: [kalama, lape, moku] }
     wrong: [waso kalama]
@@ -54,7 +54,7 @@ sentences:
 
   - id: uta-mi-li-jo-e-moku
     sentence: uta mi li jo e moku
-    natural: I have food in my mouth.
+    natural: My mouth has food.
     literal: [mouth my, have, food]
     gap: { word: uta, options: [uta, oko, luka] }
     wrong: [mi uta li jo e moku]
@@ -94,8 +94,8 @@ sentences:
 
   - id: kili-li-jo-e-selo
     sentence: kili li jo e selo
-    natural: The fruit has a peel.
-    literal: [fruit, have, peel]
+    natural: The fruit has skin.
+    literal: [fruit, have, skin]
     gap: { word: selo, options: [selo, kiwen, linja] }
     wrong: [kili li jo selo]
     patterns: [e]
@@ -103,14 +103,14 @@ sentences:
   - id: mi-wile-e-misikeke
     sentence: mi wile e misikeke
     natural: I need medicine.
-    literal: [I, need, medicine]
+    literal: [I, want, medicine]
     gap: { word: misikeke, options: [misikeke, moku, telo] }
     wrong: [mi wile misikeke]
     patterns: [e]
 
   - id: misikeke-li-pona-e-mi
     sentence: misikeke li pona e mi
-    natural: The medicine made me better.
+    natural: The medicine makes me better.
     literal: [medicine, make good, me]
     gap: { word: misikeke, options: [misikeke, kili, telo] }
     wrong: [misikeke li pona mi]
@@ -126,8 +126,8 @@ sentences:
 
   - id: soweli-mi-li-moli
     sentence: soweli mi li moli
-    natural: My pet died.
-    literal: [animal my, die]
+    natural: My animal is dead.
+    literal: [animal my, dead]
     gap: { word: moli, options: [moli, lape, weka] }
     wrong: [mi soweli li moli]
     patterns: [describe-after]
@@ -142,8 +142,8 @@ sentences:
 
   - id: unpa-li-pona-tawa-ona
     sentence: unpa li pona tawa ona
-    natural: She likes sex.
-    literal: [sex, good, to, her]
+    natural: They like sex.
+    literal: [sex, good, to, their]
     gap: { word: unpa, options: [unpa, musi, pali] }
     wrong: [ona li pona tawa unpa]
     patterns: [tawa-feel]

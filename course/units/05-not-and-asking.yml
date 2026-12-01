@@ -90,7 +90,7 @@ sentences:
 
   - id: sina-sona-ala-sona-e-toki-mi
     sentence: sina sona ala sona e toki mi?
-    natural: Do you understand what I'm saying?
+    natural: Do you know what I'm saying?
     literal: [you, know, not, know, talk my]
     gap: { word: sona, at: 3, options: [sona, lukin, wile] }
     wrong: [sina sona sona ala e toki mi?]
@@ -122,23 +122,23 @@ sentences:
 
   - id: ona-li-pali-e-tomo
     sentence: ona li pali e tomo
-    natural: She's building a house.
-    literal: [she, build, house]
+    natural: They're building a house.
+    literal: [they, build, house]
     gap: { word: pali, options: [pali, lukin, jo] }
     wrong: [ona li pali tomo]
     patterns: [e]
 
   - id: ona-li-pali-ala-pali
     sentence: ona li pali ala pali?
-    natural: Is she working?
-    literal: [she, work, not, work]
+    natural: Are they working?
+    literal: [they, work, not, work]
     gap: { word: pali, at: 4, options: [pali, lape, musi] }
     wrong: [ona pali ala pali?]
     patterns: [ala-question]
 
   - id: musi-li-pona
     sentence: musi li pona
-    natural: Having fun is good.
+    natural: Fun is good.
     literal: [fun, good]
     gap: { word: musi, options: [musi, pali, lape] }
     wrong: [musi pona]

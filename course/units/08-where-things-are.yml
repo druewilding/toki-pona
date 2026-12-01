@@ -12,7 +12,7 @@ patterns:
 sentences:
   - id: ma-li-lon-anpa-mi
     sentence: ma li lon anpa mi
-    natural: The ground is beneath me.
+    natural: The land is below me.
     literal: [ground, at, bottom, of me]
     gap: { word: anpa, options: [anpa, sewi, insa] }
     wrong: [ma li lon mi anpa]
@@ -28,8 +28,8 @@ sentences:
 
   - id: jan-li-lon-insa-tomo
     sentence: jan li lon insa tomo
-    natural: Somebody's inside the house.
-    literal: [somebody, at, inside, of house]
+    natural: A person is inside the house.
+    literal: [person, at, inside, of house]
     gap: { word: insa, options: [insa, anpa, poka] }
     wrong: [jan li lon tomo insa]
     patterns: [position]
@@ -60,7 +60,7 @@ sentences:
 
   - id: mi-moku-lon-poka-sina
     sentence: mi moku lon poka sina
-    natural: I'm eating beside you.
+    natural: I'm eating next to you.
     literal: [I, eat, at, side, of you]
     gap: { word: poka, options: [poka, insa, monsi] }
     wrong: [mi moku lon sina poka]
@@ -68,19 +68,19 @@ sentences:
 
   - id: jan-pona-mi-li-lon-poka-mi
     sentence: jan pona mi li lon poka mi
-    natural: My friend is beside me.
+    natural: My friend is next to me.
     literal: [person good my, at, side, of me]
     gap: { word: poka, options: [poka, anpa, sewi] }
     wrong: [jan pona mi li lon mi poka]
     patterns: [position]
 
-  - id: poka-mi-li-pakala
-    sentence: poka mi li pakala
-    natural: My hip is broken.
-    literal: [hip my, broken]
-    gap: { word: poka, options: [poka, noka, sijelo] }
-    wrong: [mi poka li pakala]
-    patterns: [describe-after]
+  - id: mi-lon-poka-tomo
+    sentence: mi lon poka tomo
+    natural: I'm next to the house.
+    literal: [I, at, side, of house]
+    gap: { word: poka, options: [poka, noka, sinpin] }
+    wrong: [mi lon tomo poka]
+    patterns: [position]
 
   - id: tomo-li-lon-sinpin-mi
     sentence: tomo li lon sinpin mi
@@ -90,13 +90,13 @@ sentences:
     wrong: [tomo li lon mi sinpin]
     patterns: [position]
 
-  - id: sinpin-ona-li-pona
-    sentence: sinpin ona li pona
-    natural: She has a nice face.
-    literal: [face her, nice]
-    gap: { word: sinpin, options: [sinpin, noka, lupa] }
-    wrong: [ona sinpin li pona]
-    patterns: [describe-after]
+  - id: mi-lon-sinpin-tomo
+    sentence: mi lon sinpin tomo
+    natural: I'm in front of the house.
+    literal: [I, at, front, of house]
+    gap: { word: sinpin, options: [sinpin, monsi, insa] }
+    wrong: [mi lon tomo sinpin]
+    patterns: [position]
 
   - id: noka-mi-li-pakala
     sentence: noka mi li pakala
@@ -106,13 +106,13 @@ sentences:
     wrong: [mi noka li pakala]
     patterns: [describe-after]
 
-  - id: ma-li-lon-noka-mi
-    sentence: ma li lon noka mi
-    natural: The ground is at my feet.
-    literal: [ground, at, foot, of me]
+  - id: noka-mi-li-lili
+    sentence: noka mi li lili
+    natural: My leg is small.
+    literal: [leg my, small]
     gap: { word: noka, options: [noka, monsi, poka] }
-    wrong: [ma li lon mi noka]
-    patterns: [position]
+    wrong: [mi noka li lili]
+    patterns: [describe-after]
 
   - id: sijelo-mi-li-wawa
     sentence: sijelo mi li wawa
@@ -124,8 +124,8 @@ sentences:
 
   - id: sijelo-ona-li-seli
     sentence: sijelo ona li seli
-    natural: Her body is warm.
-    literal: [body her, warm]
+    natural: Their body is hot.
+    literal: [body their, hot]
     gap: { word: sijelo, options: [sijelo, noka, lupa] }
     wrong: [sijelo ona seli]
     patterns: [li]
@@ -138,13 +138,13 @@ sentences:
     wrong: [lupa li lon tomo sinpin]
     patterns: [position]
 
-  - id: mi-lukin-e-ma-tan-lupa
-    sentence: mi lukin e ma tan lupa
-    natural: I look at the land from the window.
-    literal: [I, look at, land, from, window]
-    gap: { word: lupa, options: [lupa, tomo, poki] }
-    wrong: [mi lukin e ma tan e lupa]
-    patterns: [prepositions]
+  - id: mi-open-e-lupa
+    sentence: mi open e lupa
+    natural: I'm opening the door.
+    literal: [I, open, door]
+    gap: { word: lupa, options: [lupa, poki, tomo] }
+    wrong: [mi open lupa]
+    patterns: [e]
 
   - id: suno-li-lon-sewi-mi
     sentence: suno li lon sewi mi

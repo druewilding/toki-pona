@@ -40,7 +40,7 @@ sentences:
 
   - id: o-pana-e-telo-tawa-mi
     sentence: o pana e telo tawa mi
-    natural: Give me some water.
+    natural: Give water to me.
     literal: [give, water, to, me]
     gap: { word: o, options: [o, li, e] }
     wrong: [o pana tawa mi e telo]
@@ -56,7 +56,7 @@ sentences:
 
   - id: pona-a
     sentence: pona a!
-    natural: Great!
+    natural: Good!
     literal: [good, ah]
     gap: { word: a, options: [a, o, e] }
     wrong: [pona o!]
@@ -128,7 +128,7 @@ sentences:
 
   - id: sina-pilin-pona-ala-pona
     sentence: sina pilin pona ala pona?
-    natural: Are you feeling OK?
+    natural: Do you feel good?
     literal: [you, feel, good, not, good]
     gap: { word: pilin, options: [pilin, lukin, toki] }
     wrong: [sina pilin pona pona ala?]

@@ -23,15 +23,15 @@ sentences:
 
   - id: ona-li-wile-jo-e-ilo
     sentence: ona li wile jo e ilo
-    natural: He'd like to have a tool.
-    literal: [he, want, have, tool]
+    natural: They want to have a tool.
+    literal: [they, want, have, tool]
     gap: { word: wile, options: [wile, ken, pini] }
     wrong: [ona li jo wile e ilo]
     patterns: [preverb]
 
   - id: mi-wile-lukin-e-ma
     sentence: mi wile lukin e ma
-    natural: I want to see the countryside.
+    natural: I want to see the land.
     literal: [I, want, see, land]
     gap: { word: lukin, options: [lukin, moku, pali] }
     wrong: [mi lukin wile e ma]
@@ -71,8 +71,8 @@ sentences:
 
   - id: jan-li-kama
     sentence: jan li kama
-    natural: Somebody's coming.
-    literal: [somebody, come]
+    natural: The person is coming.
+    literal: [person, come]
     gap: { word: kama, options: [kama, lape, toki] }
     wrong: [jan kama]
     patterns: [li]
@@ -103,15 +103,15 @@ sentences:
 
   - id: ona-li-awen-pali
     sentence: ona li awen pali
-    natural: She keeps working.
-    literal: [she, keep, work]
+    natural: They keep working.
+    literal: [they, keep, work]
     gap: { word: awen, options: [awen, ken, kama] }
     wrong: [ona awen pali]
     patterns: [preverb]
 
   - id: mi-alasa-e-moku
     sentence: mi alasa e moku
-    natural: I'm looking for food.
+    natural: I'm searching for food.
     literal: [I, search, food]
     gap: { word: alasa, options: [alasa, lukin, jo] }
     wrong: [mi alasa moku]
@@ -135,8 +135,8 @@ sentences:
 
   - id: ona-li-open-e-tomo
     sentence: ona li open e tomo
-    natural: She's opening up the house.
-    literal: [she, open, house]
+    natural: They're opening the house.
+    literal: [they, open, house]
     gap: { word: open, options: [open, pini, pakala] }
     wrong: [ona li open tomo]
     patterns: [e]
@@ -151,7 +151,7 @@ sentences:
 
   - id: pali-li-pini
     sentence: pali li pini
-    natural: The work is done.
+    natural: The work is finished.
     literal: [work, finished]
     gap: { word: pini, options: [pini, open, pona] }
     wrong: [pali pini]

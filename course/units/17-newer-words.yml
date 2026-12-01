@@ -12,7 +12,7 @@ patterns:
 sentences:
   - id: mi-monsuta-e-pipi
     sentence: mi monsuta e pipi
-    natural: I'm scared of bugs.
+    natural: I fear bugs.
     literal: [I, fear, bug]
     gap: { word: monsuta, options: [monsuta, olin, lukin] }
     wrong: [mi monsuta pipi]
@@ -28,8 +28,8 @@ sentences:
 
   - id: ni-li-epiku
     sentence: ni li epiku!
-    natural: This is awesome!
-    literal: [this, awesome]
+    natural: This is epic!
+    literal: [this, epic]
     gap: { word: epiku, options: [epiku, monsuta, meso] }
     wrong: [ni epiku!]
     patterns: [li, newer-words]
@@ -44,8 +44,8 @@ sentences:
 
   - id: mi-lukin-e-mi-lon-jasima
     sentence: mi lukin e mi lon jasima
-    natural: I'm looking at myself in the mirror.
-    literal: [I, look at, me, in, mirror]
+    natural: I see myself in the mirror.
+    literal: [I, see, me, in, mirror]
     gap: { word: jasima, options: [jasima, lupa, sinpin] }
     wrong: [mi lukin e mi lon e jasima]
     patterns: [prepositions]
@@ -84,7 +84,7 @@ sentences:
 
   - id: jan-ike-li-lanpan-e-mani
     sentence: jan ike li lanpan e mani
-    natural: The thief took the money.
+    natural: The bad person took the money.
     literal: [person bad, take, money]
     gap: { word: lanpan, options: [lanpan, pana, olin] }
     wrong: [jan ike li lanpan mani]
@@ -116,23 +116,23 @@ sentences:
 
   - id: mi-pu
     sentence: mi pu
-    natural: I'm studying pu.
+    natural: I use pu.
     literal: [I, use pu]
     gap: { word: pu, options: [pu, ku, lipu] }
     wrong: [mi li pu]
     patterns: [mi-sina, word-roles]
 
-  - id: lipu-ku-li-jo-e-nimi-mute
-    sentence: lipu ku li jo e nimi mute
-    natural: The book ku has lots of words.
-    literal: [book ku, have, word many]
+  - id: lipu-ku-li-suli
+    sentence: lipu ku li suli
+    natural: The book ku is big.
+    literal: [book ku, big]
     gap: { word: ku, options: [ku, pu, sin] }
-    wrong: [lipu ku li jo nimi mute]
-    patterns: [e]
+    wrong: [ku lipu li suli]
+    patterns: [describe-after]
 
   - id: mi-ku
     sentence: mi ku
-    natural: I'm using the dictionary ku.
+    natural: I use ku.
     literal: [I, use ku]
     gap: { word: ku, options: [ku, pu, lipu] }
     wrong: [mi li ku]

@@ -20,16 +20,16 @@ patterns:
 sentences:
   - id: ona-li-moku-e-kili
     sentence: ona li moku e kili
-    natural: She's eating fruit.
-    literal: [she, eat, fruit]
+    natural: They're eating fruit.
+    literal: [they, eat, fruit]
     gap: { word: e, options: [e, li] }
     wrong: [ona li moku kili]
     patterns: [e]
 
   - id: mi-lukin-e-ma
     sentence: mi lukin e ma
-    natural: I'm looking at the land.
-    literal: [I, look at, land]
+    natural: I see the land.
+    literal: [I, see, land]
     gap: { word: e, options: [e, li] }
     wrong: [mi lukin ma, mi li lukin e ma]
     patterns: [e]
@@ -44,8 +44,8 @@ sentences:
 
   - id: ijo-li-lukin-e-mi
     sentence: ijo li lukin e mi
-    natural: Something is watching me.
-    literal: [something, watch, me]
+    natural: Something sees me.
+    literal: [something, see, me]
     gap: { word: ijo, options: [ijo, jan, ilo] }
     wrong: [ijo lukin e mi]
     patterns: [e]
@@ -60,16 +60,16 @@ sentences:
 
   - id: ona-li-pona-e-ilo
     sentence: ona li pona e ilo
-    natural: She's fixing the machine.
-    literal: [she, make good, machine]
+    natural: They're fixing the tool.
+    literal: [they, make good, tool]
     gap: { word: ilo, options: [ilo, ijo, telo] }
     wrong: [ona pona e ilo]
     patterns: [make-it]
 
   - id: jan-li-jo-e-telo
     sentence: jan li jo e telo
-    natural: Somebody has water.
-    literal: [somebody, have, water]
+    natural: The person has water.
+    literal: [person, have, water]
     gap: { word: jo, options: [jo, moku, lukin] }
     wrong: [jan li jo telo]
     patterns: [e]
@@ -100,16 +100,16 @@ sentences:
 
   - id: mi-lukin-e-suno
     sentence: mi lukin e suno
-    natural: I look at the sun.
-    literal: [I, look at, sun]
+    natural: I see the sun.
+    literal: [I, see, sun]
     gap: { word: lukin, options: [lukin, moku, jo] }
     wrong: [mi lukin suno]
     patterns: [e]
 
   - id: jan-li-lukin-e-sina
     sentence: jan li lukin e sina
-    natural: Somebody is looking at you.
-    literal: [somebody, look at, you]
+    natural: The person sees you.
+    literal: [person, see, you]
     gap: { word: lukin, options: [lukin, wile, moku] }
     wrong: [jan li lukin sina]
     patterns: [e]
@@ -140,8 +140,8 @@ sentences:
 
   - id: jan-li-pakala-e-ilo
     sentence: jan li pakala e ilo
-    natural: Somebody broke the machine.
-    literal: [somebody, break, machine]
+    natural: The person broke the tool.
+    literal: [person, break, tool]
     gap: { word: pakala, options: [pakala, pona, jo] }
     wrong: [jan li pakala ilo]
     patterns: [e, word-roles]
@@ -164,7 +164,7 @@ sentences:
 
   - id: mi-moku-e-kili-e-telo
     sentence: mi moku e kili e telo
-    natural: I'm having fruit and water.
+    natural: I eat fruit and water.
     literal: [I, eat, fruit, water]
     gap: { word: e, at: 4, options: [e, li] }
     wrong: [mi moku e kili telo]
@@ -172,7 +172,7 @@ sentences:
 
   - id: mi-pona-e-ijo
     sentence: mi pona e ijo
-    natural: I'm making something better.
+    natural: I'm fixing something.
     literal: [I, make good, something]
     gap: { word: e, options: [e, li] }
     wrong: [mi pona ijo]

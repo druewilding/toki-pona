@@ -20,7 +20,7 @@ patterns:
 sentences:
   - id: mi-lon-tomo
     sentence: mi lon tomo
-    natural: I'm at home.
+    natural: I'm in the house.
     literal: [I, at, house]
     gap: { word: lon, options: [lon, tawa, tan] }
     wrong: [mi lon e tomo]
@@ -28,15 +28,15 @@ sentences:
 
   - id: kili-li-lon-poki
     sentence: kili li lon poki
-    natural: The fruit is in the basket.
-    literal: [fruit, in, basket]
+    natural: The fruit is in the box.
+    literal: [fruit, in, box]
     gap: { word: lon, options: [lon, tan, sama] }
     wrong: [kili li lon e poki]
     patterns: [prep-verb]
 
   - id: mi-moku-lon-tomo
     sentence: mi moku lon tomo
-    natural: I eat at home.
+    natural: I eat in the house.
     literal: [I, eat, at, house]
     gap: { word: lon, options: [lon, tawa, tan] }
     wrong: [mi moku e lon tomo]
@@ -44,7 +44,7 @@ sentences:
 
   - id: mi-tawa-tomo-mi
     sentence: mi tawa tomo mi
-    natural: I'm going home.
+    natural: I'm going to my house.
     literal: [I, go, house my]
     gap: { word: tawa, options: [tawa, lon, tan] }
     wrong: [mi tawa e tomo mi]
@@ -52,8 +52,8 @@ sentences:
 
   - id: ona-li-kama-tawa-tomo-mi
     sentence: ona li kama tawa tomo mi
-    natural: He came to my house.
-    literal: [he, come, to, house my]
+    natural: They're coming to my house.
+    literal: [they, come, to, house my]
     gap: { word: tawa, options: [tawa, lon, sama] }
     wrong: [ona li kama e tomo mi]
     patterns: [prepositions]
@@ -76,7 +76,7 @@ sentences:
 
   - id: mi-pana-e-moku-tawa-sina
     sentence: mi pana e moku tawa sina
-    natural: I'm giving you food.
+    natural: I give food to you.
     literal: [I, give, food, to, you]
     gap: { word: pana, options: [pana, jo, lukin] }
     wrong: [mi pana e sina tawa moku]
@@ -84,7 +84,7 @@ sentences:
 
   - id: mi-mute-li-pana-e-moku-tawa-ona-mute
     sentence: mi mute li pana e moku tawa ona mute
-    natural: We gave them food.
+    natural: We give food to them.
     literal: [we, give, food, to, them]
     gap: { word: pana, options: [pana, wile, moku] }
     wrong: [mi mute li pana tawa ona mute e moku]
@@ -92,15 +92,15 @@ sentences:
 
   - id: mi-kama-tan-ma-suli
     sentence: mi kama tan ma suli
-    natural: I come from a big country.
-    literal: [I, come, from, country big]
+    natural: I come from a big land.
+    literal: [I, come, from, land big]
     gap: { word: tan, options: [tan, tawa, lon] }
     wrong: [mi kama e tan ma suli]
     patterns: [prepositions]
 
   - id: mi-lape-tan-ni
     sentence: mi lape tan ni
-    natural: That's why I'm sleeping.
+    natural: I'm sleeping because of this.
     literal: [I, sleep, because of, this]
     gap: { word: tan, options: [tan, tawa, lon] }
     wrong: [mi lape e tan ni]
@@ -108,7 +108,7 @@ sentences:
 
   - id: mi-moku-kepeken-ilo-moku
     sentence: mi moku kepeken ilo moku
-    natural: I eat with a fork.
+    natural: I eat using a fork.
     literal: [I, eat, using, tool eat]
     gap: { word: kepeken, options: [kepeken, lon, tawa] }
     wrong: [mi moku kepeken e ilo moku]
@@ -124,7 +124,7 @@ sentences:
 
   - id: jan-ni-li-sama-mi
     sentence: jan ni li sama mi
-    natural: That person is like me.
+    natural: This person is like me.
     literal: [person this, like, me]
     gap: { word: sama, options: [sama, tawa, lon] }
     wrong: [jan ni li sama e mi]
@@ -132,8 +132,8 @@ sentences:
 
   - id: ona-li-toki-sama-mama-ona
     sentence: ona li toki sama mama ona
-    natural: She talks like her mother.
-    literal: [she, talk, like, parent her]
+    natural: They talk like their parent.
+    literal: [they, talk, like, parent their]
     gap: { word: sama, options: [sama, tan, lon] }
     wrong: [ona li toki e sama mama ona]
     patterns: [prepositions]
@@ -148,16 +148,16 @@ sentences:
 
   - id: ona-li-tawa-kiwen
     sentence: ona li tawa kiwen
-    natural: She's going to the rock.
-    literal: [she, go, rock]
+    natural: They're going to the rock.
+    literal: [they, go, rock]
     gap: { word: kiwen, options: [kiwen, tomo, ma] }
     wrong: [ona li tawa e kiwen]
     patterns: [prep-verb]
 
   - id: mi-kepeken-poki-ni
     sentence: mi kepeken poki ni
-    natural: I'm using this cup.
-    literal: [I, use, cup this]
+    natural: I'm using this box.
+    literal: [I, use, box this]
     gap: { word: poki, options: [poki, ilo, kiwen] }
     wrong: [mi kepeken ni poki]
     patterns: [prep-verb, ni]
@@ -172,8 +172,8 @@ sentences:
 
   - id: kon-li-seli
     sentence: kon li seli
-    natural: The air is warm.
-    literal: [air, warm]
+    natural: The air is hot.
+    literal: [air, hot]
     gap: { word: kon, options: [kon, telo, kiwen] }
     wrong: [kon seli]
     patterns: [li]
@@ -181,7 +181,7 @@ sentences:
   - id: mi-wile-e-kon
     sentence: mi wile e kon
     natural: I need air.
-    literal: [I, need, air]
+    literal: [I, want, air]
     gap: { word: kon, options: [kon, telo, moku] }
     wrong: [mi wile kon]
     patterns: [e]
