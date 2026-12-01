@@ -11,7 +11,7 @@ else {
     el("a", { class: "klods-button klods-button--primary", href: `cards?unit=${unit.number}&deck=${deck}` }, label);
 
   render(
-    [["Units", "./"], [`Unit ${unit.number}`]],
+    [["Learn", "./"], [`Unit ${unit.number}`]],
     el("h1", {}, unitName(unit)),
 
     unit.patterns.length

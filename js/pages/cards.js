@@ -87,7 +87,7 @@ else {
   });
 
   render(
-    [["Units", "./"], [`Unit ${unit.number}`, `unit?unit=${unit.number}`], [name]],
+    [["Learn", "./"], [`Unit ${unit.number}`, `unit?unit=${unit.number}`], [name]],
     el(
       "section",
       { class: "klods-stack klods-stack--gap-5" },

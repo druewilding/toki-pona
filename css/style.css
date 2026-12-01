@@ -237,20 +237,20 @@ a.tile:focus-visible {
   justify-content: center;
 }
 
-/* ── Typing ────────────────────────────────────────────────────────────────────────────────── */
-.typing {
+/* ── Writing ────────────────────────────────────────────────────────────────────────────────── */
+.write {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
   gap: var(--klods-space-4);
 }
 
-.typing textarea,
-.typing__output {
+.write textarea,
+.write__output {
   min-height: 12rem;
   font-size: var(--klods-font-size-xl);
 }
 
-.typing__output {
+.write__output {
   padding: var(--klods-space-3);
   border: 1px dashed var(--klods-color-border);
   border-radius: var(--klods-radius-md);

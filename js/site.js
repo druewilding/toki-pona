@@ -84,7 +84,7 @@ export function topRow(crumbs = []) {
   return el("div", { class: "top-row" }, crumbs.length ? breadcrumb(crumbs) : el("span"), writingControl());
 }
 
-/** [["Units", "./"], ["Unit 1", "unit?unit=1"], ["Word cards"]]: the last one is where you are. */
+/** [["Learn", "./"], ["Unit 1", "unit?unit=1"], ["Word cards"]]: the last one is where you are. */
 export function breadcrumb(crumbs) {
   return el(
     "nav",
