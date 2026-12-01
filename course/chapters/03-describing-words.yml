@@ -19,7 +19,7 @@ patterns:
 sentences:
   - id: jan-lili-li-moku
     sentence: jan lili li moku
-    natural: The child is eating.
+    natural: The child is eating
     literal: [person small, eat]
     gap: { word: lili, options: [lili, suli, pona] }
     wrong: [lili jan li moku]
@@ -27,7 +27,7 @@ sentences:
 
   - id: mi-jo-e-kili-lili
     sentence: mi jo e kili lili
-    natural: I have a small fruit.
+    natural: I have a small fruit
     literal: [I, have, fruit small]
     gap: { word: lili, options: [lili, suli, mute] }
     wrong: [mi jo e lili kili]
@@ -35,7 +35,7 @@ sentences:
 
   - id: mi-lukin-lili-e-ona
     sentence: mi lukin lili e ona
-    natural: I see it a little.
+    natural: I see it a little
     literal: [I, see, a little, it]
     gap: { word: lili, options: [lili, mute, ike] }
     wrong: [mi lili lukin e ona]
@@ -43,7 +43,7 @@ sentences:
 
   - id: jan-mute-li-moku
     sentence: jan mute li moku
-    natural: Many people are eating.
+    natural: Many people are eating
     literal: [person many, eat]
     gap: { word: mute, options: [mute, lili, suli] }
     wrong: [mute jan li moku]
@@ -51,7 +51,7 @@ sentences:
 
   - id: mi-mute-li-moku
     sentence: mi mute li moku
-    natural: We're eating.
+    natural: We're eating
     literal: [we, eat]
     gap: { word: mute, options: [mute, lili, suli] }
     wrong: [mi mute moku]
@@ -59,7 +59,7 @@ sentences:
 
   - id: kili-li-pona-mute
     sentence: kili li pona mute
-    natural: The fruit is very good.
+    natural: The fruit is very good
     literal: [fruit, good, very]
     gap: { word: mute, options: [mute, lili, ike] }
     wrong: [kili li mute pona]
@@ -67,7 +67,7 @@ sentences:
 
   - id: ona-mute-li-pona
     sentence: ona mute li pona
-    natural: They're good.
+    natural: They're good
     literal: [they, good]
     gap: { word: mute, options: [mute, lili, pona] }
     wrong: [mute ona li pona]
@@ -75,7 +75,7 @@ sentences:
 
   - id: jan-ike-li-utala
     sentence: jan ike li utala
-    natural: A bad person is fighting.
+    natural: A bad person is fighting
     literal: [person bad, fight]
     gap: { word: ike, options: [ike, pona, lili] }
     wrong: [ike jan li utala]
@@ -83,7 +83,7 @@ sentences:
 
   - id: telo-li-ike
     sentence: telo li ike
-    natural: The water is bad.
+    natural: The water is bad
     literal: [water, bad]
     gap: { word: ike, options: [ike, pona, suli] }
     wrong: [telo ike]
@@ -91,7 +91,7 @@ sentences:
 
   - id: telo-jaki-li-ike
     sentence: telo jaki li ike
-    natural: Dirty water is bad.
+    natural: Dirty water is bad
     literal: [water dirty, bad]
     gap: { word: jaki, options: [jaki, pona, lili] }
     wrong: [jaki telo li ike]
@@ -99,7 +99,7 @@ sentences:
 
   - id: jan-lawa-li-moku-e-telo-jaki
     sentence: jan lawa li moku e telo jaki
-    natural: The leader drinks dirty water.
+    natural: The leader drinks dirty water
     literal: [person head, drink, water dirty]
     gap: { word: jaki, options: [jaki, suli, pona] }
     wrong: [jan lawa li moku e jaki telo]
@@ -107,7 +107,7 @@ sentences:
 
   - id: mi-lukin-e-tomo-suli
     sentence: mi lukin e tomo suli
-    natural: I see the big house.
+    natural: I see the big house
     literal: [I, see, house big]
     gap: { word: tomo, options: [tomo, ma, ilo] }
     wrong: [mi lukin e suli tomo]
@@ -115,7 +115,7 @@ sentences:
 
   - id: tomo-mi-li-lili
     sentence: tomo mi li lili
-    natural: My house is small.
+    natural: My house is small
     literal: [house, my, small]
     gap: { word: tomo, options: [tomo, ilo, kili] }
     wrong: [mi tomo li lili]
@@ -123,7 +123,7 @@ sentences:
 
   - id: jan-lawa-li-pona
     sentence: jan lawa li pona
-    natural: The leader is good.
+    natural: The leader is good
     literal: [person head, good]
     gap: { word: lawa, options: [lawa, lili, ike] }
     wrong: [lawa jan li pona]
@@ -131,7 +131,7 @@ sentences:
 
   - id: ona-li-lawa-e-ma
     sentence: ona li lawa e ma
-    natural: They lead the land.
+    natural: They lead the land
     literal: [they, lead, land]
     gap: { word: lawa, options: [lawa, jo, lukin] }
     wrong: [ona li lawa ma]
@@ -139,7 +139,7 @@ sentences:
 
   - id: suno-li-sewi
     sentence: suno li sewi
-    natural: The sun is high.
+    natural: The sun is high
     literal: [sun, high]
     gap: { word: sewi, options: [sewi, lili, ike] }
     wrong: [suno sewi]
@@ -147,7 +147,7 @@ sentences:
 
   - id: tomo-sewi-li-suli
     sentence: tomo sewi li suli
-    natural: The temple is big.
+    natural: The temple is big
     literal: [house holy, big]
     gap: { word: sewi, options: [sewi, lili, jaki] }
     wrong: [sewi tomo li suli]
@@ -155,7 +155,7 @@ sentences:
 
   - id: mi-utala-ike
     sentence: mi utala ike
-    natural: I fight badly.
+    natural: I fight badly
     literal: [I, fight, badly]
     gap: { word: utala, options: [utala, moku, lukin] }
     wrong: [mi ike utala]
@@ -163,7 +163,7 @@ sentences:
 
   - id: ona-li-lawa-e-utala
     sentence: ona li lawa e utala
-    natural: They lead the fight.
+    natural: They lead the fight
     literal: [they, lead, fight]
     gap: { word: utala, options: [utala, ma, ijo] }
     wrong: [ona li lawa utala]
@@ -171,7 +171,7 @@ sentences:
 
   - id: jan-lili-li-wile-e-telo-kili
     sentence: jan lili li wile e telo kili
-    natural: The children want fruit juice.
+    natural: The children want fruit juice
     literal: [person small, want, water fruit]
     gap: { word: kili, options: [kili, ma, tomo] }
     wrong: [jan lili li wile e kili telo]
@@ -179,7 +179,7 @@ sentences:
 
   - id: jan-ike-li-utala-e-ona-mute
     sentence: jan ike li utala e ona mute
-    natural: A bad person is fighting them.
+    natural: A bad person is fighting them
     literal: [person bad, fight, them]
     gap: { word: utala, options: [utala, lukin, pona] }
     wrong: [jan ike li utala ona mute]

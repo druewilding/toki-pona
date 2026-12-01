@@ -69,7 +69,7 @@ export default {
         {
           "id": "mi-moku",
           "sentence": "mi moku",
-          "natural": "I eat.",
+          "natural": "I eat",
           "literal": [
             "I",
             "eat"
@@ -78,7 +78,7 @@ export default {
         {
           "id": "mi-pona",
           "sentence": "mi pona",
-          "natural": "I'm good.",
+          "natural": "I'm good",
           "literal": [
             "I",
             "good"
@@ -87,7 +87,7 @@ export default {
         {
           "id": "mi-suli",
           "sentence": "mi suli",
-          "natural": "I'm big.",
+          "natural": "I'm big",
           "literal": [
             "I",
             "big"
@@ -96,7 +96,7 @@ export default {
         {
           "id": "sina-pona",
           "sentence": "sina pona",
-          "natural": "You're good.",
+          "natural": "You're good",
           "literal": [
             "you",
             "good"
@@ -105,7 +105,7 @@ export default {
         {
           "id": "sina-suli",
           "sentence": "sina suli",
-          "natural": "You're big.",
+          "natural": "You're big",
           "literal": [
             "you",
             "big"
@@ -114,7 +114,7 @@ export default {
         {
           "id": "sina-moku",
           "sentence": "sina moku",
-          "natural": "You eat.",
+          "natural": "You eat",
           "literal": [
             "you",
             "eat"
@@ -123,7 +123,7 @@ export default {
         {
           "id": "moku-li-pona",
           "sentence": "moku li pona",
-          "natural": "The food is good.",
+          "natural": "The food is good",
           "literal": [
             "food",
             "good"
@@ -132,7 +132,7 @@ export default {
         {
           "id": "jan-li-pona",
           "sentence": "jan li pona",
-          "natural": "The person is good.",
+          "natural": "The person is good",
           "literal": [
             "person",
             "good"
@@ -141,7 +141,7 @@ export default {
         {
           "id": "telo-li-pona",
           "sentence": "telo li pona",
-          "natural": "Water is good.",
+          "natural": "Water is good",
           "literal": [
             "water",
             "good"
@@ -150,7 +150,7 @@ export default {
         {
           "id": "telo-li-suli",
           "sentence": "telo li suli",
-          "natural": "The water is big.",
+          "natural": "The water is big",
           "literal": [
             "water",
             "big"
@@ -159,7 +159,7 @@ export default {
         {
           "id": "suno-li-suli",
           "sentence": "suno li suli",
-          "natural": "The sun is big.",
+          "natural": "The sun is big",
           "literal": [
             "sun",
             "big"
@@ -168,7 +168,7 @@ export default {
         {
           "id": "suno-li-suno",
           "sentence": "suno li suno",
-          "natural": "The sun is shining.",
+          "natural": "The sun is shining",
           "literal": [
             "sun",
             "shine"
@@ -177,7 +177,7 @@ export default {
         {
           "id": "ona-li-moku",
           "sentence": "ona li moku",
-          "natural": "They eat.",
+          "natural": "They eat",
           "literal": [
             "they",
             "eat"
@@ -186,7 +186,7 @@ export default {
         {
           "id": "ona-li-pona",
           "sentence": "ona li pona",
-          "natural": "They're good.",
+          "natural": "They're good",
           "literal": [
             "they",
             "good"
@@ -195,7 +195,7 @@ export default {
         {
           "id": "ona-li-suli",
           "sentence": "ona li suli",
-          "natural": "They're big.",
+          "natural": "They're big",
           "literal": [
             "they",
             "big"
@@ -204,7 +204,7 @@ export default {
         {
           "id": "jan-li-moku",
           "sentence": "jan li moku",
-          "natural": "The person is eating.",
+          "natural": "The person is eating",
           "literal": [
             "person",
             "eat"
@@ -213,7 +213,7 @@ export default {
         {
           "id": "jan-li-suli",
           "sentence": "jan li suli",
-          "natural": "The person is big.",
+          "natural": "The person is big",
           "literal": [
             "person",
             "big"
@@ -222,7 +222,7 @@ export default {
         {
           "id": "suno-li-pona",
           "sentence": "suno li pona",
-          "natural": "The sun is good.",
+          "natural": "The sun is good",
           "literal": [
             "sun",
             "good"
@@ -293,7 +293,7 @@ export default {
         {
           "id": "ona-li-moku-e-kili",
           "sentence": "ona li moku e kili",
-          "natural": "They're eating fruit.",
+          "natural": "They're eating fruit",
           "literal": [
             "they",
             "eat",
@@ -303,7 +303,7 @@ export default {
         {
           "id": "mi-lukin-e-ma",
           "sentence": "mi lukin e ma",
-          "natural": "I see the land.",
+          "natural": "I see the land",
           "literal": [
             "I",
             "see",
@@ -313,7 +313,7 @@ export default {
         {
           "id": "mi-jo-e-ijo",
           "sentence": "mi jo e ijo",
-          "natural": "I have something.",
+          "natural": "I have something",
           "literal": [
             "I",
             "have",
@@ -323,7 +323,7 @@ export default {
         {
           "id": "ijo-li-lukin-e-mi",
           "sentence": "ijo li lukin e mi",
-          "natural": "Something sees me.",
+          "natural": "Something sees me",
           "literal": [
             "something",
             "see",
@@ -333,7 +333,7 @@ export default {
         {
           "id": "mi-jo-e-ilo",
           "sentence": "mi jo e ilo",
-          "natural": "I have a tool.",
+          "natural": "I have a tool",
           "literal": [
             "I",
             "have",
@@ -343,7 +343,7 @@ export default {
         {
           "id": "ona-li-pona-e-ilo",
           "sentence": "ona li pona e ilo",
-          "natural": "They're fixing the tool.",
+          "natural": "They're fixing the tool",
           "literal": [
             "they",
             "make good",
@@ -353,7 +353,7 @@ export default {
         {
           "id": "jan-li-jo-e-telo",
           "sentence": "jan li jo e telo",
-          "natural": "The person has water.",
+          "natural": "The person has water",
           "literal": [
             "person",
             "have",
@@ -363,7 +363,7 @@ export default {
         {
           "id": "sina-jo-e-kili",
           "sentence": "sina jo e kili",
-          "natural": "You have fruit.",
+          "natural": "You have fruit",
           "literal": [
             "you",
             "have",
@@ -373,7 +373,7 @@ export default {
         {
           "id": "mi-moku-e-kili",
           "sentence": "mi moku e kili",
-          "natural": "I eat fruit.",
+          "natural": "I eat fruit",
           "literal": [
             "I",
             "eat",
@@ -383,7 +383,7 @@ export default {
         {
           "id": "kili-li-pona",
           "sentence": "kili li pona",
-          "natural": "Fruit is good.",
+          "natural": "Fruit is good",
           "literal": [
             "fruit",
             "good"
@@ -392,7 +392,7 @@ export default {
         {
           "id": "mi-lukin-e-suno",
           "sentence": "mi lukin e suno",
-          "natural": "I see the sun.",
+          "natural": "I see the sun",
           "literal": [
             "I",
             "see",
@@ -402,7 +402,7 @@ export default {
         {
           "id": "jan-li-lukin-e-sina",
           "sentence": "jan li lukin e sina",
-          "natural": "The person sees you.",
+          "natural": "The person sees you",
           "literal": [
             "person",
             "see",
@@ -412,7 +412,7 @@ export default {
         {
           "id": "ma-li-suli",
           "sentence": "ma li suli",
-          "natural": "The land is big.",
+          "natural": "The land is big",
           "literal": [
             "land",
             "big"
@@ -421,7 +421,7 @@ export default {
         {
           "id": "mi-lukin-e-ma-e-suno",
           "sentence": "mi lukin e ma e suno",
-          "natural": "I see the land and the sun.",
+          "natural": "I see the land and the sun",
           "literal": [
             "I",
             "see",
@@ -432,7 +432,7 @@ export default {
         {
           "id": "ilo-li-pakala",
           "sentence": "ilo li pakala",
-          "natural": "The tool is broken.",
+          "natural": "The tool is broken",
           "literal": [
             "tool",
             "broken"
@@ -441,7 +441,7 @@ export default {
         {
           "id": "jan-li-pakala-e-ilo",
           "sentence": "jan li pakala e ilo",
-          "natural": "The person broke the tool.",
+          "natural": "The person broke the tool",
           "literal": [
             "person",
             "break",
@@ -451,7 +451,7 @@ export default {
         {
           "id": "mi-wile-e-kili",
           "sentence": "mi wile e kili",
-          "natural": "I want fruit.",
+          "natural": "I want fruit",
           "literal": [
             "I",
             "want",
@@ -461,7 +461,7 @@ export default {
         {
           "id": "mi-wile-e-ijo",
           "sentence": "mi wile e ijo",
-          "natural": "I want something.",
+          "natural": "I want something",
           "literal": [
             "I",
             "want",
@@ -471,7 +471,7 @@ export default {
         {
           "id": "mi-moku-e-kili-e-telo",
           "sentence": "mi moku e kili e telo",
-          "natural": "I eat fruit and water.",
+          "natural": "I eat fruit and water",
           "literal": [
             "I",
             "eat",
@@ -482,7 +482,7 @@ export default {
         {
           "id": "mi-pona-e-ijo",
           "sentence": "mi pona e ijo",
-          "natural": "I'm fixing something.",
+          "natural": "I'm fixing something",
           "literal": [
             "I",
             "make good",
@@ -492,7 +492,7 @@ export default {
         {
           "id": "mi-telo-e-mi",
           "sentence": "mi telo e mi",
-          "natural": "I'm washing myself.",
+          "natural": "I'm washing myself",
           "literal": [
             "I",
             "wash",
@@ -560,7 +560,7 @@ export default {
         {
           "id": "jan-lili-li-moku",
           "sentence": "jan lili li moku",
-          "natural": "The child is eating.",
+          "natural": "The child is eating",
           "literal": [
             "person small",
             "eat"
@@ -569,7 +569,7 @@ export default {
         {
           "id": "mi-jo-e-kili-lili",
           "sentence": "mi jo e kili lili",
-          "natural": "I have a small fruit.",
+          "natural": "I have a small fruit",
           "literal": [
             "I",
             "have",
@@ -579,7 +579,7 @@ export default {
         {
           "id": "mi-lukin-lili-e-ona",
           "sentence": "mi lukin lili e ona",
-          "natural": "I see it a little.",
+          "natural": "I see it a little",
           "literal": [
             "I",
             "see",
@@ -590,7 +590,7 @@ export default {
         {
           "id": "jan-mute-li-moku",
           "sentence": "jan mute li moku",
-          "natural": "Many people are eating.",
+          "natural": "Many people are eating",
           "literal": [
             "person many",
             "eat"
@@ -599,7 +599,7 @@ export default {
         {
           "id": "mi-mute-li-moku",
           "sentence": "mi mute li moku",
-          "natural": "We're eating.",
+          "natural": "We're eating",
           "literal": [
             "we",
             "eat"
@@ -608,7 +608,7 @@ export default {
         {
           "id": "kili-li-pona-mute",
           "sentence": "kili li pona mute",
-          "natural": "The fruit is very good.",
+          "natural": "The fruit is very good",
           "literal": [
             "fruit",
             "good",
@@ -618,7 +618,7 @@ export default {
         {
           "id": "ona-mute-li-pona",
           "sentence": "ona mute li pona",
-          "natural": "They're good.",
+          "natural": "They're good",
           "literal": [
             "they",
             "good"
@@ -627,7 +627,7 @@ export default {
         {
           "id": "jan-ike-li-utala",
           "sentence": "jan ike li utala",
-          "natural": "A bad person is fighting.",
+          "natural": "A bad person is fighting",
           "literal": [
             "person bad",
             "fight"
@@ -636,7 +636,7 @@ export default {
         {
           "id": "telo-li-ike",
           "sentence": "telo li ike",
-          "natural": "The water is bad.",
+          "natural": "The water is bad",
           "literal": [
             "water",
             "bad"
@@ -645,7 +645,7 @@ export default {
         {
           "id": "telo-jaki-li-ike",
           "sentence": "telo jaki li ike",
-          "natural": "Dirty water is bad.",
+          "natural": "Dirty water is bad",
           "literal": [
             "water dirty",
             "bad"
@@ -654,7 +654,7 @@ export default {
         {
           "id": "jan-lawa-li-moku-e-telo-jaki",
           "sentence": "jan lawa li moku e telo jaki",
-          "natural": "The leader drinks dirty water.",
+          "natural": "The leader drinks dirty water",
           "literal": [
             "person head",
             "drink",
@@ -664,7 +664,7 @@ export default {
         {
           "id": "mi-lukin-e-tomo-suli",
           "sentence": "mi lukin e tomo suli",
-          "natural": "I see the big house.",
+          "natural": "I see the big house",
           "literal": [
             "I",
             "see",
@@ -674,7 +674,7 @@ export default {
         {
           "id": "tomo-mi-li-lili",
           "sentence": "tomo mi li lili",
-          "natural": "My house is small.",
+          "natural": "My house is small",
           "literal": [
             "house",
             "my",
@@ -684,7 +684,7 @@ export default {
         {
           "id": "jan-lawa-li-pona",
           "sentence": "jan lawa li pona",
-          "natural": "The leader is good.",
+          "natural": "The leader is good",
           "literal": [
             "person head",
             "good"
@@ -693,7 +693,7 @@ export default {
         {
           "id": "ona-li-lawa-e-ma",
           "sentence": "ona li lawa e ma",
-          "natural": "They lead the land.",
+          "natural": "They lead the land",
           "literal": [
             "they",
             "lead",
@@ -703,7 +703,7 @@ export default {
         {
           "id": "suno-li-sewi",
           "sentence": "suno li sewi",
-          "natural": "The sun is high.",
+          "natural": "The sun is high",
           "literal": [
             "sun",
             "high"
@@ -712,7 +712,7 @@ export default {
         {
           "id": "tomo-sewi-li-suli",
           "sentence": "tomo sewi li suli",
-          "natural": "The temple is big.",
+          "natural": "The temple is big",
           "literal": [
             "house holy",
             "big"
@@ -721,7 +721,7 @@ export default {
         {
           "id": "mi-utala-ike",
           "sentence": "mi utala ike",
-          "natural": "I fight badly.",
+          "natural": "I fight badly",
           "literal": [
             "I",
             "fight",
@@ -731,7 +731,7 @@ export default {
         {
           "id": "ona-li-lawa-e-utala",
           "sentence": "ona li lawa e utala",
-          "natural": "They lead the fight.",
+          "natural": "They lead the fight",
           "literal": [
             "they",
             "lead",
@@ -741,7 +741,7 @@ export default {
         {
           "id": "jan-lili-li-wile-e-telo-kili",
           "sentence": "jan lili li wile e telo kili",
-          "natural": "The children want fruit juice.",
+          "natural": "The children want fruit juice",
           "literal": [
             "person small",
             "want",
@@ -751,7 +751,7 @@ export default {
         {
           "id": "jan-ike-li-utala-e-ona-mute",
           "sentence": "jan ike li utala e ona mute",
-          "natural": "A bad person is fighting them.",
+          "natural": "A bad person is fighting them",
           "literal": [
             "person bad",
             "fight",
@@ -818,7 +818,7 @@ export default {
         {
           "id": "ni-li-pona",
           "sentence": "ni li pona",
-          "natural": "This is good.",
+          "natural": "This is good",
           "literal": [
             "this",
             "good"
@@ -827,7 +827,7 @@ export default {
         {
           "id": "jan-ni-li-pona",
           "sentence": "jan ni li pona",
-          "natural": "This person is good.",
+          "natural": "This person is good",
           "literal": [
             "person this",
             "good"
@@ -836,7 +836,7 @@ export default {
         {
           "id": "jan-li-lukin-e-ijo-ni",
           "sentence": "jan li lukin e ijo ni",
-          "natural": "The person sees this thing.",
+          "natural": "The person sees this thing",
           "literal": [
             "person",
             "see",
@@ -846,7 +846,7 @@ export default {
         {
           "id": "mama-mi-li-pona",
           "sentence": "mama mi li pona",
-          "natural": "My parent is good.",
+          "natural": "My parent is good",
           "literal": [
             "parent my",
             "good"
@@ -855,7 +855,7 @@ export default {
         {
           "id": "mama-li-jo-e-jan-lili",
           "sentence": "mama li jo e jan lili",
-          "natural": "The parent has a child.",
+          "natural": "The parent has a child",
           "literal": [
             "parent",
             "have",
@@ -865,7 +865,7 @@ export default {
         {
           "id": "jan-meli-li-toki",
           "sentence": "jan meli li toki",
-          "natural": "The woman is talking.",
+          "natural": "The woman is talking",
           "literal": [
             "person female",
             "talk"
@@ -874,7 +874,7 @@ export default {
         {
           "id": "meli-ni-li-mama-mi",
           "sentence": "meli ni li mama mi",
-          "natural": "This woman is my parent.",
+          "natural": "This woman is my parent",
           "literal": [
             "woman this",
             "parent my"
@@ -883,7 +883,7 @@ export default {
         {
           "id": "jan-mije-li-suli",
           "sentence": "jan mije li suli",
-          "natural": "The man is big.",
+          "natural": "The man is big",
           "literal": [
             "person male",
             "big"
@@ -892,7 +892,7 @@ export default {
         {
           "id": "mije-ni-li-lawa",
           "sentence": "mije ni li lawa",
-          "natural": "This man leads.",
+          "natural": "This man leads",
           "literal": [
             "man this",
             "lead"
@@ -901,7 +901,7 @@ export default {
         {
           "id": "jan-tonsi-li-pona",
           "sentence": "jan tonsi li pona",
-          "natural": "The nonbinary person is good.",
+          "natural": "The nonbinary person is good",
           "literal": [
             "person nonbinary",
             "good"
@@ -910,7 +910,7 @@ export default {
         {
           "id": "mi-tonsi",
           "sentence": "mi tonsi",
-          "natural": "I'm nonbinary.",
+          "natural": "I'm nonbinary",
           "literal": [
             "I",
             "nonbinary"
@@ -919,7 +919,7 @@ export default {
         {
           "id": "sina-jo-e-len-nasa",
           "sentence": "sina jo e len nasa",
-          "natural": "You have strange clothes.",
+          "natural": "You have strange clothes",
           "literal": [
             "you",
             "have",
@@ -929,7 +929,7 @@ export default {
         {
           "id": "len-mi-li-jaki",
           "sentence": "len mi li jaki",
-          "natural": "My clothes are dirty.",
+          "natural": "My clothes are dirty",
           "literal": [
             "clothes my",
             "dirty"
@@ -938,7 +938,7 @@ export default {
         {
           "id": "jan-ni-li-nasa",
           "sentence": "jan ni li nasa",
-          "natural": "This person is strange.",
+          "natural": "This person is strange",
           "literal": [
             "person this",
             "strange"
@@ -947,7 +947,7 @@ export default {
         {
           "id": "mi-mute-li-moku-e-telo-nasa",
           "sentence": "mi mute li moku e telo nasa",
-          "natural": "We're drinking alcohol.",
+          "natural": "We're drinking alcohol",
           "literal": [
             "we",
             "drink",
@@ -957,7 +957,7 @@ export default {
         {
           "id": "suno-li-seli-e-ma",
           "sentence": "suno li seli e ma",
-          "natural": "The sun heats the land.",
+          "natural": "The sun heats the land",
           "literal": [
             "sun",
             "make hot",
@@ -967,7 +967,7 @@ export default {
         {
           "id": "telo-li-seli",
           "sentence": "telo li seli",
-          "natural": "The water is hot.",
+          "natural": "The water is hot",
           "literal": [
             "water",
             "hot"
@@ -976,7 +976,7 @@ export default {
         {
           "id": "mi-toki",
           "sentence": "mi toki",
-          "natural": "I'm talking.",
+          "natural": "I'm talking",
           "literal": [
             "I",
             "talk"
@@ -985,7 +985,7 @@ export default {
         {
           "id": "toki-pona-li-pona",
           "sentence": "toki pona li pona",
-          "natural": "Toki Pona is good.",
+          "natural": "Toki Pona is good",
           "literal": [
             "language good",
             "good"
@@ -994,7 +994,7 @@ export default {
         {
           "id": "ona-mute-li-toki-utala",
           "sentence": "ona mute li toki utala",
-          "natural": "They're arguing.",
+          "natural": "They're arguing",
           "literal": [
             "they",
             "talk",
@@ -1058,7 +1058,7 @@ export default {
         {
           "id": "mi-lape-ala",
           "sentence": "mi lape ala",
-          "natural": "I'm not sleeping.",
+          "natural": "I'm not sleeping",
           "literal": [
             "I",
             "sleep",
@@ -1068,7 +1068,7 @@ export default {
         {
           "id": "jan-ala-li-toki",
           "sentence": "jan ala li toki",
-          "natural": "Nobody is talking.",
+          "natural": "Nobody is talking",
           "literal": [
             "person no",
             "talk"
@@ -1077,7 +1077,7 @@ export default {
         {
           "id": "mi-wile-ala-e-ni",
           "sentence": "mi wile ala e ni",
-          "natural": "I don't want this.",
+          "natural": "I don't want this",
           "literal": [
             "I",
             "want",
@@ -1139,7 +1139,7 @@ export default {
         {
           "id": "mi-sona-e-ni",
           "sentence": "mi sona e ni",
-          "natural": "I know this.",
+          "natural": "I know this",
           "literal": [
             "I",
             "know",
@@ -1161,7 +1161,7 @@ export default {
         {
           "id": "mi-lape",
           "sentence": "mi lape",
-          "natural": "I'm sleeping.",
+          "natural": "I'm sleeping",
           "literal": [
             "I",
             "sleep"
@@ -1170,7 +1170,7 @@ export default {
         {
           "id": "jan-lili-li-lape-ala",
           "sentence": "jan lili li lape ala",
-          "natural": "The child isn't sleeping.",
+          "natural": "The child isn't sleeping",
           "literal": [
             "person small",
             "sleep",
@@ -1180,7 +1180,7 @@ export default {
         {
           "id": "mi-pali",
           "sentence": "mi pali",
-          "natural": "I'm working.",
+          "natural": "I'm working",
           "literal": [
             "I",
             "work"
@@ -1189,7 +1189,7 @@ export default {
         {
           "id": "ona-li-pali-e-tomo",
           "sentence": "ona li pali e tomo",
-          "natural": "They're building a house.",
+          "natural": "They're building a house",
           "literal": [
             "they",
             "build",
@@ -1210,7 +1210,7 @@ export default {
         {
           "id": "musi-li-pona",
           "sentence": "musi li pona",
-          "natural": "Fun is good.",
+          "natural": "Fun is good",
           "literal": [
             "fun",
             "good"
@@ -1219,7 +1219,7 @@ export default {
         {
           "id": "mi-musi-ala",
           "sentence": "mi musi ala",
-          "natural": "I'm not having fun.",
+          "natural": "I'm not having fun",
           "literal": [
             "I",
             "have fun",
@@ -1229,7 +1229,7 @@ export default {
         {
           "id": "jan-ni-li-wawa",
           "sentence": "jan ni li wawa",
-          "natural": "This person is strong.",
+          "natural": "This person is strong",
           "literal": [
             "person this",
             "strong"
@@ -1238,7 +1238,7 @@ export default {
         {
           "id": "mi-wawa-ala",
           "sentence": "mi wawa ala",
-          "natural": "I'm not strong.",
+          "natural": "I'm not strong",
           "literal": [
             "I",
             "strong",
@@ -1304,7 +1304,7 @@ export default {
         {
           "id": "mi-wile-moku",
           "sentence": "mi wile moku",
-          "natural": "I want to eat.",
+          "natural": "I want to eat",
           "literal": [
             "I",
             "want",
@@ -1314,7 +1314,7 @@ export default {
         {
           "id": "ona-li-wile-jo-e-ilo",
           "sentence": "ona li wile jo e ilo",
-          "natural": "They want to have a tool.",
+          "natural": "They want to have a tool",
           "literal": [
             "they",
             "want",
@@ -1325,7 +1325,7 @@ export default {
         {
           "id": "mi-wile-lukin-e-ma",
           "sentence": "mi wile lukin e ma",
-          "natural": "I want to see the land.",
+          "natural": "I want to see the land",
           "literal": [
             "I",
             "want",
@@ -1348,7 +1348,7 @@ export default {
         {
           "id": "mi-ken-lape",
           "sentence": "mi ken lape",
-          "natural": "I can sleep.",
+          "natural": "I can sleep",
           "literal": [
             "I",
             "can",
@@ -1370,7 +1370,7 @@ export default {
         {
           "id": "jan-lili-li-ken-ala-moku-e-telo-nasa",
           "sentence": "jan lili li ken ala moku e telo nasa",
-          "natural": "Children can't drink alcohol.",
+          "natural": "Children can't drink alcohol",
           "literal": [
             "person small",
             "can",
@@ -1382,7 +1382,7 @@ export default {
         {
           "id": "jan-li-kama",
           "sentence": "jan li kama",
-          "natural": "The person is coming.",
+          "natural": "The person is coming",
           "literal": [
             "person",
             "come"
@@ -1391,7 +1391,7 @@ export default {
         {
           "id": "mi-kama-sona-e-toki-pona",
           "sentence": "mi kama sona e toki pona",
-          "natural": "I'm learning Toki Pona.",
+          "natural": "I'm learning Toki Pona",
           "literal": [
             "I",
             "come",
@@ -1402,7 +1402,7 @@ export default {
         {
           "id": "mi-kama-jo-e-telo",
           "sentence": "mi kama jo e telo",
-          "natural": "I got the water.",
+          "natural": "I got the water",
           "literal": [
             "I",
             "come",
@@ -1413,7 +1413,7 @@ export default {
         {
           "id": "mi-awen",
           "sentence": "mi awen",
-          "natural": "I'm staying.",
+          "natural": "I'm staying",
           "literal": [
             "I",
             "stay"
@@ -1422,7 +1422,7 @@ export default {
         {
           "id": "ona-li-awen-pali",
           "sentence": "ona li awen pali",
-          "natural": "They keep working.",
+          "natural": "They keep working",
           "literal": [
             "they",
             "keep",
@@ -1432,7 +1432,7 @@ export default {
         {
           "id": "mi-alasa-e-moku",
           "sentence": "mi alasa e moku",
-          "natural": "I'm searching for food.",
+          "natural": "I'm searching for food",
           "literal": [
             "I",
             "search",
@@ -1442,7 +1442,7 @@ export default {
         {
           "id": "mi-alasa-pali-e-tomo",
           "sentence": "mi alasa pali e tomo",
-          "natural": "I'm trying to build a house.",
+          "natural": "I'm trying to build a house",
           "literal": [
             "I",
             "try",
@@ -1453,7 +1453,7 @@ export default {
         {
           "id": "mi-open-pali",
           "sentence": "mi open pali",
-          "natural": "I'm starting work.",
+          "natural": "I'm starting work",
           "literal": [
             "I",
             "start",
@@ -1463,7 +1463,7 @@ export default {
         {
           "id": "ona-li-open-e-tomo",
           "sentence": "ona li open e tomo",
-          "natural": "They're opening the house.",
+          "natural": "They're opening the house",
           "literal": [
             "they",
             "open",
@@ -1473,7 +1473,7 @@ export default {
         {
           "id": "mi-pini-moku",
           "sentence": "mi pini moku",
-          "natural": "I've finished eating.",
+          "natural": "I've finished eating",
           "literal": [
             "I",
             "finish",
@@ -1483,7 +1483,7 @@ export default {
         {
           "id": "pali-li-pini",
           "sentence": "pali li pini",
-          "natural": "The work is finished.",
+          "natural": "The work is finished",
           "literal": [
             "work",
             "finished"
@@ -1492,7 +1492,7 @@ export default {
         {
           "id": "mi-sona-pali-e-tomo",
           "sentence": "mi sona pali e tomo",
-          "natural": "I know how to build a house.",
+          "natural": "I know how to build a house",
           "literal": [
             "I",
             "know",
@@ -1565,7 +1565,7 @@ export default {
         {
           "id": "mi-lon-tomo",
           "sentence": "mi lon tomo",
-          "natural": "I'm in the house.",
+          "natural": "I'm in the house",
           "literal": [
             "I",
             "at",
@@ -1575,7 +1575,7 @@ export default {
         {
           "id": "kili-li-lon-poki",
           "sentence": "kili li lon poki",
-          "natural": "The fruit is in the box.",
+          "natural": "The fruit is in the box",
           "literal": [
             "fruit",
             "in",
@@ -1585,7 +1585,7 @@ export default {
         {
           "id": "mi-moku-lon-tomo",
           "sentence": "mi moku lon tomo",
-          "natural": "I eat in the house.",
+          "natural": "I eat in the house",
           "literal": [
             "I",
             "eat",
@@ -1596,7 +1596,7 @@ export default {
         {
           "id": "mi-tawa-tomo-mi",
           "sentence": "mi tawa tomo mi",
-          "natural": "I'm going to my house.",
+          "natural": "I'm going to my house",
           "literal": [
             "I",
             "go",
@@ -1606,7 +1606,7 @@ export default {
         {
           "id": "ona-li-kama-tawa-tomo-mi",
           "sentence": "ona li kama tawa tomo mi",
-          "natural": "They're coming to my house.",
+          "natural": "They're coming to my house",
           "literal": [
             "they",
             "come",
@@ -1617,7 +1617,7 @@ export default {
         {
           "id": "kili-li-pona-tawa-mi",
           "sentence": "kili li pona tawa mi",
-          "natural": "I like fruit.",
+          "natural": "I like fruit",
           "literal": [
             "fruit",
             "good",
@@ -1628,7 +1628,7 @@ export default {
         {
           "id": "utala-li-ike-tawa-mi",
           "sentence": "utala li ike tawa mi",
-          "natural": "I don't like fighting.",
+          "natural": "I don't like fighting",
           "literal": [
             "fighting",
             "bad",
@@ -1639,7 +1639,7 @@ export default {
         {
           "id": "mi-pana-e-moku-tawa-sina",
           "sentence": "mi pana e moku tawa sina",
-          "natural": "I give food to you.",
+          "natural": "I give food to you",
           "literal": [
             "I",
             "give",
@@ -1651,7 +1651,7 @@ export default {
         {
           "id": "mi-mute-li-pana-e-moku-tawa-ona-mute",
           "sentence": "mi mute li pana e moku tawa ona mute",
-          "natural": "We give food to them.",
+          "natural": "We give food to them",
           "literal": [
             "we",
             "give",
@@ -1663,7 +1663,7 @@ export default {
         {
           "id": "mi-kama-tan-ma-suli",
           "sentence": "mi kama tan ma suli",
-          "natural": "I come from a big land.",
+          "natural": "I come from a big land",
           "literal": [
             "I",
             "come",
@@ -1674,7 +1674,7 @@ export default {
         {
           "id": "mi-lape-tan-ni",
           "sentence": "mi lape tan ni",
-          "natural": "I'm sleeping because of this.",
+          "natural": "I'm sleeping because of this",
           "literal": [
             "I",
             "sleep",
@@ -1685,7 +1685,7 @@ export default {
         {
           "id": "mi-moku-kepeken-ilo-moku",
           "sentence": "mi moku kepeken ilo moku",
-          "natural": "I eat using a fork.",
+          "natural": "I eat using a fork",
           "literal": [
             "I",
             "eat",
@@ -1696,7 +1696,7 @@ export default {
         {
           "id": "mi-kepeken-ilo",
           "sentence": "mi kepeken ilo",
-          "natural": "I'm using a tool.",
+          "natural": "I'm using a tool",
           "literal": [
             "I",
             "use",
@@ -1706,7 +1706,7 @@ export default {
         {
           "id": "jan-ni-li-sama-mi",
           "sentence": "jan ni li sama mi",
-          "natural": "This person is like me.",
+          "natural": "This person is like me",
           "literal": [
             "person this",
             "like",
@@ -1716,7 +1716,7 @@ export default {
         {
           "id": "ona-li-toki-sama-mama-ona",
           "sentence": "ona li toki sama mama ona",
-          "natural": "They talk like their parent.",
+          "natural": "They talk like their parent",
           "literal": [
             "they",
             "talk",
@@ -1727,7 +1727,7 @@ export default {
         {
           "id": "kiwen-li-suli",
           "sentence": "kiwen li suli",
-          "natural": "The rock is big.",
+          "natural": "The rock is big",
           "literal": [
             "rock",
             "big"
@@ -1736,7 +1736,7 @@ export default {
         {
           "id": "ona-li-tawa-kiwen",
           "sentence": "ona li tawa kiwen",
-          "natural": "They're going to the rock.",
+          "natural": "They're going to the rock",
           "literal": [
             "they",
             "go",
@@ -1746,7 +1746,7 @@ export default {
         {
           "id": "mi-kepeken-poki-ni",
           "sentence": "mi kepeken poki ni",
-          "natural": "I'm using this box.",
+          "natural": "I'm using this box",
           "literal": [
             "I",
             "use",
@@ -1756,7 +1756,7 @@ export default {
         {
           "id": "ilo-li-lon-poki",
           "sentence": "ilo li lon poki",
-          "natural": "The tools are in the box.",
+          "natural": "The tools are in the box",
           "literal": [
             "tool",
             "in",
@@ -1766,7 +1766,7 @@ export default {
         {
           "id": "kon-li-seli",
           "sentence": "kon li seli",
-          "natural": "The air is hot.",
+          "natural": "The air is hot",
           "literal": [
             "air",
             "hot"
@@ -1775,7 +1775,7 @@ export default {
         {
           "id": "mi-wile-e-kon",
           "sentence": "mi wile e kon",
-          "natural": "I want air.",
+          "natural": "I want air",
           "literal": [
             "I",
             "want",
@@ -1833,7 +1833,7 @@ export default {
         {
           "id": "ma-li-lon-anpa-mi",
           "sentence": "ma li lon anpa mi",
-          "natural": "The land is below me.",
+          "natural": "The land is below me",
           "literal": [
             "land",
             "at",
@@ -1844,7 +1844,7 @@ export default {
         {
           "id": "mi-tawa-anpa",
           "sentence": "mi tawa anpa",
-          "natural": "I'm going down.",
+          "natural": "I'm going down",
           "literal": [
             "I",
             "go",
@@ -1854,7 +1854,7 @@ export default {
         {
           "id": "jan-li-lon-insa-tomo",
           "sentence": "jan li lon insa tomo",
-          "natural": "A person is inside the house.",
+          "natural": "A person is inside the house",
           "literal": [
             "person",
             "at",
@@ -1865,7 +1865,7 @@ export default {
         {
           "id": "moku-li-lon-insa-mi",
           "sentence": "moku li lon insa mi",
-          "natural": "The food is inside me.",
+          "natural": "The food is inside me",
           "literal": [
             "food",
             "at",
@@ -1876,7 +1876,7 @@ export default {
         {
           "id": "telo-suli-li-lon-monsi-mi",
           "sentence": "telo suli li lon monsi mi",
-          "natural": "The sea is behind me.",
+          "natural": "The sea is behind me",
           "literal": [
             "water big",
             "at",
@@ -1887,7 +1887,7 @@ export default {
         {
           "id": "ijo-ike-li-lon-monsi-mi",
           "sentence": "ijo ike li lon monsi mi",
-          "natural": "The bad things are behind me.",
+          "natural": "The bad things are behind me",
           "literal": [
             "thing bad",
             "at",
@@ -1898,7 +1898,7 @@ export default {
         {
           "id": "mi-moku-lon-poka-sina",
           "sentence": "mi moku lon poka sina",
-          "natural": "I'm eating next to you.",
+          "natural": "I'm eating next to you",
           "literal": [
             "I",
             "eat",
@@ -1910,7 +1910,7 @@ export default {
         {
           "id": "jan-pona-mi-li-lon-poka-mi",
           "sentence": "jan pona mi li lon poka mi",
-          "natural": "My friend is next to me.",
+          "natural": "My friend is next to me",
           "literal": [
             "person good my",
             "at",
@@ -1921,7 +1921,7 @@ export default {
         {
           "id": "mi-lon-poka-tomo",
           "sentence": "mi lon poka tomo",
-          "natural": "I'm next to the house.",
+          "natural": "I'm next to the house",
           "literal": [
             "I",
             "at",
@@ -1932,7 +1932,7 @@ export default {
         {
           "id": "tomo-li-lon-sinpin-mi",
           "sentence": "tomo li lon sinpin mi",
-          "natural": "The house is in front of me.",
+          "natural": "The house is in front of me",
           "literal": [
             "house",
             "at",
@@ -1943,7 +1943,7 @@ export default {
         {
           "id": "mi-lon-sinpin-tomo",
           "sentence": "mi lon sinpin tomo",
-          "natural": "I'm in front of the house.",
+          "natural": "I'm in front of the house",
           "literal": [
             "I",
             "at",
@@ -1954,7 +1954,7 @@ export default {
         {
           "id": "noka-mi-li-pakala",
           "sentence": "noka mi li pakala",
-          "natural": "My leg is broken.",
+          "natural": "My leg is broken",
           "literal": [
             "leg my",
             "broken"
@@ -1963,7 +1963,7 @@ export default {
         {
           "id": "noka-mi-li-lili",
           "sentence": "noka mi li lili",
-          "natural": "My leg is small.",
+          "natural": "My leg is small",
           "literal": [
             "leg my",
             "small"
@@ -1972,7 +1972,7 @@ export default {
         {
           "id": "sijelo-mi-li-wawa",
           "sentence": "sijelo mi li wawa",
-          "natural": "My body is strong.",
+          "natural": "My body is strong",
           "literal": [
             "body my",
             "strong"
@@ -1981,7 +1981,7 @@ export default {
         {
           "id": "sijelo-ona-li-seli",
           "sentence": "sijelo ona li seli",
-          "natural": "Their body is hot.",
+          "natural": "Their body is hot",
           "literal": [
             "body their",
             "hot"
@@ -1990,7 +1990,7 @@ export default {
         {
           "id": "lupa-li-lon-sinpin-tomo",
           "sentence": "lupa li lon sinpin tomo",
-          "natural": "The door is at the front of the house.",
+          "natural": "The door is at the front of the house",
           "literal": [
             "door",
             "at",
@@ -2001,7 +2001,7 @@ export default {
         {
           "id": "mi-open-e-lupa",
           "sentence": "mi open e lupa",
-          "natural": "I'm opening the door.",
+          "natural": "I'm opening the door",
           "literal": [
             "I",
             "open",
@@ -2011,7 +2011,7 @@ export default {
         {
           "id": "suno-li-lon-sewi-mi",
           "sentence": "suno li lon sewi mi",
-          "natural": "The sun is above me.",
+          "natural": "The sun is above me",
           "literal": [
             "sun",
             "at",
@@ -2071,7 +2071,7 @@ export default {
         {
           "id": "tomo-pi-telo-nasa-li-suli",
           "sentence": "tomo pi telo nasa li suli",
-          "natural": "The bar is big.",
+          "natural": "The bar is big",
           "literal": [
             "house",
             "of",
@@ -2082,7 +2082,7 @@ export default {
         {
           "id": "jan-pi-toki-pona-li-pona",
           "sentence": "jan pi toki pona li pona",
-          "natural": "Toki Pona speakers are good.",
+          "natural": "Toki Pona speakers are good",
           "literal": [
             "person",
             "of",
@@ -2093,7 +2093,7 @@ export default {
         {
           "id": "jan-sonja-li-mama-pi-toki-pona",
           "sentence": "jan Sonja li mama pi toki pona",
-          "natural": "Sonja is the parent of Toki Pona.",
+          "natural": "Sonja is the parent of Toki Pona",
           "literal": [
             "person Sonja",
             "parent",
@@ -2104,7 +2104,7 @@ export default {
         {
           "id": "mi-jan-sonja",
           "sentence": "mi jan Sonja",
-          "natural": "I'm Sonja.",
+          "natural": "I'm Sonja",
           "literal": [
             "I",
             "person Sonja"
@@ -2113,7 +2113,7 @@ export default {
         {
           "id": "nimi-mi-li-sonja",
           "sentence": "nimi mi li Sonja",
-          "natural": "My name is Sonja.",
+          "natural": "My name is Sonja",
           "literal": [
             "name my",
             "Sonja"
@@ -2131,7 +2131,7 @@ export default {
         {
           "id": "kulupu-mi-li-suli",
           "sentence": "kulupu mi li suli",
-          "natural": "My group is big.",
+          "natural": "My group is big",
           "literal": [
             "group my",
             "big"
@@ -2140,7 +2140,7 @@ export default {
         {
           "id": "kulupu-pi-toki-pona-li-pona",
           "sentence": "kulupu pi toki pona li pona",
-          "natural": "The Toki Pona group is good.",
+          "natural": "The Toki Pona group is good",
           "literal": [
             "group",
             "of",
@@ -2151,7 +2151,7 @@ export default {
         {
           "id": "mi-lukin-e-lipu",
           "sentence": "mi lukin e lipu",
-          "natural": "I'm reading a book.",
+          "natural": "I'm reading a book",
           "literal": [
             "I",
             "read",
@@ -2161,7 +2161,7 @@ export default {
         {
           "id": "lipu-ni-li-pona-tawa-mi",
           "sentence": "lipu ni li pona tawa mi",
-          "natural": "I like this book.",
+          "natural": "I like this book",
           "literal": [
             "book this",
             "good",
@@ -2172,7 +2172,7 @@ export default {
         {
           "id": "mi-sitelen-e-nimi-mi",
           "sentence": "mi sitelen e nimi mi",
-          "natural": "I'm writing my name.",
+          "natural": "I'm writing my name",
           "literal": [
             "I",
             "write",
@@ -2182,7 +2182,7 @@ export default {
         {
           "id": "sitelen-pona-li-pona-lukin",
           "sentence": "sitelen pona li pona lukin",
-          "natural": "sitelen pona is pretty.",
+          "natural": "sitelen pona is pretty",
           "literal": [
             "writing good",
             "good",
@@ -2192,7 +2192,7 @@ export default {
         {
           "id": "nasin-ni-li-pona",
           "sentence": "nasin ni li pona",
-          "natural": "This way is good.",
+          "natural": "This way is good",
           "literal": [
             "way this",
             "good"
@@ -2201,7 +2201,7 @@ export default {
         {
           "id": "mi-sona-e-nasin",
           "sentence": "mi sona e nasin",
-          "natural": "I know the way.",
+          "natural": "I know the way",
           "literal": [
             "I",
             "know",
@@ -2211,7 +2211,7 @@ export default {
         {
           "id": "ona-li-jan-ante",
           "sentence": "ona li jan ante",
-          "natural": "They're a different person.",
+          "natural": "They're a different person",
           "literal": [
             "they",
             "person different"
@@ -2220,7 +2220,7 @@ export default {
         {
           "id": "mi-ante-e-nasin-mi",
           "sentence": "mi ante e nasin mi",
-          "natural": "I'm changing my ways.",
+          "natural": "I'm changing my ways",
           "literal": [
             "I",
             "change",
@@ -2230,7 +2230,7 @@ export default {
         {
           "id": "toki-inli-li-ante",
           "sentence": "toki Inli li ante",
-          "natural": "English is different.",
+          "natural": "English is different",
           "literal": [
             "language English",
             "different"
@@ -2239,7 +2239,7 @@ export default {
         {
           "id": "mi-tawa-ma-kanata",
           "sentence": "mi tawa ma Kanata",
-          "natural": "I'm going to Canada.",
+          "natural": "I'm going to Canada",
           "literal": [
             "I",
             "go",
@@ -2308,7 +2308,7 @@ export default {
         {
           "id": "tenpo-ni-la-mi-moku",
           "sentence": "tenpo ni la mi moku",
-          "natural": "Now I'm eating.",
+          "natural": "Now I'm eating",
           "literal": [
             "time this",
             "I",
@@ -2318,7 +2318,7 @@ export default {
         {
           "id": "sina-pona-la-mi-pona",
           "sentence": "sina pona la mi pona",
-          "natural": "If you're good, I'm good.",
+          "natural": "If you're good, I'm good",
           "literal": [
             "you",
             "good",
@@ -2329,7 +2329,7 @@ export default {
         {
           "id": "tenpo-ni-la-mun-li-suli",
           "sentence": "tenpo ni la mun li suli",
-          "natural": "The moon is big right now.",
+          "natural": "The moon is big right now",
           "literal": [
             "time this",
             "moon",
@@ -2339,7 +2339,7 @@ export default {
         {
           "id": "tenpo-pini-la-mi-lape",
           "sentence": "tenpo pini la mi lape",
-          "natural": "I was sleeping before.",
+          "natural": "I was sleeping before",
           "literal": [
             "time finished",
             "I",
@@ -2349,7 +2349,7 @@ export default {
         {
           "id": "tenpo-kama-la-mi-tawa-ma-kanata",
           "sentence": "tenpo kama la mi tawa ma Kanata",
-          "natural": "I'll go to Canada.",
+          "natural": "I'll go to Canada",
           "literal": [
             "time coming",
             "I",
@@ -2360,7 +2360,7 @@ export default {
         {
           "id": "mi-jo-e-len-sin",
           "sentence": "mi jo e len sin",
-          "natural": "I have new clothes.",
+          "natural": "I have new clothes",
           "literal": [
             "I",
             "have",
@@ -2370,7 +2370,7 @@ export default {
         {
           "id": "mi-jo-e-ilo-sin",
           "sentence": "mi jo e ilo sin",
-          "natural": "I have a new tool.",
+          "natural": "I have a new tool",
           "literal": [
             "I",
             "have",
@@ -2380,7 +2380,7 @@ export default {
         {
           "id": "mun-li-suno",
           "sentence": "mun li suno",
-          "natural": "The moon is shining.",
+          "natural": "The moon is shining",
           "literal": [
             "moon",
             "shine"
@@ -2389,7 +2389,7 @@ export default {
         {
           "id": "mun-li-lon-sewi",
           "sentence": "mun li lon sewi",
-          "natural": "The moon is above.",
+          "natural": "The moon is above",
           "literal": [
             "moon",
             "at",
@@ -2399,7 +2399,7 @@ export default {
         {
           "id": "telo-li-lete",
           "sentence": "telo li lete",
-          "natural": "The water is cold.",
+          "natural": "The water is cold",
           "literal": [
             "water",
             "cold"
@@ -2408,7 +2408,7 @@ export default {
         {
           "id": "tenpo-lete-la-mi-awen-lon-tomo",
           "sentence": "tenpo lete la mi awen lon tomo",
-          "natural": "In winter I stay in the house.",
+          "natural": "In winter I stay in the house",
           "literal": [
             "time cold",
             "I",
@@ -2420,7 +2420,7 @@ export default {
         {
           "id": "ma-ni-li-lete-mute",
           "sentence": "ma ni li lete mute",
-          "natural": "This land is very cold.",
+          "natural": "This land is very cold",
           "literal": [
             "land this",
             "cold",
@@ -2430,7 +2430,7 @@ export default {
         {
           "id": "mi-taso-li-lon-tomo",
           "sentence": "mi taso li lon tomo",
-          "natural": "Only I am in the house.",
+          "natural": "Only I am in the house",
           "literal": [
             "I",
             "only",
@@ -2441,7 +2441,7 @@ export default {
         {
           "id": "taso-mi-wile-lape",
           "sentence": "taso mi wile lape",
-          "natural": "But I want to sleep.",
+          "natural": "But I want to sleep",
           "literal": [
             "but",
             "I",
@@ -2452,7 +2452,7 @@ export default {
         {
           "id": "mi-kin",
           "sentence": "mi kin",
-          "natural": "Me too.",
+          "natural": "Me too",
           "literal": [
             "I",
             "too"
@@ -2461,7 +2461,7 @@ export default {
         {
           "id": "sina-kin",
           "sentence": "sina kin",
-          "natural": "You too.",
+          "natural": "You too",
           "literal": [
             "you",
             "too"
@@ -2542,7 +2542,7 @@ export default {
         {
           "id": "sina-o-lape",
           "sentence": "sina o lape",
-          "natural": "You should sleep.",
+          "natural": "You should sleep",
           "literal": [
             "you",
             "should",
@@ -2552,7 +2552,7 @@ export default {
         {
           "id": "o-pana-e-telo-tawa-mi",
           "sentence": "o pana e telo tawa mi",
-          "natural": "Give water to me.",
+          "natural": "Give water to me",
           "literal": [
             "give",
             "water",
@@ -2582,7 +2582,7 @@ export default {
         {
           "id": "a-mi-pilin-ike",
           "sentence": "a, mi pilin ike",
-          "natural": "Oh, I feel bad.",
+          "natural": "Oh, I feel bad",
           "literal": [
             "oh",
             "I",
@@ -2593,7 +2593,7 @@ export default {
         {
           "id": "n-mi-sona-ala",
           "sentence": "n, mi sona ala",
-          "natural": "Hm, I don't know.",
+          "natural": "Hm, I don't know",
           "literal": [
             "hm",
             "I",
@@ -2638,7 +2638,7 @@ export default {
         {
           "id": "mi-en-sina-li-moku",
           "sentence": "mi en sina li moku",
-          "natural": "You and I are eating.",
+          "natural": "You and I are eating",
           "literal": [
             "I",
             "and",
@@ -2649,7 +2649,7 @@ export default {
         {
           "id": "mama-mi-en-jan-lili-li-lape",
           "sentence": "mama mi en jan lili li lape",
-          "natural": "My parent and the child are sleeping.",
+          "natural": "My parent and the child are sleeping",
           "literal": [
             "parent my",
             "and",
@@ -2660,7 +2660,7 @@ export default {
         {
           "id": "mi-pilin-pona",
           "sentence": "mi pilin pona",
-          "natural": "I feel good.",
+          "natural": "I feel good",
           "literal": [
             "I",
             "feel",
@@ -2682,7 +2682,7 @@ export default {
         {
           "id": "mi-olin-e-sina",
           "sentence": "mi olin e sina",
-          "natural": "I love you.",
+          "natural": "I love you",
           "literal": [
             "I",
             "love",
@@ -2692,7 +2692,7 @@ export default {
         {
           "id": "mama-li-olin-e-jan-lili-ona",
           "sentence": "mama li olin e jan lili ona",
-          "natural": "The parent loves their child.",
+          "natural": "The parent loves their child",
           "literal": [
             "parent",
             "love",
@@ -2747,7 +2747,7 @@ export default {
         {
           "id": "mi-jo-e-kili-wan",
           "sentence": "mi jo e kili wan",
-          "natural": "I have one fruit.",
+          "natural": "I have one fruit",
           "literal": [
             "I",
             "have",
@@ -2757,7 +2757,7 @@ export default {
         {
           "id": "jan-wan-li-kama",
           "sentence": "jan wan li kama",
-          "natural": "One person is coming.",
+          "natural": "One person is coming",
           "literal": [
             "person one",
             "come"
@@ -2766,7 +2766,7 @@ export default {
         {
           "id": "mi-jo-e-mama-tu",
           "sentence": "mi jo e mama tu",
-          "natural": "I have two parents.",
+          "natural": "I have two parents",
           "literal": [
             "I",
             "have",
@@ -2776,7 +2776,7 @@ export default {
         {
           "id": "jan-tu-wan-li-lon-tomo",
           "sentence": "jan tu wan li lon tomo",
-          "natural": "Three people are in the house.",
+          "natural": "Three people are in the house",
           "literal": [
             "person two one",
             "in",
@@ -2786,7 +2786,7 @@ export default {
         {
           "id": "luka-mi-li-lili",
           "sentence": "luka mi li lili",
-          "natural": "My hand is small.",
+          "natural": "My hand is small",
           "literal": [
             "hand my",
             "small"
@@ -2795,7 +2795,7 @@ export default {
         {
           "id": "mi-jo-e-kili-luka",
           "sentence": "mi jo e kili luka",
-          "natural": "I have five fruits.",
+          "natural": "I have five fruits",
           "literal": [
             "I",
             "have",
@@ -2805,7 +2805,7 @@ export default {
         {
           "id": "jan-luka-tu-li-toki",
           "sentence": "jan luka tu li toki",
-          "natural": "Seven people are talking.",
+          "natural": "Seven people are talking",
           "literal": [
             "person five two",
             "talk"
@@ -2814,7 +2814,7 @@ export default {
         {
           "id": "ale-li-pona",
           "sentence": "ale li pona",
-          "natural": "Everything is good.",
+          "natural": "Everything is good",
           "literal": [
             "everything",
             "good"
@@ -2823,7 +2823,7 @@ export default {
         {
           "id": "ma-ale-li-pona-tawa-mi",
           "sentence": "ma ale li pona tawa mi",
-          "natural": "I like all lands.",
+          "natural": "I like all lands",
           "literal": [
             "land all",
             "good",
@@ -2834,7 +2834,7 @@ export default {
         {
           "id": "mi-jan-nanpa-wan",
           "sentence": "mi jan nanpa wan",
-          "natural": "I'm the first person.",
+          "natural": "I'm the first person",
           "literal": [
             "I",
             "person",
@@ -2844,7 +2844,7 @@ export default {
         {
           "id": "tomo-nanpa-tu-li-suli",
           "sentence": "tomo nanpa tu li suli",
-          "natural": "The second house is big.",
+          "natural": "The second house is big",
           "literal": [
             "house",
             "number two",
@@ -2854,7 +2854,7 @@ export default {
         {
           "id": "mi-kipisi-e-kili",
           "sentence": "mi kipisi e kili",
-          "natural": "I'm cutting the fruit.",
+          "natural": "I'm cutting the fruit",
           "literal": [
             "I",
             "cut",
@@ -2864,7 +2864,7 @@ export default {
         {
           "id": "ona-li-kipisi-e-kiwen",
           "sentence": "ona li kipisi e kiwen",
-          "natural": "They're cutting the rock.",
+          "natural": "They're cutting the rock",
           "literal": [
             "they",
             "cut",
@@ -2926,7 +2926,7 @@ export default {
         {
           "id": "soweli-li-moku-e-kasi",
           "sentence": "soweli li moku e kasi",
-          "natural": "The animal eats plants.",
+          "natural": "The animal eats plants",
           "literal": [
             "animal",
             "eat",
@@ -2936,7 +2936,7 @@ export default {
         {
           "id": "soweli-mi-li-lape",
           "sentence": "soweli mi li lape",
-          "natural": "My animal is sleeping.",
+          "natural": "My animal is sleeping",
           "literal": [
             "animal my",
             "sleep"
@@ -2945,7 +2945,7 @@ export default {
         {
           "id": "waso-li-tawa-lon-sewi",
           "sentence": "waso li tawa lon sewi",
-          "natural": "The bird moves in the sky.",
+          "natural": "The bird moves in the sky",
           "literal": [
             "bird",
             "move",
@@ -2956,7 +2956,7 @@ export default {
         {
           "id": "waso-lili-li-pona-lukin",
           "sentence": "waso lili li pona lukin",
-          "natural": "The small bird is pretty.",
+          "natural": "The small bird is pretty",
           "literal": [
             "bird small",
             "good",
@@ -2966,7 +2966,7 @@ export default {
         {
           "id": "kala-li-lon-telo",
           "sentence": "kala li lon telo",
-          "natural": "The fish are in the water.",
+          "natural": "The fish are in the water",
           "literal": [
             "fish",
             "in",
@@ -2976,7 +2976,7 @@ export default {
         {
           "id": "mi-moku-e-kala",
           "sentence": "mi moku e kala",
-          "natural": "I'm eating fish.",
+          "natural": "I'm eating fish",
           "literal": [
             "I",
             "eat",
@@ -2986,7 +2986,7 @@ export default {
         {
           "id": "pipi-li-ike-mute-tawa-mi",
           "sentence": "pipi li ike mute tawa mi",
-          "natural": "I really don't like bugs.",
+          "natural": "I really don't like bugs",
           "literal": [
             "bug",
             "bad",
@@ -2998,7 +2998,7 @@ export default {
         {
           "id": "pipi-li-lon-poka-mi",
           "sentence": "pipi li lon poka mi",
-          "natural": "The bug is next to me.",
+          "natural": "The bug is next to me",
           "literal": [
             "bug",
             "at",
@@ -3009,7 +3009,7 @@ export default {
         {
           "id": "akesi-li-lon-kiwen",
           "sentence": "akesi li lon kiwen",
-          "natural": "The reptile is on the rock.",
+          "natural": "The reptile is on the rock",
           "literal": [
             "reptile",
             "on",
@@ -3019,7 +3019,7 @@ export default {
         {
           "id": "akesi-li-lete",
           "sentence": "akesi li lete",
-          "natural": "The reptile is cold.",
+          "natural": "The reptile is cold",
           "literal": [
             "reptile",
             "cold"
@@ -3028,7 +3028,7 @@ export default {
         {
           "id": "kasi-li-wile-e-telo",
           "sentence": "kasi li wile e telo",
-          "natural": "The plant wants water.",
+          "natural": "The plant wants water",
           "literal": [
             "plant",
             "want",
@@ -3038,7 +3038,7 @@ export default {
         {
           "id": "mi-lukin-e-kasi-suli",
           "sentence": "mi lukin e kasi suli",
-          "natural": "I see a big plant.",
+          "natural": "I see a big plant",
           "literal": [
             "I",
             "see",
@@ -3048,7 +3048,7 @@ export default {
         {
           "id": "soko-li-lon-anpa-kasi",
           "sentence": "soko li lon anpa kasi",
-          "natural": "The mushroom is below the plant.",
+          "natural": "The mushroom is below the plant",
           "literal": [
             "mushroom",
             "at",
@@ -3059,7 +3059,7 @@ export default {
         {
           "id": "soko-ni-li-ike-tawa-moku",
           "sentence": "soko ni li ike tawa moku",
-          "natural": "This mushroom is bad to eat.",
+          "natural": "This mushroom is bad to eat",
           "literal": [
             "mushroom this",
             "bad",
@@ -3070,7 +3070,7 @@ export default {
         {
           "id": "kijetesantakalu-li-alasa-e-moku",
           "sentence": "kijetesantakalu li alasa e moku",
-          "natural": "The raccoon is searching for food.",
+          "natural": "The raccoon is searching for food",
           "literal": [
             "raccoon",
             "search",
@@ -3080,7 +3080,7 @@ export default {
         {
           "id": "kijetesantakalu-li-lon-tomo-mi",
           "sentence": "kijetesantakalu li lon tomo mi",
-          "natural": "The raccoon is in my house.",
+          "natural": "The raccoon is in my house",
           "literal": [
             "raccoon",
             "in",
@@ -3090,7 +3090,7 @@ export default {
         {
           "id": "soweli-li-mu",
           "sentence": "soweli li mu",
-          "natural": "The animal makes a noise.",
+          "natural": "The animal makes a noise",
           "literal": [
             "animal",
             "make noise"
@@ -3099,7 +3099,7 @@ export default {
         {
           "id": "waso-li-mu",
           "sentence": "waso li mu",
-          "natural": "The bird makes a noise.",
+          "natural": "The bird makes a noise",
           "literal": [
             "bird",
             "make noise"
@@ -3164,7 +3164,7 @@ export default {
         {
           "id": "kule-ni-li-pona-tawa-mi",
           "sentence": "kule ni li pona tawa mi",
-          "natural": "I like this colour.",
+          "natural": "I like this colour",
           "literal": [
             "colour this",
             "good",
@@ -3185,7 +3185,7 @@ export default {
         {
           "id": "kili-ni-li-loje",
           "sentence": "kili ni li loje",
-          "natural": "This fruit is red.",
+          "natural": "This fruit is red",
           "literal": [
             "fruit this",
             "red"
@@ -3194,7 +3194,7 @@ export default {
         {
           "id": "mi-jo-e-len-loje",
           "sentence": "mi jo e len loje",
-          "natural": "I have red clothes.",
+          "natural": "I have red clothes",
           "literal": [
             "I",
             "have",
@@ -3204,7 +3204,7 @@ export default {
         {
           "id": "suno-li-jelo",
           "sentence": "suno li jelo",
-          "natural": "The sun is yellow.",
+          "natural": "The sun is yellow",
           "literal": [
             "sun",
             "yellow"
@@ -3213,7 +3213,7 @@ export default {
         {
           "id": "mi-moku-e-kili-jelo",
           "sentence": "mi moku e kili jelo",
-          "natural": "I'm eating a yellow fruit.",
+          "natural": "I'm eating a yellow fruit",
           "literal": [
             "I",
             "eat",
@@ -3223,7 +3223,7 @@ export default {
         {
           "id": "sewi-li-laso",
           "sentence": "sewi li laso",
-          "natural": "The sky is blue.",
+          "natural": "The sky is blue",
           "literal": [
             "sky",
             "blue"
@@ -3232,7 +3232,7 @@ export default {
         {
           "id": "len-mi-li-laso",
           "sentence": "len mi li laso",
-          "natural": "My clothes are blue.",
+          "natural": "My clothes are blue",
           "literal": [
             "clothes my",
             "blue"
@@ -3241,7 +3241,7 @@ export default {
         {
           "id": "mun-li-walo",
           "sentence": "mun li walo",
-          "natural": "The moon is white.",
+          "natural": "The moon is white",
           "literal": [
             "moon",
             "white"
@@ -3250,7 +3250,7 @@ export default {
         {
           "id": "len-mi-li-loje-walo",
           "sentence": "len mi li loje walo",
-          "natural": "My clothes are pink.",
+          "natural": "My clothes are pink",
           "literal": [
             "clothes my",
             "red white"
@@ -3259,7 +3259,7 @@ export default {
         {
           "id": "tenpo-pimeja-la-mi-lape",
           "sentence": "tenpo pimeja la mi lape",
-          "natural": "At night I sleep.",
+          "natural": "At night I sleep",
           "literal": [
             "time dark",
             "I",
@@ -3269,7 +3269,7 @@ export default {
         {
           "id": "soweli-mi-li-pimeja",
           "sentence": "soweli mi li pimeja",
-          "natural": "My animal is black.",
+          "natural": "My animal is black",
           "literal": [
             "animal my",
             "black"
@@ -3278,7 +3278,7 @@ export default {
         {
           "id": "sike-li-tawa",
           "sentence": "sike li tawa",
-          "natural": "The ball is moving.",
+          "natural": "The ball is moving",
           "literal": [
             "ball",
             "move"
@@ -3287,7 +3287,7 @@ export default {
         {
           "id": "suno-li-sike",
           "sentence": "suno li sike",
-          "natural": "The sun is round.",
+          "natural": "The sun is round",
           "literal": [
             "sun",
             "round"
@@ -3296,7 +3296,7 @@ export default {
         {
           "id": "tomo-ni-li-leko",
           "sentence": "tomo ni li leko",
-          "natural": "This house is square.",
+          "natural": "This house is square",
           "literal": [
             "house this",
             "square"
@@ -3305,7 +3305,7 @@ export default {
         {
           "id": "mi-tawa-sewi-lon-leko",
           "sentence": "mi tawa sewi lon leko",
-          "natural": "I'm going up the stairs.",
+          "natural": "I'm going up the stairs",
           "literal": [
             "I",
             "go",
@@ -3317,7 +3317,7 @@ export default {
         {
           "id": "mi-jo-e-palisa-suli",
           "sentence": "mi jo e palisa suli",
-          "natural": "I have a big stick.",
+          "natural": "I have a big stick",
           "literal": [
             "I",
             "have",
@@ -3327,7 +3327,7 @@ export default {
         {
           "id": "soweli-li-moku-e-palisa",
           "sentence": "soweli li moku e palisa",
-          "natural": "The animal is eating a stick.",
+          "natural": "The animal is eating a stick",
           "literal": [
             "animal",
             "eat",
@@ -3337,7 +3337,7 @@ export default {
         {
           "id": "linja-lawa-mi-li-jelo",
           "sentence": "linja lawa mi li jelo",
-          "natural": "My hair is yellow.",
+          "natural": "My hair is yellow",
           "literal": [
             "string head my",
             "yellow"
@@ -3346,7 +3346,7 @@ export default {
         {
           "id": "mi-jo-e-linja-laso",
           "sentence": "mi jo e linja laso",
-          "natural": "I have a blue string.",
+          "natural": "I have a blue string",
           "literal": [
             "I",
             "have",
@@ -3404,7 +3404,7 @@ export default {
         {
           "id": "mi-moku-e-pan",
           "sentence": "mi moku e pan",
-          "natural": "I'm eating bread.",
+          "natural": "I'm eating bread",
           "literal": [
             "I",
             "eat",
@@ -3414,7 +3414,7 @@ export default {
         {
           "id": "pan-ni-li-seli",
           "sentence": "pan ni li seli",
-          "natural": "This bread is hot.",
+          "natural": "This bread is hot",
           "literal": [
             "bread this",
             "hot"
@@ -3423,7 +3423,7 @@ export default {
         {
           "id": "kili-ni-li-suwi",
           "sentence": "kili ni li suwi",
-          "natural": "This fruit is sweet.",
+          "natural": "This fruit is sweet",
           "literal": [
             "fruit this",
             "sweet"
@@ -3432,7 +3432,7 @@ export default {
         {
           "id": "soweli-lili-li-suwi",
           "sentence": "soweli lili li suwi",
-          "natural": "The small animal is sweet.",
+          "natural": "The small animal is sweet",
           "literal": [
             "animal small",
             "sweet"
@@ -3441,7 +3441,7 @@ export default {
         {
           "id": "moku-li-lon-supa",
           "sentence": "moku li lon supa",
-          "natural": "The food is on the table.",
+          "natural": "The food is on the table",
           "literal": [
             "food",
             "on",
@@ -3451,7 +3451,7 @@ export default {
         {
           "id": "supa-lape-mi-li-suli",
           "sentence": "supa lape mi li suli",
-          "natural": "My bed is big.",
+          "natural": "My bed is big",
           "literal": [
             "surface sleep my",
             "big"
@@ -3460,7 +3460,7 @@ export default {
         {
           "id": "ko-ni-li-jaki",
           "sentence": "ko ni li jaki",
-          "natural": "This sand is dirty.",
+          "natural": "This sand is dirty",
           "literal": [
             "sand this",
             "dirty"
@@ -3469,7 +3469,7 @@ export default {
         {
           "id": "jan-lili-li-musi-lon-ko",
           "sentence": "jan lili li musi lon ko",
-          "natural": "The child is playing in the sand.",
+          "natural": "The child is playing in the sand",
           "literal": [
             "person small",
             "play",
@@ -3480,7 +3480,7 @@ export default {
         {
           "id": "moku-ni-li-jo-e-namako-mute",
           "sentence": "moku ni li jo e namako mute",
-          "natural": "This food has lots of spice.",
+          "natural": "This food has lots of spice",
           "literal": [
             "food this",
             "have",
@@ -3490,7 +3490,7 @@ export default {
         {
           "id": "mi-wile-e-namako",
           "sentence": "mi wile e namako",
-          "natural": "I want spice.",
+          "natural": "I want spice",
           "literal": [
             "I",
             "want",
@@ -3500,7 +3500,7 @@ export default {
         {
           "id": "mi-tawa-esun",
           "sentence": "mi tawa esun",
-          "natural": "I'm going to the shop.",
+          "natural": "I'm going to the shop",
           "literal": [
             "I",
             "go",
@@ -3510,7 +3510,7 @@ export default {
         {
           "id": "ona-li-esun-e-kili",
           "sentence": "ona li esun e kili",
-          "natural": "They sell fruit.",
+          "natural": "They sell fruit",
           "literal": [
             "they",
             "sell",
@@ -3520,7 +3520,7 @@ export default {
         {
           "id": "mi-jo-ala-e-mani",
           "sentence": "mi jo ala e mani",
-          "natural": "I don't have money.",
+          "natural": "I don't have money",
           "literal": [
             "I",
             "have",
@@ -3531,7 +3531,7 @@ export default {
         {
           "id": "mani-mute-li-pona-ala",
           "sentence": "mani mute li pona ala",
-          "natural": "Lots of money isn't good.",
+          "natural": "Lots of money isn't good",
           "literal": [
             "money many",
             "good",
@@ -3541,7 +3541,7 @@ export default {
         {
           "id": "mi-weka-e-jaki",
           "sentence": "mi weka e jaki",
-          "natural": "I'm removing the dirt.",
+          "natural": "I'm removing the dirt",
           "literal": [
             "I",
             "remove",
@@ -3551,7 +3551,7 @@ export default {
         {
           "id": "jan-lawa-li-weka",
           "sentence": "jan lawa li weka",
-          "natural": "The leader is away.",
+          "natural": "The leader is away",
           "literal": [
             "person head",
             "away"
@@ -3570,7 +3570,7 @@ export default {
         {
           "id": "jan-pona-mi-li-pona-lukin",
           "sentence": "jan pona mi li pona lukin",
-          "natural": "My friend is pretty.",
+          "natural": "My friend is pretty",
           "literal": [
             "person good my",
             "good",
@@ -3626,7 +3626,7 @@ export default {
         {
           "id": "oko-mi-li-laso",
           "sentence": "oko mi li laso",
-          "natural": "My eyes are blue.",
+          "natural": "My eyes are blue",
           "literal": [
             "eye my",
             "blue"
@@ -3635,7 +3635,7 @@ export default {
         {
           "id": "mi-oko-e-sina",
           "sentence": "mi oko e sina",
-          "natural": "I see you.",
+          "natural": "I see you",
           "literal": [
             "I",
             "see",
@@ -3645,7 +3645,7 @@ export default {
         {
           "id": "mi-kute-e-kalama",
           "sentence": "mi kute e kalama",
-          "natural": "I hear a sound.",
+          "natural": "I hear a sound",
           "literal": [
             "I",
             "hear",
@@ -3655,7 +3655,7 @@ export default {
         {
           "id": "kute-mi-li-pona",
           "sentence": "kute mi li pona",
-          "natural": "My ears are good.",
+          "natural": "My ears are good",
           "literal": [
             "ear my",
             "good"
@@ -3664,7 +3664,7 @@ export default {
         {
           "id": "kalama-li-suli",
           "sentence": "kalama li suli",
-          "natural": "The sound is big.",
+          "natural": "The sound is big",
           "literal": [
             "sound",
             "big"
@@ -3673,7 +3673,7 @@ export default {
         {
           "id": "waso-li-kalama",
           "sentence": "waso li kalama",
-          "natural": "The bird makes a sound.",
+          "natural": "The bird makes a sound",
           "literal": [
             "bird",
             "make sound"
@@ -3682,7 +3682,7 @@ export default {
         {
           "id": "uta-mi-li-jo-e-moku",
           "sentence": "uta mi li jo e moku",
-          "natural": "My mouth has food.",
+          "natural": "My mouth has food",
           "literal": [
             "mouth my",
             "have",
@@ -3692,7 +3692,7 @@ export default {
         {
           "id": "o-open-e-uta-sina",
           "sentence": "o open e uta sina",
-          "natural": "Open your mouth.",
+          "natural": "Open your mouth",
           "literal": [
             "open",
             "mouth your"
@@ -3701,7 +3701,7 @@ export default {
         {
           "id": "nena-sina-li-suli",
           "sentence": "nena sina li suli",
-          "natural": "Your nose is big.",
+          "natural": "Your nose is big",
           "literal": [
             "nose your",
             "big"
@@ -3710,7 +3710,7 @@ export default {
         {
           "id": "mi-tawa-sewi-nena",
           "sentence": "mi tawa sewi nena",
-          "natural": "I'm going up the hill.",
+          "natural": "I'm going up the hill",
           "literal": [
             "I",
             "go",
@@ -3721,7 +3721,7 @@ export default {
         {
           "id": "selo-mi-li-seli",
           "sentence": "selo mi li seli",
-          "natural": "My skin is hot.",
+          "natural": "My skin is hot",
           "literal": [
             "skin my",
             "hot"
@@ -3730,7 +3730,7 @@ export default {
         {
           "id": "kili-li-jo-e-selo",
           "sentence": "kili li jo e selo",
-          "natural": "The fruit has skin.",
+          "natural": "The fruit has skin",
           "literal": [
             "fruit",
             "have",
@@ -3740,7 +3740,7 @@ export default {
         {
           "id": "mi-wile-e-misikeke",
           "sentence": "mi wile e misikeke",
-          "natural": "I want medicine.",
+          "natural": "I want medicine",
           "literal": [
             "I",
             "want",
@@ -3750,7 +3750,7 @@ export default {
         {
           "id": "misikeke-li-pona-e-mi",
           "sentence": "misikeke li pona e mi",
-          "natural": "The medicine makes me better.",
+          "natural": "The medicine makes me better",
           "literal": [
             "medicine",
             "make good",
@@ -3760,7 +3760,7 @@ export default {
         {
           "id": "kasi-li-moli",
           "sentence": "kasi li moli",
-          "natural": "The plant is dead.",
+          "natural": "The plant is dead",
           "literal": [
             "plant",
             "dead"
@@ -3769,7 +3769,7 @@ export default {
         {
           "id": "soweli-mi-li-moli",
           "sentence": "soweli mi li moli",
-          "natural": "My animal is dead.",
+          "natural": "My animal is dead",
           "literal": [
             "animal my",
             "dead"
@@ -3778,7 +3778,7 @@ export default {
         {
           "id": "ona-tu-li-unpa",
           "sentence": "ona tu li unpa",
-          "natural": "The two of them are having sex.",
+          "natural": "The two of them are having sex",
           "literal": [
             "they two",
             "have sex"
@@ -3787,7 +3787,7 @@ export default {
         {
           "id": "unpa-li-pona-tawa-ona",
           "sentence": "unpa li pona tawa ona",
-          "natural": "They like sex.",
+          "natural": "They like sex",
           "literal": [
             "sex",
             "good",
@@ -3846,7 +3846,7 @@ export default {
         {
           "id": "mi-monsuta-e-pipi",
           "sentence": "mi monsuta e pipi",
-          "natural": "I fear bugs.",
+          "natural": "I fear bugs",
           "literal": [
             "I",
             "fear",
@@ -3856,7 +3856,7 @@ export default {
         {
           "id": "tenpo-pimeja-li-monsuta",
           "sentence": "tenpo pimeja li monsuta",
-          "natural": "The night is scary.",
+          "natural": "The night is scary",
           "literal": [
             "time dark",
             "scary"
@@ -3874,7 +3874,7 @@ export default {
         {
           "id": "musi-ni-li-epiku",
           "sentence": "musi ni li epiku",
-          "natural": "This game is epic.",
+          "natural": "This game is epic",
           "literal": [
             "game this",
             "epic"
@@ -3883,7 +3883,7 @@ export default {
         {
           "id": "mi-lukin-e-mi-lon-jasima",
           "sentence": "mi lukin e mi lon jasima",
-          "natural": "I see myself in the mirror.",
+          "natural": "I see myself in the mirror",
           "literal": [
             "I",
             "see",
@@ -3895,7 +3895,7 @@ export default {
         {
           "id": "telo-li-jasima-e-mun",
           "sentence": "telo li jasima e mun",
-          "natural": "The water reflects the moon.",
+          "natural": "The water reflects the moon",
           "literal": [
             "water",
             "reflect",
@@ -3905,7 +3905,7 @@ export default {
         {
           "id": "moku-ni-li-meso",
           "sentence": "moku ni li meso",
-          "natural": "This food is so-so.",
+          "natural": "This food is so-so",
           "literal": [
             "food this",
             "so-so"
@@ -3914,7 +3914,7 @@ export default {
         {
           "id": "mi-pilin-meso",
           "sentence": "mi pilin meso",
-          "natural": "I feel so-so.",
+          "natural": "I feel so-so",
           "literal": [
             "I",
             "feel",
@@ -3924,7 +3924,7 @@ export default {
         {
           "id": "soweli-li-lanpan-e-moku-mi",
           "sentence": "soweli li lanpan e moku mi",
-          "natural": "The animal took my food.",
+          "natural": "The animal took my food",
           "literal": [
             "animal",
             "take",
@@ -3934,7 +3934,7 @@ export default {
         {
           "id": "jan-ike-li-lanpan-e-mani",
           "sentence": "jan ike li lanpan e mani",
-          "natural": "The bad person took the money.",
+          "natural": "The bad person took the money",
           "literal": [
             "person bad",
             "take",
@@ -3953,7 +3953,7 @@ export default {
         {
           "id": "jan-li-kokosila-lon-kulupu-ni",
           "sentence": "jan li kokosila lon kulupu ni",
-          "natural": "People are speaking other languages in this group.",
+          "natural": "People are speaking other languages in this group",
           "literal": [
             "person",
             "speak another language",
@@ -3964,7 +3964,7 @@ export default {
         {
           "id": "lipu-pu-li-pona",
           "sentence": "lipu pu li pona",
-          "natural": "The book pu is good.",
+          "natural": "The book pu is good",
           "literal": [
             "book pu",
             "good"
@@ -3973,7 +3973,7 @@ export default {
         {
           "id": "mi-pu",
           "sentence": "mi pu",
-          "natural": "I use pu.",
+          "natural": "I use pu",
           "literal": [
             "I",
             "use pu"
@@ -3982,7 +3982,7 @@ export default {
         {
           "id": "lipu-ku-li-suli",
           "sentence": "lipu ku li suli",
-          "natural": "The book ku is big.",
+          "natural": "The book ku is big",
           "literal": [
             "book ku",
             "big"
@@ -3991,7 +3991,7 @@ export default {
         {
           "id": "mi-ku",
           "sentence": "mi ku",
-          "natural": "I use ku.",
+          "natural": "I use ku",
           "literal": [
             "I",
             "use ku"

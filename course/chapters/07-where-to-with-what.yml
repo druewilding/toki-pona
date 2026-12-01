@@ -20,7 +20,7 @@ patterns:
 sentences:
   - id: mi-lon-tomo
     sentence: mi lon tomo
-    natural: I'm in the house.
+    natural: I'm in the house
     literal: [I, at, house]
     gap: { word: lon, options: [lon, tawa, tan] }
     wrong: [mi lon e tomo]
@@ -28,7 +28,7 @@ sentences:
 
   - id: kili-li-lon-poki
     sentence: kili li lon poki
-    natural: The fruit is in the box.
+    natural: The fruit is in the box
     literal: [fruit, in, box]
     gap: { word: lon, options: [lon, tan, sama] }
     wrong: [kili li lon e poki]
@@ -36,7 +36,7 @@ sentences:
 
   - id: mi-moku-lon-tomo
     sentence: mi moku lon tomo
-    natural: I eat in the house.
+    natural: I eat in the house
     literal: [I, eat, at, house]
     gap: { word: lon, options: [lon, tawa, tan] }
     wrong: [mi moku e lon tomo]
@@ -44,7 +44,7 @@ sentences:
 
   - id: mi-tawa-tomo-mi
     sentence: mi tawa tomo mi
-    natural: I'm going to my house.
+    natural: I'm going to my house
     literal: [I, go, house my]
     gap: { word: tawa, options: [tawa, lon, tan] }
     wrong: [mi tawa e tomo mi]
@@ -52,7 +52,7 @@ sentences:
 
   - id: ona-li-kama-tawa-tomo-mi
     sentence: ona li kama tawa tomo mi
-    natural: They're coming to my house.
+    natural: They're coming to my house
     literal: [they, come, to, house my]
     gap: { word: tawa, options: [tawa, lon, sama] }
     wrong: [ona li kama e tomo mi]
@@ -60,7 +60,7 @@ sentences:
 
   - id: kili-li-pona-tawa-mi
     sentence: kili li pona tawa mi
-    natural: I like fruit.
+    natural: I like fruit
     literal: [fruit, good, to, me]
     gap: { word: tawa, options: [tawa, lon, tan] }
     wrong: [mi pona tawa kili]
@@ -68,7 +68,7 @@ sentences:
 
   - id: utala-li-ike-tawa-mi
     sentence: utala li ike tawa mi
-    natural: I don't like fighting.
+    natural: I don't like fighting
     literal: [fighting, bad, to, me]
     gap: { word: ike, options: [ike, pona, suli] }
     wrong: [mi ike tawa utala]
@@ -76,7 +76,7 @@ sentences:
 
   - id: mi-pana-e-moku-tawa-sina
     sentence: mi pana e moku tawa sina
-    natural: I give food to you.
+    natural: I give food to you
     literal: [I, give, food, to, you]
     gap: { word: pana, options: [pana, jo, lukin] }
     wrong: [mi pana e sina tawa moku]
@@ -84,7 +84,7 @@ sentences:
 
   - id: mi-mute-li-pana-e-moku-tawa-ona-mute
     sentence: mi mute li pana e moku tawa ona mute
-    natural: We give food to them.
+    natural: We give food to them
     literal: [we, give, food, to, them]
     gap: { word: pana, options: [pana, wile, moku] }
     wrong: [mi mute li pana tawa ona mute e moku]
@@ -92,7 +92,7 @@ sentences:
 
   - id: mi-kama-tan-ma-suli
     sentence: mi kama tan ma suli
-    natural: I come from a big land.
+    natural: I come from a big land
     literal: [I, come, from, land big]
     gap: { word: tan, options: [tan, tawa, lon] }
     wrong: [mi kama e tan ma suli]
@@ -100,7 +100,7 @@ sentences:
 
   - id: mi-lape-tan-ni
     sentence: mi lape tan ni
-    natural: I'm sleeping because of this.
+    natural: I'm sleeping because of this
     literal: [I, sleep, because of, this]
     gap: { word: tan, options: [tan, tawa, lon] }
     wrong: [mi lape e tan ni]
@@ -108,7 +108,7 @@ sentences:
 
   - id: mi-moku-kepeken-ilo-moku
     sentence: mi moku kepeken ilo moku
-    natural: I eat using a fork.
+    natural: I eat using a fork
     literal: [I, eat, using, tool eat]
     gap: { word: kepeken, options: [kepeken, lon, tawa] }
     wrong: [mi moku kepeken e ilo moku]
@@ -116,7 +116,7 @@ sentences:
 
   - id: mi-kepeken-ilo
     sentence: mi kepeken ilo
-    natural: I'm using a tool.
+    natural: I'm using a tool
     literal: [I, use, tool]
     gap: { word: kepeken, options: [kepeken, lon, tan] }
     wrong: [mi kepeken e ilo]
@@ -124,7 +124,7 @@ sentences:
 
   - id: jan-ni-li-sama-mi
     sentence: jan ni li sama mi
-    natural: This person is like me.
+    natural: This person is like me
     literal: [person this, like, me]
     gap: { word: sama, options: [sama, tawa, lon] }
     wrong: [jan ni li sama e mi]
@@ -132,7 +132,7 @@ sentences:
 
   - id: ona-li-toki-sama-mama-ona
     sentence: ona li toki sama mama ona
-    natural: They talk like their parent.
+    natural: They talk like their parent
     literal: [they, talk, like, parent their]
     gap: { word: sama, options: [sama, tan, lon] }
     wrong: [ona li toki e sama mama ona]
@@ -140,7 +140,7 @@ sentences:
 
   - id: kiwen-li-suli
     sentence: kiwen li suli
-    natural: The rock is big.
+    natural: The rock is big
     literal: [rock, big]
     gap: { word: kiwen, options: [kiwen, poki, kon] }
     wrong: [kiwen suli]
@@ -148,7 +148,7 @@ sentences:
 
   - id: ona-li-tawa-kiwen
     sentence: ona li tawa kiwen
-    natural: They're going to the rock.
+    natural: They're going to the rock
     literal: [they, go, rock]
     gap: { word: kiwen, options: [kiwen, tomo, ma] }
     wrong: [ona li tawa e kiwen]
@@ -156,7 +156,7 @@ sentences:
 
   - id: mi-kepeken-poki-ni
     sentence: mi kepeken poki ni
-    natural: I'm using this box.
+    natural: I'm using this box
     literal: [I, use, box this]
     gap: { word: poki, options: [poki, ilo, kiwen] }
     wrong: [mi kepeken ni poki]
@@ -164,7 +164,7 @@ sentences:
 
   - id: ilo-li-lon-poki
     sentence: ilo li lon poki
-    natural: The tools are in the box.
+    natural: The tools are in the box
     literal: [tool, in, box]
     gap: { word: poki, options: [poki, tomo, ma] }
     wrong: [poki li lon ilo]
@@ -172,7 +172,7 @@ sentences:
 
   - id: kon-li-seli
     sentence: kon li seli
-    natural: The air is hot.
+    natural: The air is hot
     literal: [air, hot]
     gap: { word: kon, options: [kon, telo, kiwen] }
     wrong: [kon seli]
@@ -180,7 +180,7 @@ sentences:
 
   - id: mi-wile-e-kon
     sentence: mi wile e kon
-    natural: I want air.
+    natural: I want air
     literal: [I, want, air]
     gap: { word: kon, options: [kon, telo, moku] }
     wrong: [mi wile kon]

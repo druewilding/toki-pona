@@ -32,7 +32,7 @@ sentences:
 
   - id: sina-o-lape
     sentence: sina o lape
-    natural: You should sleep.
+    natural: You should sleep
     literal: [you, should, sleep]
     gap: { word: o, options: [o, li, e] }
     wrong: [sina li o lape]
@@ -40,7 +40,7 @@ sentences:
 
   - id: o-pana-e-telo-tawa-mi
     sentence: o pana e telo tawa mi
-    natural: Give water to me.
+    natural: Give water to me
     literal: [give, water, to, me]
     gap: { word: o, options: [o, li, e] }
     wrong: [o pana tawa mi e telo]
@@ -64,7 +64,7 @@ sentences:
 
   - id: a-mi-pilin-ike
     sentence: a, mi pilin ike
-    natural: Oh, I feel bad.
+    natural: Oh, I feel bad
     literal: [oh, I, feel, bad]
     gap: { word: a, options: [a, o, n] }
     wrong: [a mi li pilin ike]
@@ -72,7 +72,7 @@ sentences:
 
   - id: n-mi-sona-ala
     sentence: n, mi sona ala
-    natural: Hm, I don't know.
+    natural: Hm, I don't know
     literal: [hm, I, know, not]
     gap: { word: n, options: [n, a, o] }
     wrong: [n mi ala sona]
@@ -104,7 +104,7 @@ sentences:
 
   - id: mi-en-sina-li-moku
     sentence: mi en sina li moku
-    natural: You and I are eating.
+    natural: You and I are eating
     literal: [I, and, you, eat]
     gap: { word: en, options: [en, e, anu] }
     wrong: [mi e sina li moku]
@@ -112,7 +112,7 @@ sentences:
 
   - id: mama-mi-en-jan-lili-li-lape
     sentence: mama mi en jan lili li lape
-    natural: My parent and the child are sleeping.
+    natural: My parent and the child are sleeping
     literal: [parent my, and, person small, sleep]
     gap: { word: en, options: [en, e, li] }
     wrong: [mama mi e jan lili li lape]
@@ -120,7 +120,7 @@ sentences:
 
   - id: mi-pilin-pona
     sentence: mi pilin pona
-    natural: I feel good.
+    natural: I feel good
     literal: [I, feel, good]
     gap: { word: pilin, options: [pilin, lukin, toki] }
     wrong: [mi li pilin pona]
@@ -136,7 +136,7 @@ sentences:
 
   - id: mi-olin-e-sina
     sentence: mi olin e sina
-    natural: I love you.
+    natural: I love you
     literal: [I, love, you]
     gap: { word: olin, options: [olin, pilin, lukin] }
     wrong: [mi olin sina]
@@ -144,7 +144,7 @@ sentences:
 
   - id: mama-li-olin-e-jan-lili-ona
     sentence: mama li olin e jan lili ona
-    natural: The parent loves their child.
+    natural: The parent loves their child
     literal: [parent, love, person small their]
     gap: { word: olin, options: [olin, lukin, jo] }
     wrong: [mama li olin jan lili ona]

@@ -16,7 +16,7 @@ patterns:
 sentences:
   - id: tomo-pi-telo-nasa-li-suli
     sentence: tomo pi telo nasa li suli
-    natural: The bar is big.
+    natural: The bar is big
     literal: [house, of, water strange, big]
     gap: { word: pi, options: [pi, li, e] }
     wrong: [tomo telo nasa li suli]
@@ -24,7 +24,7 @@ sentences:
 
   - id: jan-pi-toki-pona-li-pona
     sentence: jan pi toki pona li pona
-    natural: Toki Pona speakers are good.
+    natural: Toki Pona speakers are good
     literal: [person, of, language good, good]
     gap: { word: pi, options: [pi, li, e] }
     wrong: [jan toki pona li pona]
@@ -32,7 +32,7 @@ sentences:
 
   - id: jan-sonja-li-mama-pi-toki-pona
     sentence: jan Sonja li mama pi toki pona
-    natural: Sonja is the parent of Toki Pona.
+    natural: Sonja is the parent of Toki Pona
     literal: [person Sonja, parent, of, language good]
     gap: { word: pi, options: [pi, e, li] }
     wrong: [jan Sonja li mama toki pona]
@@ -40,7 +40,7 @@ sentences:
 
   - id: mi-jan-sonja
     sentence: mi jan Sonja
-    natural: I'm Sonja.
+    natural: I'm Sonja
     literal: [I, person Sonja]
     gap: { word: jan, options: [jan, ma, toki] }
     wrong: [mi li jan Sonja]
@@ -48,7 +48,7 @@ sentences:
 
   - id: nimi-mi-li-sonja
     sentence: nimi mi li Sonja
-    natural: My name is Sonja.
+    natural: My name is Sonja
     literal: [name my, Sonja]
     gap: { word: nimi, options: [nimi, toki, lipu] }
     wrong: [mi nimi li Sonja]
@@ -64,7 +64,7 @@ sentences:
 
   - id: kulupu-mi-li-suli
     sentence: kulupu mi li suli
-    natural: My group is big.
+    natural: My group is big
     literal: [group my, big]
     gap: { word: kulupu, options: [kulupu, nimi, lipu] }
     wrong: [mi kulupu li suli]
@@ -72,7 +72,7 @@ sentences:
 
   - id: kulupu-pi-toki-pona-li-pona
     sentence: kulupu pi toki pona li pona
-    natural: The Toki Pona group is good.
+    natural: The Toki Pona group is good
     literal: [group, of, language good, good]
     gap: { word: kulupu, options: [kulupu, nasin, sitelen] }
     wrong: [toki pona kulupu li pona]
@@ -80,7 +80,7 @@ sentences:
 
   - id: mi-lukin-e-lipu
     sentence: mi lukin e lipu
-    natural: I'm reading a book.
+    natural: I'm reading a book
     literal: [I, read, book]
     gap: { word: lipu, options: [lipu, nimi, kiwen] }
     wrong: [mi lukin lipu]
@@ -88,7 +88,7 @@ sentences:
 
   - id: lipu-ni-li-pona-tawa-mi
     sentence: lipu ni li pona tawa mi
-    natural: I like this book.
+    natural: I like this book
     literal: [book this, good, to, me]
     gap: { word: lipu, options: [lipu, nasin, kulupu] }
     wrong: [ni lipu li pona tawa mi]
@@ -96,7 +96,7 @@ sentences:
 
   - id: mi-sitelen-e-nimi-mi
     sentence: mi sitelen e nimi mi
-    natural: I'm writing my name.
+    natural: I'm writing my name
     literal: [I, write, name my]
     gap: { word: sitelen, options: [sitelen, toki, lukin] }
     wrong: [mi sitelen nimi mi]
@@ -104,7 +104,7 @@ sentences:
 
   - id: sitelen-pona-li-pona-lukin
     sentence: sitelen pona li pona lukin
-    natural: sitelen pona is pretty.
+    natural: sitelen pona is pretty
     literal: [writing good, good, to look at]
     gap: { word: sitelen, options: [sitelen, nimi, lipu] }
     wrong: [pona sitelen li pona lukin]
@@ -112,7 +112,7 @@ sentences:
 
   - id: nasin-ni-li-pona
     sentence: nasin ni li pona
-    natural: This way is good.
+    natural: This way is good
     literal: [way this, good]
     gap: { word: nasin, options: [nasin, nimi, lipu] }
     wrong: [ni nasin li pona]
@@ -120,7 +120,7 @@ sentences:
 
   - id: mi-sona-e-nasin
     sentence: mi sona e nasin
-    natural: I know the way.
+    natural: I know the way
     literal: [I, know, way]
     gap: { word: nasin, options: [nasin, nimi, lipu] }
     wrong: [mi sona nasin]
@@ -128,7 +128,7 @@ sentences:
 
   - id: ona-li-jan-ante
     sentence: ona li jan ante
-    natural: They're a different person.
+    natural: They're a different person
     literal: [they, person different]
     gap: { word: ante, options: [ante, sama, pona] }
     wrong: [ona li ante jan]
@@ -136,7 +136,7 @@ sentences:
 
   - id: mi-ante-e-nasin-mi
     sentence: mi ante e nasin mi
-    natural: I'm changing my ways.
+    natural: I'm changing my ways
     literal: [I, change, way my]
     gap: { word: ante, options: [ante, pona, pini] }
     wrong: [mi ante nasin mi]
@@ -144,7 +144,7 @@ sentences:
 
   - id: toki-inli-li-ante
     sentence: toki Inli li ante
-    natural: English is different.
+    natural: English is different
     literal: [language English, different]
     gap: { word: ante, options: [ante, sama, nasa] }
     wrong: [Inli toki li ante]
@@ -152,7 +152,7 @@ sentences:
 
   - id: mi-tawa-ma-kanata
     sentence: mi tawa ma Kanata
-    natural: I'm going to Canada.
+    natural: I'm going to Canada
     literal: [I, go, land Canada]
     gap: { word: ma, options: [ma, tomo, jan] }
     wrong: [mi tawa Kanata ma]

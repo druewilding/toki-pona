@@ -12,7 +12,7 @@ patterns:
 sentences:
   - id: ma-li-lon-anpa-mi
     sentence: ma li lon anpa mi
-    natural: The land is below me.
+    natural: The land is below me
     literal: [land, at, bottom, of me]
     gap: { word: anpa, options: [anpa, sewi, insa] }
     wrong: [ma li lon mi anpa]
@@ -20,7 +20,7 @@ sentences:
 
   - id: mi-tawa-anpa
     sentence: mi tawa anpa
-    natural: I'm going down.
+    natural: I'm going down
     literal: [I, go, down]
     gap: { word: anpa, options: [anpa, sewi, insa] }
     wrong: [mi tawa e anpa]
@@ -28,7 +28,7 @@ sentences:
 
   - id: jan-li-lon-insa-tomo
     sentence: jan li lon insa tomo
-    natural: A person is inside the house.
+    natural: A person is inside the house
     literal: [person, at, inside, of house]
     gap: { word: insa, options: [insa, anpa, poka] }
     wrong: [jan li lon tomo insa]
@@ -36,7 +36,7 @@ sentences:
 
   - id: moku-li-lon-insa-mi
     sentence: moku li lon insa mi
-    natural: The food is inside me.
+    natural: The food is inside me
     literal: [food, at, inside, of me]
     gap: { word: insa, options: [insa, monsi, sinpin] }
     wrong: [moku li lon mi insa]
@@ -44,7 +44,7 @@ sentences:
 
   - id: telo-suli-li-lon-monsi-mi
     sentence: telo suli li lon monsi mi
-    natural: The sea is behind me.
+    natural: The sea is behind me
     literal: [water big, at, back, of me]
     gap: { word: monsi, options: [monsi, sinpin, poka] }
     wrong: [telo suli li lon mi monsi]
@@ -52,7 +52,7 @@ sentences:
 
   - id: ijo-ike-li-lon-monsi-mi
     sentence: ijo ike li lon monsi mi
-    natural: The bad things are behind me.
+    natural: The bad things are behind me
     literal: [thing bad, at, back, of me]
     gap: { word: monsi, options: [monsi, insa, anpa] }
     wrong: [ike ijo li lon monsi mi]
@@ -60,7 +60,7 @@ sentences:
 
   - id: mi-moku-lon-poka-sina
     sentence: mi moku lon poka sina
-    natural: I'm eating next to you.
+    natural: I'm eating next to you
     literal: [I, eat, at, side, of you]
     gap: { word: poka, options: [poka, insa, monsi] }
     wrong: [mi moku lon sina poka]
@@ -68,7 +68,7 @@ sentences:
 
   - id: jan-pona-mi-li-lon-poka-mi
     sentence: jan pona mi li lon poka mi
-    natural: My friend is next to me.
+    natural: My friend is next to me
     literal: [person good my, at, side, of me]
     gap: { word: poka, options: [poka, anpa, sewi] }
     wrong: [jan pona mi li lon mi poka]
@@ -76,7 +76,7 @@ sentences:
 
   - id: mi-lon-poka-tomo
     sentence: mi lon poka tomo
-    natural: I'm next to the house.
+    natural: I'm next to the house
     literal: [I, at, side, of house]
     gap: { word: poka, options: [poka, noka, sinpin] }
     wrong: [mi lon tomo poka]
@@ -84,7 +84,7 @@ sentences:
 
   - id: tomo-li-lon-sinpin-mi
     sentence: tomo li lon sinpin mi
-    natural: The house is in front of me.
+    natural: The house is in front of me
     literal: [house, at, front, of me]
     gap: { word: sinpin, options: [sinpin, monsi, insa] }
     wrong: [tomo li lon mi sinpin]
@@ -92,7 +92,7 @@ sentences:
 
   - id: mi-lon-sinpin-tomo
     sentence: mi lon sinpin tomo
-    natural: I'm in front of the house.
+    natural: I'm in front of the house
     literal: [I, at, front, of house]
     gap: { word: sinpin, options: [sinpin, monsi, insa] }
     wrong: [mi lon tomo sinpin]
@@ -100,7 +100,7 @@ sentences:
 
   - id: noka-mi-li-pakala
     sentence: noka mi li pakala
-    natural: My leg is broken.
+    natural: My leg is broken
     literal: [leg my, broken]
     gap: { word: noka, options: [noka, sinpin, lupa] }
     wrong: [mi noka li pakala]
@@ -108,7 +108,7 @@ sentences:
 
   - id: noka-mi-li-lili
     sentence: noka mi li lili
-    natural: My leg is small.
+    natural: My leg is small
     literal: [leg my, small]
     gap: { word: noka, options: [noka, monsi, poka] }
     wrong: [mi noka li lili]
@@ -116,7 +116,7 @@ sentences:
 
   - id: sijelo-mi-li-wawa
     sentence: sijelo mi li wawa
-    natural: My body is strong.
+    natural: My body is strong
     literal: [body my, strong]
     gap: { word: sijelo, options: [sijelo, sinpin, noka] }
     wrong: [mi sijelo li wawa]
@@ -124,7 +124,7 @@ sentences:
 
   - id: sijelo-ona-li-seli
     sentence: sijelo ona li seli
-    natural: Their body is hot.
+    natural: Their body is hot
     literal: [body their, hot]
     gap: { word: sijelo, options: [sijelo, noka, lupa] }
     wrong: [sijelo ona seli]
@@ -132,7 +132,7 @@ sentences:
 
   - id: lupa-li-lon-sinpin-tomo
     sentence: lupa li lon sinpin tomo
-    natural: The door is at the front of the house.
+    natural: The door is at the front of the house
     literal: [door, at, front, of house]
     gap: { word: lupa, options: [lupa, poki, kiwen] }
     wrong: [lupa li lon tomo sinpin]
@@ -140,7 +140,7 @@ sentences:
 
   - id: mi-open-e-lupa
     sentence: mi open e lupa
-    natural: I'm opening the door.
+    natural: I'm opening the door
     literal: [I, open, door]
     gap: { word: lupa, options: [lupa, poki, tomo] }
     wrong: [mi open lupa]
@@ -148,7 +148,7 @@ sentences:
 
   - id: suno-li-lon-sewi-mi
     sentence: suno li lon sewi mi
-    natural: The sun is above me.
+    natural: The sun is above me
     literal: [sun, at, top, of me]
     gap: { word: sewi, options: [sewi, anpa, insa] }
     wrong: [suno li lon mi sewi]

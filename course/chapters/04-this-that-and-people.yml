@@ -16,7 +16,7 @@ patterns:
 sentences:
   - id: ni-li-pona
     sentence: ni li pona
-    natural: This is good.
+    natural: This is good
     literal: [this, good]
     gap: { word: ni, options: [ni, ona, jan] }
     wrong: [ni pona]
@@ -24,7 +24,7 @@ sentences:
 
   - id: jan-ni-li-pona
     sentence: jan ni li pona
-    natural: This person is good.
+    natural: This person is good
     literal: [person this, good]
     gap: { word: ni, options: [ni, mute, lili] }
     wrong: [ni jan li pona]
@@ -32,7 +32,7 @@ sentences:
 
   - id: jan-li-lukin-e-ijo-ni
     sentence: jan li lukin e ijo ni
-    natural: The person sees this thing.
+    natural: The person sees this thing
     literal: [person, see, thing this]
     gap: { word: ni, options: [ni, lili, ike] }
     wrong: [jan li lukin e ni ijo]
@@ -40,7 +40,7 @@ sentences:
 
   - id: mama-mi-li-pona
     sentence: mama mi li pona
-    natural: My parent is good.
+    natural: My parent is good
     literal: [parent my, good]
     gap: { word: mama, options: [mama, jan, tomo] }
     wrong: [mi mama li pona]
@@ -48,7 +48,7 @@ sentences:
 
   - id: mama-li-jo-e-jan-lili
     sentence: mama li jo e jan lili
-    natural: The parent has a child.
+    natural: The parent has a child
     literal: [parent, have, person small]
     gap: { word: mama, options: [mama, ma, ilo] }
     wrong: [mama li jo jan lili]
@@ -56,7 +56,7 @@ sentences:
 
   - id: jan-meli-li-toki
     sentence: jan meli li toki
-    natural: The woman is talking.
+    natural: The woman is talking
     literal: [person female, talk]
     gap: { word: meli, options: [meli, mije, tonsi] }
     wrong: [meli jan li toki]
@@ -64,7 +64,7 @@ sentences:
 
   - id: meli-ni-li-mama-mi
     sentence: meli ni li mama mi
-    natural: This woman is my parent.
+    natural: This woman is my parent
     literal: [woman this, parent my]
     gap: { word: meli, options: [meli, mije, tonsi] }
     wrong: [ni meli li mama mi]
@@ -72,7 +72,7 @@ sentences:
 
   - id: jan-mije-li-suli
     sentence: jan mije li suli
-    natural: The man is big.
+    natural: The man is big
     literal: [person male, big]
     gap: { word: mije, options: [mije, meli, tonsi] }
     wrong: [mije jan li suli]
@@ -80,7 +80,7 @@ sentences:
 
   - id: mije-ni-li-lawa
     sentence: mije ni li lawa
-    natural: This man leads.
+    natural: This man leads
     literal: [man this, lead]
     gap: { word: mije, options: [mije, meli, ijo] }
     wrong: [mije ni lawa]
@@ -88,7 +88,7 @@ sentences:
 
   - id: jan-tonsi-li-pona
     sentence: jan tonsi li pona
-    natural: The nonbinary person is good.
+    natural: The nonbinary person is good
     literal: [person nonbinary, good]
     gap: { word: tonsi, options: [tonsi, meli, mije] }
     wrong: [tonsi jan li pona]
@@ -96,7 +96,7 @@ sentences:
 
   - id: mi-tonsi
     sentence: mi tonsi
-    natural: I'm nonbinary.
+    natural: I'm nonbinary
     literal: [I, nonbinary]
     gap: { word: tonsi, options: [tonsi, mije, meli] }
     wrong: [mi li tonsi]
@@ -104,7 +104,7 @@ sentences:
 
   - id: sina-jo-e-len-nasa
     sentence: sina jo e len nasa
-    natural: You have strange clothes.
+    natural: You have strange clothes
     literal: [you, have, clothes strange]
     gap: { word: len, options: [len, ilo, tomo] }
     wrong: [sina jo e nasa len]
@@ -112,7 +112,7 @@ sentences:
 
   - id: len-mi-li-jaki
     sentence: len mi li jaki
-    natural: My clothes are dirty.
+    natural: My clothes are dirty
     literal: [clothes my, dirty]
     gap: { word: len, options: [len, tomo, ma] }
     wrong: [mi len li jaki]
@@ -120,7 +120,7 @@ sentences:
 
   - id: jan-ni-li-nasa
     sentence: jan ni li nasa
-    natural: This person is strange.
+    natural: This person is strange
     literal: [person this, strange]
     gap: { word: nasa, options: [nasa, pona, lili] }
     wrong: [jan ni nasa]
@@ -128,7 +128,7 @@ sentences:
 
   - id: mi-mute-li-moku-e-telo-nasa
     sentence: mi mute li moku e telo nasa
-    natural: We're drinking alcohol.
+    natural: We're drinking alcohol
     literal: [we, drink, water strange]
     gap: { word: nasa, options: [nasa, jaki, pona] }
     wrong: [mi mute li moku e nasa telo]
@@ -136,7 +136,7 @@ sentences:
 
   - id: suno-li-seli-e-ma
     sentence: suno li seli e ma
-    natural: The sun heats the land.
+    natural: The sun heats the land
     literal: [sun, make hot, land]
     gap: { word: seli, options: [seli, pona, lukin] }
     wrong: [suno li seli ma]
@@ -144,7 +144,7 @@ sentences:
 
   - id: telo-li-seli
     sentence: telo li seli
-    natural: The water is hot.
+    natural: The water is hot
     literal: [water, hot]
     gap: { word: seli, options: [seli, lili, suli] }
     wrong: [telo seli]
@@ -152,7 +152,7 @@ sentences:
 
   - id: mi-toki
     sentence: mi toki
-    natural: I'm talking.
+    natural: I'm talking
     literal: [I, talk]
     gap: { word: toki, options: [toki, moku, lukin] }
     wrong: [mi li toki]
@@ -160,7 +160,7 @@ sentences:
 
   - id: toki-pona-li-pona
     sentence: toki pona li pona
-    natural: Toki Pona is good.
+    natural: Toki Pona is good
     literal: [language good, good]
     gap: { word: toki, options: [toki, ma, tomo] }
     wrong: [pona toki li pona]
@@ -168,7 +168,7 @@ sentences:
 
   - id: ona-mute-li-toki-utala
     sentence: ona mute li toki utala
-    natural: They're arguing.
+    natural: They're arguing
     literal: [they, talk, fighting]
     gap: { word: toki, options: [toki, moku, lukin] }
     wrong: [ona mute toki utala]

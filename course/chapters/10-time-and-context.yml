@@ -21,7 +21,7 @@ patterns:
 sentences:
   - id: tenpo-ni-la-mi-moku
     sentence: tenpo ni la mi moku
-    natural: Now I'm eating.
+    natural: Now I'm eating
     literal: [time this, I, eat]
     gap: { word: la, options: [la, li, e] }
     wrong: [mi moku la tenpo ni]
@@ -29,7 +29,7 @@ sentences:
 
   - id: sina-pona-la-mi-pona
     sentence: sina pona la mi pona
-    natural: If you're good, I'm good.
+    natural: If you're good, I'm good
     literal: [you, good, I, good]
     gap: { word: la, options: [la, li, e] }
     wrong: [sina pona mi pona]
@@ -37,7 +37,7 @@ sentences:
 
   - id: tenpo-ni-la-mun-li-suli
     sentence: tenpo ni la mun li suli
-    natural: The moon is big right now.
+    natural: The moon is big right now
     literal: [time this, moon, big]
     gap: { word: la, options: [la, li, e] }
     wrong: [tenpo ni mun li suli]
@@ -45,7 +45,7 @@ sentences:
 
   - id: tenpo-pini-la-mi-lape
     sentence: tenpo pini la mi lape
-    natural: I was sleeping before.
+    natural: I was sleeping before
     literal: [time finished, I, sleep]
     gap: { word: tenpo, options: [tenpo, ma, nimi] }
     wrong: [tenpo pini mi lape]
@@ -53,7 +53,7 @@ sentences:
 
   - id: tenpo-kama-la-mi-tawa-ma-kanata
     sentence: tenpo kama la mi tawa ma Kanata
-    natural: I'll go to Canada.
+    natural: I'll go to Canada
     literal: [time coming, I, go, land Canada]
     gap: { word: tenpo, options: [tenpo, tomo, ma] }
     wrong: [mi tawa ma Kanata la tenpo kama]
@@ -61,7 +61,7 @@ sentences:
 
   - id: mi-jo-e-len-sin
     sentence: mi jo e len sin
-    natural: I have new clothes.
+    natural: I have new clothes
     literal: [I, have, clothes new]
     gap: { word: sin, options: [sin, lili, nasa] }
     wrong: [mi jo e sin len]
@@ -69,7 +69,7 @@ sentences:
 
   - id: mi-jo-e-ilo-sin
     sentence: mi jo e ilo sin
-    natural: I have a new tool.
+    natural: I have a new tool
     literal: [I, have, tool new]
     gap: { word: sin, options: [sin, lili, nasa] }
     wrong: [mi jo e sin ilo]
@@ -77,7 +77,7 @@ sentences:
 
   - id: mun-li-suno
     sentence: mun li suno
-    natural: The moon is shining.
+    natural: The moon is shining
     literal: [moon, shine]
     gap: { word: mun, options: [mun, suno, kiwen] }
     wrong: [mun suno]
@@ -85,7 +85,7 @@ sentences:
 
   - id: mun-li-lon-sewi
     sentence: mun li lon sewi
-    natural: The moon is above.
+    natural: The moon is above
     literal: [moon, at, top]
     gap: { word: mun, options: [mun, suno, ma] }
     wrong: [mun li lon e sewi]
@@ -93,7 +93,7 @@ sentences:
 
   - id: telo-li-lete
     sentence: telo li lete
-    natural: The water is cold.
+    natural: The water is cold
     literal: [water, cold]
     gap: { word: lete, options: [lete, seli, suli] }
     wrong: [telo lete]
@@ -101,7 +101,7 @@ sentences:
 
   - id: tenpo-lete-la-mi-awen-lon-tomo
     sentence: tenpo lete la mi awen lon tomo
-    natural: In winter I stay in the house.
+    natural: In winter I stay in the house
     literal: [time cold, I, stay, at, house]
     gap: { word: lete, options: [lete, seli, sin] }
     wrong: [tenpo lete mi awen lon tomo]
@@ -109,7 +109,7 @@ sentences:
 
   - id: ma-ni-li-lete-mute
     sentence: ma ni li lete mute
-    natural: This land is very cold.
+    natural: This land is very cold
     literal: [land this, cold, very]
     gap: { word: lete, options: [lete, seli, pona] }
     wrong: [ma ni li mute lete]
@@ -117,7 +117,7 @@ sentences:
 
   - id: mi-taso-li-lon-tomo
     sentence: mi taso li lon tomo
-    natural: Only I am in the house.
+    natural: Only I am in the house
     literal: [I, only, at, house]
     gap: { word: taso, options: [taso, kin, ala] }
     wrong: [mi taso lon tomo]
@@ -125,7 +125,7 @@ sentences:
 
   - id: taso-mi-wile-lape
     sentence: taso mi wile lape
-    natural: But I want to sleep.
+    natural: But I want to sleep
     literal: [but, I, want, sleep]
     gap: { word: taso, options: [taso, kin, ala] }
     wrong: [mi wile lape taso]
@@ -133,7 +133,7 @@ sentences:
 
   - id: mi-kin
     sentence: mi kin
-    natural: Me too.
+    natural: Me too
     literal: [I, too]
     gap: { word: kin, options: [kin, taso, ala] }
     wrong: [kin mi]
@@ -141,7 +141,7 @@ sentences:
 
   - id: sina-kin
     sentence: sina kin
-    natural: You too.
+    natural: You too
     literal: [you, too]
     gap: { word: kin, options: [kin, taso, ala] }
     wrong: [kin sina]
