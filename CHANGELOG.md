@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.3](https://github.com/druewilding/toki-pona/compare/v1.1.2...v1.1.3) (2026-12-02)
+
+
+### Bug Fixes
+
+* Find the pack in Lexicommons on push, and send a gap word the way Lexicommons keeps it ([#16](https://github.com/druewilding/toki-pona/issues/16)) ([be63b3c](https://github.com/druewilding/toki-pona/commit/be63b3c648a8509afb495455e60a02b14bc461ea))
+
 ## [1.1.2](https://github.com/druewilding/toki-pona/compare/v1.1.1...v1.1.2) (2026-12-01)
 
 
