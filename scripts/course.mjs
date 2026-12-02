@@ -168,8 +168,9 @@ export function lexicommonsItem(item) {
 }
 
 /**
- * Lexicommons wants every gap option written as the sentence writes the word there, punctuation and all:
- * in "jan Sonja o, toki!" the options are "o," "li," "la,". The mark that ends the sentence doesn't count.
+ * Lexicommons wants the gap's word and every option written as the sentence writes the word there, punctuation and
+ * all: in "jan Sonja o, toki!" the word is "o," and the options "o," "li," "la,". The mark that ends the sentence
+ * doesn't count.
  */
 export function gapAsWritten(sentence, gap) {
   // The sentence's words as written, counted as wordsOf counts them: a mark standing on its own ("—") isn't a word.
@@ -185,7 +186,11 @@ export function gapAsWritten(sentence, gap) {
   const before = token.match(/^[^\p{L}]*/u)[0];
   const after = token.match(/[^\p{L}]*$/u)[0].replace(isLast ? /[.?!…]+$/u : /$^/u, "");
   if (!before && !after) return gap;
-  return { ...gap, options: gap.options.map((option) => `${before}${option}${after}`) };
+  return {
+    ...gap,
+    word: `${before}${gap.word}${after}`,
+    options: gap.options.map((option) => `${before}${option}${after}`),
+  };
 }
 
 /** The whole pack as Lexicommons takes it: only the words chapters teach, and every chapter's patterns. */
