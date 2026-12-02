@@ -85,7 +85,7 @@ async function remotePack(packId) {
   const listed = await tool("list_packs", {});
   if (!Array.isArray(listed?.yours))
     throw new Error(`list_packs answered in a shape this script doesn't know: ${JSON.stringify(listed).slice(0, 200)}`);
-  if (!listed.yours.some((pack) => pack.id === packId)) return null;
+  if (!listed.yours.some((pack) => (pack.pack_id ?? pack.id) === packId)) return null;
   let first = null;
   const items = [];
   for (let offset = 0; ; offset += 200) {

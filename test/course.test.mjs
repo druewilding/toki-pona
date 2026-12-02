@@ -177,7 +177,9 @@ test("a sentence as Lexicommons gives it back is the same as ours", () => {
   assert.deepEqual(fromLexicommons(theirs, "toki-pona"), canonical(ours));
 });
 
-test("a gap word with a comma carries it into every option, and the sentence's last mark doesn't", () => {
+test("a gap word with a comma carries it into itself and every option, and the sentence's last mark doesn't", () => {
+  assert.equal(gapAsWritten("jan Sonja o, toki!", { word: "o", options: ["o", "li", "la"] }).word, "o,");
+  assert.equal(gapAsWritten("pona a!", { word: "a", options: ["a", "o"] }).word, "a");
   assert.deepEqual(gapAsWritten("jan Sonja o, toki!", { word: "o", options: ["o", "li", "la"] }).options, [
     "o,",
     "li,",

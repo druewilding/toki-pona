@@ -4,7 +4,7 @@
 # `npm run lexicommons:push` sends it to Lexicommons. Each chapter is a file in course/chapters/.
 
 name: Toki Pona
-about: Toki Pona from the start, a unit at a time, from Drue's toki-pona flashcards.
+about: Toki Pona from the start, a chapter at a time, from Drue's toki-pona flashcards.
 pack_id: toki-pona
 language: tok
 # The same definition for every Toki Pona pack, or Lexicommons refuses it. case "any" lets names keep
