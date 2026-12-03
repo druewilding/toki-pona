@@ -50,6 +50,15 @@ export function checkCourse({ pack, chapters }) {
       );
   }
 
+  const names = pack.names ?? {};
+  for (const [name, spelled] of Object.entries(names)) {
+    const words = String(spelled).split(" ");
+    if (words.map((word) => word[0]).join("") !== name.toLowerCase())
+      problems.push(`pack.yml names.${name}: the first letters of "${spelled}" don't spell it`);
+    for (const word of words)
+      if (!(word in dictionary)) problems.push(`pack.yml names.${name}: "${word}" isn't one of the 137 words`);
+  }
+
   for (const chapter of chapters) {
     const at = chapter.file;
     if (!chapter.title) problems.push(`${at}: needs a title`);
@@ -81,7 +90,10 @@ export function checkCourse({ pack, chapters }) {
       const words = wordsOf(item.sentence);
       if (words.length > 16) problems.push(`${where}: 16 words at most`);
       for (const word of words) {
-        if (isName(word)) continue;
+        if (isName(word)) {
+          if (!Object.hasOwn(names, word)) problems.push(`${where}: the name "${word}" isn't in pack.yml's names`);
+          continue;
+        }
         if (!(word in dictionary)) problems.push(`${where}: "${word}" isn't one of the 137 words`);
         else if (!taught.has(word))
           problems.push(`${where}: "${word}" isn't taught yet (add it to a chapter's words, this one or earlier)`);
@@ -126,6 +138,7 @@ export function siteData({ pack, chapters }) {
   for (const chapter of chapters) for (const word of chapter.words ?? []) taughtIn[word] = chapter.number;
   return {
     name: pack.name,
+    names: pack.names ?? {},
     chapters: chapters.map((chapter) => ({
       number: chapter.number,
       title: chapter.title,

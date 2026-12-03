@@ -13,6 +13,13 @@ language_def:
   name: Toki Pona
   case: any
 
+# How each name in the sentences is written in sitelen pona: in a cartouche, words whose first letters spell the name.
+# Kanata is spelled as in the book (pu). Only the flashcard site uses these.
+names:
+  Inli: ilo nasin lili insa
+  Kanata: kasi alasa nasin awen telo a
+  Sonja: suli olin nasin jan ala
+
 # The 137 words of nimi ku suli: the 120 of pu (with ale, also said ali) and the 17 newer words of ku
 # suli. Each one's meaning is written for this course, drawing on Linku (linku.la, CC BY-SA 4.0).
 # A chapter teaches a word by listing it under its `words`; only taught words are sent to Lexicommons.

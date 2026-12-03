@@ -25,6 +25,9 @@ A sentence looks like this:
   patterns: [li] # the grammar it shows, declared in this chapter or an earlier one
 ```
 
+A name (_jan Sonja_, _ma Kanata_) is drawn in a cartouche, a box of glyphs whose first letters spell it. `names` in
+`pack.yml` says which words spell each one.
+
 A sentence may only use words its chapter or an earlier one teaches. `npm run build` checks that and everything
 else.
 

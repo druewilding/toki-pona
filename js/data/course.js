@@ -1,6 +1,11 @@
 // Made by npm run build from course/. Don't edit it here.
 export default {
   "name": "Toki Pona",
+  "names": {
+    "Inli": "ilo nasin lili insa",
+    "Kanata": "kasi alasa nasin awen telo a",
+    "Sonja": "suli olin nasin jan ala"
+  },
   "chapters": [
     {
       "number": 1,
