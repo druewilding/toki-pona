@@ -29,10 +29,17 @@ export function spelling(name, names = {}) {
 }
 
 /**
+ * Sitelen pona has no question mark: it would look like another seme. One with more after it on the line becomes the
+ * dot between sentences.
+ */
+const withoutQuestionMarks = (text) => text.replace(/\?+(?=[^\S\n]+\S)/g, ".").replaceAll("?", "");
+
+/**
  * Text in pieces for the font: { text } as it is, { cartouche } for a name, and { latin } for a name that Toki Pona's
  * letters can't spell. A dictionary word with a capital at the start of a sentence is the word, not a name.
  */
-export function sitelenPona(text, { names = {}, words = [] } = {}) {
+export function sitelenPona(written, { names = {}, words = [] } = {}) {
+  const text = withoutQuestionMarks(written);
   const pieces = [];
   const add = (kind, value) => {
     const last = pieces.at(-1);
@@ -47,7 +54,7 @@ export function sitelenPona(text, { names = {}, words = [] } = {}) {
     end = index + found.length;
     const lower = found.toLowerCase();
     if (!/^\p{Lu}/u.test(found)) add("text", found);
-    else if (words.includes(lower) && /(^|[.!?:…\n])[^\p{L}\]]*$/u.test(before)) add("text", lower);
+    else if (words.includes(lower) && /(^|[.!:…\n])[^\p{L}\]]*$/u.test(before)) add("text", lower);
     else {
       const spelled = spelling(found, names);
       if (spelled) {

@@ -40,3 +40,9 @@ test("a capital at the start of a sentence doesn't make a word a name, but one f
 test("a cartouche already in brackets is left alone", () => {
   assert.deepEqual(pieces("jan [Suli olin] li"), [{ text: "jan [Suli olin] li" }]);
 });
+
+test("a question mark isn't drawn, and between two sentences it's the dot", () => {
+  assert.deepEqual(pieces("nimi sina li seme?"), [{ text: "nimi sina li seme" }]);
+  assert.deepEqual(pieces("sina pona ala pona? Mi pona"), [{ text: "sina pona ala pona. mi pona" }]);
+  assert.deepEqual(pieces("seme?\nMi pona"), [{ text: "seme\nmi pona" }]);
+});
