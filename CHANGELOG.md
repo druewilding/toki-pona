@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.0](https://github.com/druewilding/toki-pona/compare/v1.1.3...v1.2.0) (2026-12-03)
+
+
+### Features
+
+* Write names in cartouches in sitelen pona ([#18](https://github.com/druewilding/toki-pona/issues/18)) ([f3fde18](https://github.com/druewilding/toki-pona/commit/f3fde18deaf31ccbe140905dfcbe6b2f6b69755c))
+
 ## [1.1.3](https://github.com/druewilding/toki-pona/compare/v1.1.2...v1.1.3) (2026-12-02)
 
 
