@@ -16,6 +16,19 @@
   font-variant-ligatures: common-ligatures contextual;
 }
 
+/* A name's cartouche stays in one piece, with room for the box, which is taller than a glyph */
+.sitelen-pona__cartouche {
+  display: inline-block;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+/* A name that Toki Pona's letters can't spell */
+.sitelen-pona__latin {
+  font-family: var(--klods-font-sans, sans-serif);
+  font-size: 0.6em;
+}
+
 /* ── Toki Pona text: sitelen pona, Latin letters, or both ─────────────────────────────────── */
 .tp {
   display: inline-flex;

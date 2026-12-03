@@ -1,5 +1,6 @@
 // What every page shares: the course, how Toki Pona is written on the page, and small DOM helpers.
 import course from "./data/course.js";
+import { sitelenPona } from "./sitelen-pona.js";
 
 export { course };
 
@@ -53,13 +54,24 @@ export function el(tag, props = {}, ...children) {
   return node;
 }
 
+const WORDS = [...course.dictionary.map((entry) => entry.word), "ali"];
+
+/** Toki Pona text as nodes for a .sitelen-pona element, with each name in a cartouche. */
+export function glyphs(text) {
+  return sitelenPona(text, { names: course.names, words: WORDS }).map(({ text, cartouche, latin }) => {
+    if (cartouche) return el("span", { class: "sitelen-pona__cartouche" }, cartouche);
+    if (latin) return el("span", { class: "sitelen-pona__latin" }, latin);
+    return text;
+  });
+}
+
 /** Toki Pona text as the visitor chose to read it. The Latin letters stay for screen readers either way. */
 export function tp(text, { size, align } = {}) {
   const classes = ["tp", size && `tp--${size}`, align && `tp--${align}`].filter(Boolean).join(" ");
   return el(
     "span",
     { class: classes, lang: "tok" },
-    el("span", { class: "tp__pona sitelen-pona", "aria-hidden": "true" }, text),
+    el("span", { class: "tp__pona sitelen-pona", "aria-hidden": "true" }, glyphs(text)),
     el("span", { class: "tp__lasina" }, text)
   );
 }

@@ -18,7 +18,18 @@ const course = loadCourse();
 /** A small course of its own, with one chapter, for planting mistakes in. */
 function tiny(sentence = {}) {
   return {
-    pack: { words: { mi: "I", moku: "eat", li: "marks what the subject does", jan: "person", pona: "good" } },
+    pack: {
+      names: { Jan: "jan ala nasin" },
+      words: {
+        mi: "I",
+        moku: "eat",
+        li: "marks what the subject does",
+        jan: "person",
+        pona: "good",
+        ala: "not",
+        nasin: "way",
+      },
+    },
     chapters: [
       {
         number: 1,
@@ -92,7 +103,16 @@ test("a word outside the 137 is caught, and a name isn't", () => {
       p.includes('"kepeken" isn\'t one of the 137')
     )
   );
-  assert.deepEqual(checkCourse(tiny({ sentence: "jan Sonja li moku", wrong: ["jan Sonja moku"] })), []);
+  assert.deepEqual(checkCourse(tiny({ sentence: "jan Jan li moku", wrong: ["jan Jan moku"] })), []);
+});
+
+test("a name with no spelling, or one that doesn't spell it, is caught", () => {
+  assert.ok(checkCourse(tiny({ sentence: "jan Sonja li moku" })).some((p) => p.includes("isn't in pack.yml's names")));
+  const misspelled = tiny();
+  misspelled.pack.names = { Jan: "jan nasin ala", Mi: "moku ilo" };
+  const problems = checkCourse(misspelled);
+  assert.ok(problems.some((p) => p.includes("names.Jan") && p.includes("don't spell it")));
+  assert.ok(problems.some((p) => p.includes("names.Mi") && p.includes('"ilo"')));
 });
 
 test("the gap is checked", () => {
