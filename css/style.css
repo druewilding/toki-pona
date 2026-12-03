@@ -74,10 +74,6 @@
   font-size: var(--klods-font-size-2xl);
 }
 
-.tp--hero {
-  font-size: var(--klods-font-size-3xl);
-}
-
 /* ── Page chrome ───────────────────────────────────────────────────────────────────────────── */
 .brand {
   display: inline-flex;
@@ -86,9 +82,18 @@
   font-size: var(--klods-font-size-lg);
 }
 
-.brand .sitelen-pona {
+/* toki with pona's smile inside it, in the colour of the text around it */
+.logo {
+  display: inline-block;
+  flex: none;
+  width: 1em;
+  height: 1em;
+  background: currentColor;
+  mask: url("../icons/toki-pona.svg") center / contain no-repeat;
+}
+
+.brand .logo {
   font-size: 1.6em;
-  line-height: 1;
 }
 
 .brand,
@@ -96,7 +101,7 @@
   white-space: nowrap;
 }
 
-/* On a phone the header keeps to one line: the brand is its sitelen pona alone (screen readers still
+/* On a phone the header keeps to one line: the brand is its logo alone (screen readers still
    hear "toki pona"), and the links sit closer together. */
 @media (max-width: 30rem) {
   .brand strong {
@@ -135,6 +140,18 @@
 .hero {
   text-align: center;
   padding-block: var(--klods-space-5);
+}
+
+.hero h1 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--klods-space-3);
+}
+
+.hero .logo {
+  color: var(--klods-color-accent);
+  font-size: 8rem;
 }
 
 a.chapter-card {

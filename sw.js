@@ -25,6 +25,7 @@ const APP_SHELL = [
   "./icons/icon-192.png",
   "./icons/icon-512.png",
   "./icons/maskable-512.png",
+  "./icons/toki-pona.svg",
   "./css/style.css",
   "./fonts/nasin-nanpa-4.0.2.woff2",
   "./js/data/course.js",

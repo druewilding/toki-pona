@@ -42,7 +42,7 @@ render(
   el(
     "section",
     { class: "hero klods-stack klods-stack--gap-4" },
-    el("h1", {}, tp("toki pona", { size: "hero" })),
+    el("h1", {}, el("span", { class: "logo", "aria-hidden": "true" }), el("span", { lang: "tok" }, "toki pona")),
     el(
       "p",
       { class: "klods-lead" },

@@ -18,7 +18,7 @@ function pngSize(path) {
 test("the service worker keeps every file the site loads, and none that isn't there", () => {
   const files = ["css", "fonts", "icons", "js"].flatMap((dir) =>
     readdirSync(new URL(dir, root), { recursive: true, withFileTypes: true })
-      .filter((entry) => entry.isFile() && /\.(css|js|png|woff2)$/.test(entry.name))
+      .filter((entry) => entry.isFile() && /\.(css|js|png|svg|woff2)$/.test(entry.name))
       .map((entry) => `${entry.parentPath}/${entry.name}`.replace(/\/+/g, "/").slice(root.pathname.length))
   );
   const addresses = pages.map((page) => page.replace(/^index\.html$|\.html$/, ""));
