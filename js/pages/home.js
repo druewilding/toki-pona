@@ -47,8 +47,7 @@ render(
       "p",
       { class: "klods-lead" },
       `Learn Toki Pona, the language of good: ${course.dictionary.length} words, a small chapter at a time.`
-    ),
-    el("p", { class: "klods-muted" }, `${taught} of ${course.dictionary.length} words in the chapters so far.`)
+    )
   ),
   el(
     "section",
