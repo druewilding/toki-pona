@@ -4,6 +4,11 @@ import { sitelenPona } from "./sitelen-pona.js";
 
 export { course };
 
+// ── Installing, and working offline: after the page has loaded, so it doesn't slow down the first visit ──
+if ("serviceWorker" in navigator) {
+  addEventListener("load", () => navigator.serviceWorker.register("./sw.js").catch(() => {}));
+}
+
 // ── Remembered choices: a browser that blocks storage throws, so the page carries on without them ──
 /** The stored value of key if it's one of allowed, else fallback. */
 export function stored(key, allowed, fallback) {
