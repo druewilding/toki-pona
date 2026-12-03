@@ -57,6 +57,12 @@ LEXICOMMONS_TOKEN=…
 
 A push only adds and replaces. A sentence that's in Lexicommons but no longer here is listed and left alone.
 
+## Installing it
+
+The site is an installable web app, and works offline after the first visit: `sw.js` keeps a copy of every file in its
+`APP_SHELL` list. A new file the site loads goes in that list (`npm test` says if one is missing). A new file or folder
+at the top level also goes in the "Gather the site" step of `.github/workflows/deploy-please.yml`.
+
 ## Credits
 
 - The word meanings are written for this course, drawing on [Linku](https://linku.la/) (CC BY-SA 4.0).
