@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.1](https://github.com/druewilding/toki-pona/compare/v1.2.0...v1.2.1) (2026-12-11)
+
+
+### Chores
+
+* Update js-yaml to 4.3.3 ([#22](https://github.com/druewilding/toki-pona/issues/22)) ([bdc22d5](https://github.com/druewilding/toki-pona/commit/bdc22d51eea77e5d973c272abcf5f463ad42be53))
+
 ## [1.2.0](https://github.com/druewilding/toki-pona/compare/v1.1.3...v1.2.0) (2026-12-03)
 
 
